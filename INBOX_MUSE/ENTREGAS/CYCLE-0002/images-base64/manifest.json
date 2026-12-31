@@ -1,0 +1,82 @@
+[
+ {
+  "file": "cycle0002-01-frontal.jpg",
+  "b64": "cycle0002-01-frontal.jpg.b64",
+  "bytes": 16037,
+  "sha256": "17ba1301a2354a9fdf7158c15454cfe22e7fd1e3cf0032a42590127bba1764a1",
+  "size": [
+   480,
+   640
+  ]
+ },
+ {
+  "file": "cycle0002-02-traseira.jpg",
+  "b64": "cycle0002-02-traseira.jpg.b64",
+  "bytes": 13394,
+  "sha256": "01933acc7b189165e59073a4a6fd4d20e910b866da810cee6a875e699f6c3504",
+  "size": [
+   480,
+   640
+  ]
+ },
+ {
+  "file": "cycle0002-03-lateral.jpg",
+  "b64": "cycle0002-03-lateral.jpg.b64",
+  "bytes": 10707,
+  "sha256": "2a9b221a2e1054b8bfb744325324081db8d154cf604f5ec713c00d3bd60d05e6",
+  "size": [
+   480,
+   640
+  ]
+ },
+ {
+  "file": "cycle0002-04-close-ombro-cava.jpg",
+  "b64": "cycle0002-04-close-ombro-cava.jpg.b64",
+  "bytes": 34466,
+  "sha256": "804eb9a095efbc63d546d14d6f7a2d272c1d9b4ea3b50bc351cbd450218b1f8f",
+  "size": [
+   640,
+   480
+  ]
+ },
+ {
+  "file": "cycle0002-05-close-cotovelo.jpg",
+  "b64": "cycle0002-05-close-cotovelo.jpg.b64",
+  "bytes": 34029,
+  "sha256": "a3311f88e5023058762664f55554fcf962aa3111c2d585c34eda3c1688c3fc41",
+  "size": [
+   640,
+   480
+  ]
+ },
+ {
+  "file": "cycle0002-06-close-gancho.jpg",
+  "b64": "cycle0002-06-close-gancho.jpg.b64",
+  "bytes": 21926,
+  "sha256": "35c18e79b00397a029dd49510347220987d78bba5e6bc22d3708aba71377804f",
+  "size": [
+   640,
+   480
+  ]
+ },
+ {
+  "file": "cycle0002-07-close-joelho.jpg",
+  "b64": "cycle0002-07-close-joelho.jpg.b64",
+  "bytes": 13855,
+  "sha256": "d0668efa895dbdfe57cce4f155e63bffcdd204e6fe08a8af60e1d33546319dc7",
+  "size": [
+   640,
+   480
+  ]
+ },
+ {
+  "file": "cycle0002-08-frontal-airframes.jpg",
+  "b64": "cycle0002-08-frontal-airframes.jpg.b64",
+  "bytes": 28420,
+  "sha256": "621b8feb174377d7881c93b0387319eca178c9481ff53fced0a885c71269d4b6",
+  "size": [
+   480,
+   640
+  ]
+ }
+]

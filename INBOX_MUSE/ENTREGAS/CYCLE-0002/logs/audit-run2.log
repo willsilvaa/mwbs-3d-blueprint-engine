@@ -1,0 +1,52 @@
+00:03.266  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0002_TESTCOPY.blend"
+Character updated in 4.485291004180908 secs
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+Janela de informações: Salvo "homem-human-v72-blueprint-fit_CYCLE0002_TESTCOPY.blend"
+CYCLE0002_PECA GF_homem_roupa_sueter boundary 136 nonmanifold 0 opposite 30 overlap 72
+CYCLE0002_PECA GF_homem_roupa_calca boundary 144 nonmanifold 0 opposite 6 overlap 0
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002\cycle0002_audit.py:327: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:27.344  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-01-frontal.jpg'
+CYCLE0002_RENDER cycle0002-01-frontal 16396
+00:34.750  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-02-traseira.jpg'
+CYCLE0002_RENDER cycle0002-02-traseira 13877
+00:41.891  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-03-lateral.jpg'
+CYCLE0002_RENDER cycle0002-03-lateral 11403
+00:49.516  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-04-close-ombro-cava.jpg'
+CYCLE0002_RENDER cycle0002-04-close-ombro-cava 34258
+00:57.016  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-05-close-cotovelo.jpg'
+CYCLE0002_RENDER cycle0002-05-close-cotovelo 33589
+01:04.750  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-06-close-gancho.jpg'
+CYCLE0002_RENDER cycle0002-06-close-gancho 21736
+01:12.797  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-07-close-joelho.jpg'
+CYCLE0002_RENDER cycle0002-07-close-joelho 14125
+01:20.610  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0002_out\cycle0002-08-frontal-airframes.jpg'
+CYCLE0002_RENDER cycle0002-08-frontal-airframes 28349
+CYCLE0002_DONE run2 cycle0002-metrics-run2.json
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit

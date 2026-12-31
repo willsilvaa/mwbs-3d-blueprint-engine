@@ -1,0 +1,2 @@
+METRIC_DEFINITION_TESTS_OK 4/4
+REPRODUCIBLE_OK metrics/cycle0002-metrics-run1.json metrics/cycle0002-metrics-run2.json

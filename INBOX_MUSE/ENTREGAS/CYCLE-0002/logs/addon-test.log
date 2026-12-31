@@ -1,0 +1,39 @@
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+ADDONS_DIR_NAME addons
+BACKUP_CREATED mwbs_blueprint_anatomy.py.pre-cycle0002.bak
+INSTALLED mwbs_blueprint_anatomy.py manifest blueprint_anatomy_manifest.json engine_exists True
+RESOLVED_ENGINE_OK True
+MWBS Anatomy already registered: MWBS_BP_OT_anatomy_audit
+MWBS Anatomy already registered: MWBS_BP_OT_anatomy_fit_staging
+MWBS Anatomy already registered: MWBS_BP_PT_anatomy
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences']
+REGISTER_OK ['MWBSBlueprintAnatomyPreferences']
+UNREGISTER_OK
+ANATOMY_ADDON_TEST_DONE
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
