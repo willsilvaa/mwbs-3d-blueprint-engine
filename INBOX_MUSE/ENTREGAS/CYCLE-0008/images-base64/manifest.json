@@ -1,0 +1,232 @@
+{
+ "cycle0008-antes-01-repouso-frontal.jpg": {
+  "key": "antes-01-repouso-frontal",
+  "pose": "repouso",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "fdfaa15aaf730a108ef8394c33b139c26fa522ae542729e617cdc796e9a378ca",
+  "original_bytes": 13357,
+  "sanitized_sha256": "b168719cd3625a785a96510810c695f58cec04a4ae2ef9612be5c7cfde4d7cde",
+  "sanitized_bytes": 12350,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-02-braco-elevado-frontal.jpg": {
+  "key": "antes-02-braco-elevado-frontal",
+  "pose": "braco_elevado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "3bdd7d6280d75bc75b08bd9cec34ca7dce3b225411f133e72d9d4c658931f3a4",
+  "original_bytes": 12763,
+  "sanitized_sha256": "50fa5354565759d52d0f338952ac8e31e8d64f616474dcb44498eede74b4e5b6",
+  "sanitized_bytes": 11774,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-03-cotovelo-frontal.jpg": {
+  "key": "antes-03-cotovelo-frontal",
+  "pose": "cotovelo_flexionado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "f0eb57a8cf26df8989f6b606adb06c0803083891b60bfebf9bd85dceec5a688e",
+  "original_bytes": 12322,
+  "sanitized_sha256": "39b9e452789f5920b0e519dd0a50363e97697939d876d4ea1c479c40afea554f",
+  "sanitized_bytes": 11337,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-04-braco-abaixado-frontal.jpg": {
+  "key": "antes-04-braco-abaixado-frontal",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "47ad649ba4cbf68f1c94c410679bd15b88da0e68ee7d93b40798812436a5b7ae",
+  "original_bytes": 11738,
+  "sanitized_sha256": "510ebbafa849349b1efb18bba509056931818c9c9d28d306ca5ce15a070d4e61",
+  "sanitized_bytes": 10740,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-05-joelho-lateral.jpg": {
+  "key": "antes-05-joelho-lateral",
+  "pose": "joelho_flexionado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "42a32c79194239d1927058c3f5e867c57cc78eca6c08a617586bcb0f041d3faa",
+  "original_bytes": 11402,
+  "sanitized_sha256": "bf1f8395cc3457b7e243c11db7c145231f8ec25ced9167d33d99836101587110",
+  "sanitized_bytes": 10387,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-06-agachamento-lateral.jpg": {
+  "key": "antes-06-agachamento-lateral",
+  "pose": "agachamento",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "34f17519aae7b5e5d0307d74d297d5bdc036e613f8cf2c77da3c7f41b6502ccc",
+  "original_bytes": 10688,
+  "sanitized_sha256": "9a5141d496a959ec33a544dd61399c822e5f283a0ab4ef6d0194b154c9ed74b3",
+  "sanitized_bytes": 9692,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-close-abaixado-cava-wireframe.jpg": {
+  "key": "antes-close-abaixado-cava-wireframe",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "f772ad556e8a0975a72386873ec85be076f1b97cfbd55e484ca82d135090f89f",
+  "original_bytes": 20144,
+  "sanitized_sha256": "a20f00dd3b743d5c52827c2adae164411b2bd8ccdb8d6585030444e05c762e29",
+  "sanitized_bytes": 19576,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-antes-close-axila-abaixado-wireframe.jpg": {
+  "key": "antes-close-axila-abaixado-wireframe",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "feb08ec91468925293ed3930128646e1ed779e9ca13fc606d59afae7d6eff254",
+  "original_bytes": 27296,
+  "sanitized_sha256": "e32bd7582bcdf29c779f756b4fd4c64223b0d013c60f4397509ac8948b3f67a2",
+  "sanitized_bytes": 26714,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-01-repouso-frontal.jpg": {
+  "key": "depois-01-repouso-frontal",
+  "pose": "repouso",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "3a9e0f8d6be30508ec39690f9c76c9e90d3f3feda449bae3d556739f534191ab",
+  "original_bytes": 13357,
+  "sanitized_sha256": "8a969e2f35513faeffa18e72e7881ff61fab22a8200e732f8653d4945e3dd488",
+  "sanitized_bytes": 12350,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-02-braco-elevado-frontal.jpg": {
+  "key": "depois-02-braco-elevado-frontal",
+  "pose": "braco_elevado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "2ce0a6880cbb5220ccd283ccdd9db2b8578b65aabc670cf84fd70e4106b2d17d",
+  "original_bytes": 12763,
+  "sanitized_sha256": "9e8e77f23e1506756e1354781a80affe2cda74d0c02edde03a5bfe63578b69a1",
+  "sanitized_bytes": 11774,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-03-cotovelo-frontal.jpg": {
+  "key": "depois-03-cotovelo-frontal",
+  "pose": "cotovelo_flexionado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "601be7f44ab63f3d7585cb2223fe066c9aaf1bbb0f2e4dc1487b3fe217552ccb",
+  "original_bytes": 12322,
+  "sanitized_sha256": "d8d8a2b855973dcd6cce66de065b7f784fd6072fd0ca4a0ef9a804ea2bbc6cd5",
+  "sanitized_bytes": 11337,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-04-braco-abaixado-frontal.jpg": {
+  "key": "depois-04-braco-abaixado-frontal",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "f390c94ac4a108f0eb16829cb1a0544b5829d528e596c162b83bb47120a66dc9",
+  "original_bytes": 11738,
+  "sanitized_sha256": "db05b0cb7802ad18e6ec423e532882345a819ccefe8ab7ad68e95c3d1d8ce273",
+  "sanitized_bytes": 10740,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-05-joelho-lateral.jpg": {
+  "key": "depois-05-joelho-lateral",
+  "pose": "joelho_flexionado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "4b87ae166467ba28842e6526852c3923598d72e74ce52e668a9bbb6744976933",
+  "original_bytes": 11402,
+  "sanitized_sha256": "51efdcf8e11199cb62f0e494ac39e427d505f66e2c0d1b11d800a2782b7b76c0",
+  "sanitized_bytes": 10387,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-06-agachamento-lateral.jpg": {
+  "key": "depois-06-agachamento-lateral",
+  "pose": "agachamento",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "d7fab5a7071cf4ec04ab89fac67e6b34e6c17b66130756cf9ac6d040ba6bac60",
+  "original_bytes": 10688,
+  "sanitized_sha256": "f30feff0ee18ace3dfa5e375c7a618c971062817606081b58fb012f82c1f9dbb",
+  "sanitized_bytes": 9692,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-close-abaixado-cava-wireframe.jpg": {
+  "key": "depois-close-abaixado-cava-wireframe",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "d151899da13ea419388c3dff0c6fa249fa3a19e662a1c0b6efc18371ce1feb6d",
+  "original_bytes": 20144,
+  "sanitized_sha256": "34b6f9b1145d382b3dc9be697714c42b555b57da301acef23a62538ecbb27915",
+  "sanitized_bytes": 19576,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-depois-close-axila-abaixado-wireframe.jpg": {
+  "key": "depois-close-axila-abaixado-wireframe",
+  "pose": "braco_abaixado",
+  "tipo": "render Cycles CPU ortografico",
+  "original_sha256": "ec5e7c816c2f6d7913c587869b451ff9f89710c7e2ec30b74942132388b0e202",
+  "original_bytes": 27296,
+  "sanitized_sha256": "8565bdfc6ab61a629c72db0713033e5de76e304aed3b0eb591f475794575f90b",
+  "sanitized_bytes": 26714,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-heatmap-costas.png": {
+  "key": "guia-heatmap-costas",
+  "pose": "repouso",
+  "tipo": "scatter ortografico signed-distance (medicao)",
+  "original_sha256": "7475cc09f19e886adb0792cdbc9e58e4fa35dcd9c4f18c0b21bc636d5044c510",
+  "original_bytes": 7478,
+  "sanitized_sha256": "8f4100220c472e5030fac77b7e4ff745ebdee0a69031a366b1afd36a379b987c",
+  "sanitized_bytes": 8132,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-heatmap-frontal.png": {
+  "key": "guia-heatmap-frontal",
+  "pose": "repouso",
+  "tipo": "scatter ortografico signed-distance (medicao)",
+  "original_sha256": "58563cb4e0e1bde3b46201cd655d47e555ca8c188643f15afbc77dc08b394ae0",
+  "original_bytes": 7498,
+  "sanitized_sha256": "7571dc154973ba9385e8dff369df78ce00a2689f0eb851b356ed9910d4168389",
+  "sanitized_bytes": 8165,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-heatmap-lateral.png": {
+  "key": "guia-heatmap-lateral",
+  "pose": "repouso",
+  "tipo": "scatter ortografico signed-distance (medicao)",
+  "original_sha256": "0e5b9e4902f2f06d3b9aec2f171c55788ee696d032a792d05f06c619d928911d",
+  "original_bytes": 9107,
+  "sanitized_sha256": "11094574b764649ea26dc65a580395a96db649219c48bc3d13d112cf9429bdd6",
+  "sanitized_bytes": 9892,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-overlay-costas.png": {
+  "key": "guia-overlay-costas",
+  "pose": "repouso",
+  "tipo": "scatter ortografico (guia 276k nao renderizado em Cycles headless: OOM declarado)",
+  "original_sha256": "a1ce918c43840d6f6d611ef8b7b5993feef32f9b77c727e96f2287750ce33813",
+  "original_bytes": 8535,
+  "sanitized_sha256": "d00e0e738ba71d2d8409612f961c3a5bb11cfd450db8e03018e50d5873362368",
+  "sanitized_bytes": 11281,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-overlay-frontal.png": {
+  "key": "guia-overlay-frontal",
+  "pose": "repouso",
+  "tipo": "scatter ortografico (guia 276k nao renderizado em Cycles headless: OOM declarado)",
+  "original_sha256": "25f6fb37d740dca3848c9bcd7d7982b2da1530a54b9909e6ce21e22608baabce",
+  "original_bytes": 8538,
+  "sanitized_sha256": "5062d765c2aed0af0916b437d2ad46be65dfd416be6289e444c7283e9407c8e3",
+  "sanitized_bytes": 11315,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-overlay-lateral.png": {
+  "key": "guia-overlay-lateral",
+  "pose": "repouso",
+  "tipo": "scatter ortografico (guia 276k nao renderizado em Cycles headless: OOM declarado)",
+  "original_sha256": "949c4587afe20551257c6b14b3c1eb06f2c7971e148b4bb64b6cb21c201f8ed7",
+  "original_bytes": 10356,
+  "sanitized_sha256": "1736f122603729014b57d05fce6ce1b753e402ca152b3ee86747657200568193",
+  "sanitized_bytes": 13572,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ },
+ "cycle0008-guia-so-frontal.png": {
+  "key": "guia-so-frontal",
+  "pose": "repouso",
+  "tipo": "scatter ortografico (guia 276k nao renderizado em Cycles headless: OOM declarado)",
+  "original_sha256": "fa85fa371f5cfb043b114aea676d9fc4d44def8b5e335041afc191f1eb81477b",
+  "original_bytes": 5692,
+  "sanitized_sha256": "94902fda922af6e19d16d3569ac4861a7cb69639927ceb088cdb934c3ce01b67",
+  "sanitized_bytes": 7064,
+  "sanitizacao": "re-encode remove comentario/metadados JPEG (caminho pessoal); pixels preservados aprox q88"
+ }
+}

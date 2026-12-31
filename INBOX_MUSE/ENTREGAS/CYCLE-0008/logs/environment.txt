@@ -1,0 +1,3 @@
+VM Linux htch-runtime kernel 7.0.0-58-generic x86_64; Python 3.12.3
+PC Windows via MWBS-PC-Bridge v0.3.1 win32; Mixar 4.5.15 headless Cycles CPU; Brain 65336 entradas somente leitura
+GitHub head ordem ea7b06992c1e9dd347f6965bcf9e21ffe6a8293f; CYCLE-0007 488e7bc8406d8b8687f78c3a7d3b9132df961209

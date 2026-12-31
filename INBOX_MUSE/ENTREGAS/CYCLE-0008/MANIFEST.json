@@ -1,0 +1,237 @@
+{
+ "DELIVERY.md": {
+  "bytes": 4573,
+  "sha256": "290581a2d4cda95b4d26ee7532b422afbf1a289176f6ca63760c30a8e73e93b8",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "docs/FITTING-REMEDIATION.md": {
+  "bytes": 1854,
+  "sha256": "9e2b3a05731d23bfbf595246c7711b52c8b499a483091421f30119f18753b848",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "docs/MIRROR-RESOLUTION.md": {
+  "bytes": 1929,
+  "sha256": "6c6cefd10bcb6272fe6a8dde962ace8eab338394c8db2dac153b5eb8fdea98da",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "docs/SKIN-FILM-CORRESPONDENCE.md": {
+  "bytes": 2833,
+  "sha256": "96794c02ec41bd9cc58f92ca41cf1e61112e74e7d8f74105fa9296d7f5ef7aff",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "docs/SMART-CUT-FIX-REPORT.md": {
+  "bytes": 2878,
+  "sha256": "dc9f41f2fc3817c43cfc6eb0a32ba02bd21fd13a106558725802c50d2841b220",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "images-base64/cycle0008-antes-01-repouso-frontal.jpg.b64": {
+  "bytes": 16468,
+  "sha256": "4a6f9c48393da2e68d6c38b3152638567d57af4759ed705e4c732cb238b0c826",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-02-braco-elevado-frontal.jpg.b64": {
+  "bytes": 15700,
+  "sha256": "018fadc3588ccbb171cad339f4b85ffc417319a1e81c9e9c65650575786b6791",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-03-cotovelo-frontal.jpg.b64": {
+  "bytes": 15116,
+  "sha256": "0b5f2345fb84b4cbf9f9af01c3b5ac2b9ecf61b408a236bfb7a8d4102cd3b5aa",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-04-braco-abaixado-frontal.jpg.b64": {
+  "bytes": 14320,
+  "sha256": "d2fc375f804ff99f906e1920d97a574a0b9f9cec01fcce5a02e7fade678040df",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-05-joelho-lateral.jpg.b64": {
+  "bytes": 13852,
+  "sha256": "675a5fbafaa30521f0477bc8770d58a6e6320c17d0502114bec15af423e173a8",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-06-agachamento-lateral.jpg.b64": {
+  "bytes": 12924,
+  "sha256": "53c88b16d1d370bbfa0e2c84b489f04e1d1c60fa6b2b8f3d10aa81b5ad7db54f",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-close-abaixado-cava-wireframe.jpg.b64": {
+  "bytes": 26104,
+  "sha256": "5585bf622f18b020a5369cac85e4708b3583ac6218ecd1f1c49e829ce1c3d1e0",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-antes-close-axila-abaixado-wireframe.jpg.b64": {
+  "bytes": 35620,
+  "sha256": "589c3a5378defb839d9162f118de8a449411d4364197a1731d61b6e11a66af80",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-01-repouso-frontal.jpg.b64": {
+  "bytes": 16468,
+  "sha256": "7c12b518f90687513743459e2efc1dc97dc8b7e45a1f1df3d6e266ec2a2b2cee",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-02-braco-elevado-frontal.jpg.b64": {
+  "bytes": 15700,
+  "sha256": "b845180078f0ee45074132d856ee97e5104239245ef3a4241b8504b59029644b",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-03-cotovelo-frontal.jpg.b64": {
+  "bytes": 15116,
+  "sha256": "13afc8a18f3e886f3e8457e336a23b0b7b657bfd80414613ab23a04ebf3ce8a1",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-04-braco-abaixado-frontal.jpg.b64": {
+  "bytes": 14320,
+  "sha256": "9cf20ed9742197d5eae3b0834b2b725d0c6dec6cbb3d5dc8192c006fb81cd71d",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-05-joelho-lateral.jpg.b64": {
+  "bytes": 13852,
+  "sha256": "728e74e0ad5805a88ae5e11aa106e20aa36fa93453e53967fbe07c421664efd6",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-06-agachamento-lateral.jpg.b64": {
+  "bytes": 12924,
+  "sha256": "8f7eb3936e6bb82eee4fc6e31d417262868e4c83428d14ced08be23837c55d5e",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-close-abaixado-cava-wireframe.jpg.b64": {
+  "bytes": 26104,
+  "sha256": "feab4abf4bb98ed82700c7a8b0ed3634d862da3b389fb0628c9399a34c4557a4",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-depois-close-axila-abaixado-wireframe.jpg.b64": {
+  "bytes": 35620,
+  "sha256": "a4e81101a7a5d21c35b820a6992efccbbafbf8dc733c045f2dee93b27acde2c3",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-heatmap-costas.png.b64": {
+  "bytes": 10844,
+  "sha256": "776e9c721743a780d678ee9ab864080275631b56de2b55d2c826ef7ba72197e8",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-heatmap-frontal.png.b64": {
+  "bytes": 10888,
+  "sha256": "211f1041d4dd7e4d6e668507644f8995a295805c982a22c1ec2544ba8c70dfec",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-heatmap-lateral.png.b64": {
+  "bytes": 13192,
+  "sha256": "20d4f731925e2d203dfb202d5e41f90d1f015560a771829072dbaff81aaef4a2",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-overlay-costas.png.b64": {
+  "bytes": 15044,
+  "sha256": "244ef26c32077ba65350c20bcaf6e1445329fce69b5fc200b289a629f5d50a7c",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-overlay-frontal.png.b64": {
+  "bytes": 15088,
+  "sha256": "e00daa1bea65049600f5c227f2fa14ababb914146db9c160db408712a1af414f",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-overlay-lateral.png.b64": {
+  "bytes": 18096,
+  "sha256": "ac043c68938c671753913da2e5c443cd2597d43c68825b0ed83cede51f3b4ce4",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/cycle0008-guia-so-frontal.png.b64": {
+  "bytes": 9420,
+  "sha256": "9c690ecc4d76ab70926c2d4b08fbeab391f2276663a058661cc8999cf16400de",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "images-base64/manifest.json": {
+  "bytes": 11820,
+  "sha256": "e1fa0bd4312f3766b8224b79a739e5bdcab0785c42b60edabcf0912fb1bfb28a",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/audit-run1.log": {
+  "bytes": 13927,
+  "sha256": "c4a04e8d54f241597e6d51a8520ae004ea148361b21af32fdb9c777bfb214faa",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/audit-run2.log": {
+  "bytes": 13927,
+  "sha256": "f1b58271b738a08ce9b1514fdb609b111aba80991f9fce5ce0096f63c4201b24",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/environment.txt": {
+  "bytes": 295,
+  "sha256": "4323e9d108973616ae9c042bff499a43a2594ec3b851e2141ca8ee53a0f670ed",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/smartcut-run1.log": {
+  "bytes": 1529,
+  "sha256": "4a6e9fbdec306385b404c403b52c617d1134a9a5586d56adfae6d53edfb9379d",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/smartcut-run2.log": {
+  "bytes": 1529,
+  "sha256": "4a6e9fbdec306385b404c403b52c617d1134a9a5586d56adfae6d53edfb9379d",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/test-output.txt": {
+  "bytes": 2039,
+  "sha256": "452896e1570e4259702d26df3a60d782615eca439576d8d909e9088b9c1fcc4c",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "logs/visao-preflight.txt": {
+  "bytes": 9651,
+  "sha256": "7be650168ba9138a37613fb206700c9df5b6d98865bb7d57538af3b39fe6779d",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "metrics/cycle0008-metrics-run1.json": {
+  "bytes": 863560,
+  "sha256": "b8bb048a517fd8c5b317613721139bd68990d9655f2ab2e55c7359d4854c4262",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "metrics/cycle0008-metrics-run2.json": {
+  "bytes": 863560,
+  "sha256": "7e6880e0247c07c823623c57481e5170d2545cd3cad1d51fdc95688c760939e2",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "source/audit/cycle0008_audit.py": {
+  "bytes": 71312,
+  "sha256": "e2a0cf659c433dcbb980e9f39b18d26afaed758e5873e0df0555d04214acfb67",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "source/diff/audit-cycle0007-to-cycle0008.diff": {
+  "bytes": 78691,
+  "sha256": "68eeafc2567baebf6b17bb95f955b7edc924208ed759f69ea4629c7d0938605b",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "source/diff/smart-cut-cycle0007-to-cycle0008.diff": {
+  "bytes": 35973,
+  "sha256": "8d7abd6f65176ba265de2713913e7aab77a2c6e4c9899ec71bd2b8ffce2d7d27",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "source/garment-forge-validation/fitting_validation.py": {
+  "bytes": 2895,
+  "sha256": "70c2ff3ea1a2eb6e49f17ca234f940e0f037cbefa084c4ab2cdda6bada06f5ff",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "source/scanner/anatomical_proximity.py": {
+  "bytes": 19004,
+  "sha256": "3f1577de7ddb4adeb43ba6999f2c64e9c6b4e4df40c9ebfbfee371965bd7e2a1",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "source/smart-cut/smart_cut_pattern_math.py": {
+  "bytes": 27052,
+  "sha256": "bc98f1d6fc0f03ae1d293082c3828c869b7e31fcb7551afb2faaf17340302f14",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "tests/REPRODUCAO.md": {
+  "bytes": 1576,
+  "sha256": "626ed78d26d08e7837632bebe0af963c2e6ea509a802277c871704200c68a438",
+  "provenance": "evidence/unchanged input (see DELIVERY.md)"
+ },
+ "tests/test_cycle0008.py": {
+  "bytes": 2547,
+  "sha256": "4567a2ce4ea8e38b9b8a39cf8fefcb49024a8dd99d16ddcd983e3334ea152d6e",
+  "provenance": "CYCLE-0008 developed/modified"
+ },
+ "tests/test_smart_cut_pattern_math.py": {
+  "bytes": 10533,
+  "sha256": "3afc57388e65ac5556c9e946c6597dfe3b991c1e96a77884f1cfc79c4419cbf0",
+  "provenance": "CYCLE-0008 developed/modified"
+ }
+}
