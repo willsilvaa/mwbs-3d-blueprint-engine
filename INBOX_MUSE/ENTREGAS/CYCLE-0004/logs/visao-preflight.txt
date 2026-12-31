@@ -1,0 +1,121 @@
+# MWBS Visão de Ferramentas — 2026-12-31T03:32:01+00:00
+Peça atual: **CYCLE-0004 correcao geometria deformacao sueter calca ombro cotovelo gancho joelho**
+
+## Bridge: CONECTADO v0.3.1 (win32)
+Ferramentas Bridge (33): bridge_info, bridge_config, list_directory, read_text_file, search_project_text, create_directory, write_text_file, replace_text_file, run_project_task, read_image_file, write_image_asset, convert_image_to_png, run_visual_workflow, dev_server_control, list_windows, capture_window, control_window, launch_app, terminal_execute, terminal_unrestricted, chrome_general_native_login, chrome_general_status, chrome_general_tabs, chrome_general_snapshot, chrome_general_action, stitch_status, stitch_read, stitch_design, unity_session, mixar_mcp, mixar_session, brain_session, agents_session
+
+## Mixar: {"mode": "MIXAR_ACTIVE", "active": true, "connected": true, "availableTools": 90, "toolNames": ["add_rule", "ancestors", "append_library_asset", "arrange_moodboard_grid", "children", "create_layered_material", "crop_moodboard_image", "descendants", "describe_object", "detect_turnaround_views", "enqueue_generation", "execute_bpy_script", "export_asset", "export_moodboard_images", "export_scene", "f
+Ferramentas Mixar vivas (90): add_rule, ancestors, append_library_asset, arrange_moodboard_grid, children, create_layered_material, crop_moodboard_image, descendants, describe_object, detect_turnaround_views, enqueue_generation, execute_bpy_script, export_asset, export_moodboard_images, export_scene, find_animation_presets, game_add_marker, game_build, game_configure, game_guide, game_playtest, game_playtest_status, game_preview, game_publish, game_publish_status, game_script, game_set_entities, game_setup_character, game_setup_vehicle, game_setup_world, game_status, get_all_queue_status, get_generation_concurrency, get_generation_params, get_object_details, get_operation, get_paint_channels, get_paint_layer_stack, import_terrain_asset, inspect_assembly, inspect_geometry, inspect_mesh_seams, inspect_moodboard_image, inspect_spatial_constraints, inspect_uv_map, list_library_assets, list_moodboard_images, list_operations, list_rules, list_scene_meshes, list_terrain_assets, measure_groups, mixar_call_status, mixar_credit_balance, mixar_guide, mixar_project_open, mixar_projects, mixar_scene_close, mixar_scene_new, mixar_scene_switch, mixar_scenes, mixar_status, mixar_tool_catalog, mixar_tool_quote, mixar_ui_act, mixar_ui_call_status, mixar_ui_context, mixar_ui_observe, mixar_ui_wait, move_groups, operation_history_summary, operations_for_object, place_camera, poll_generation, remove_paint_layer, remove_rule, render_scene_image, render_scene_video, render_viewport, roots, scene_hierarchy, scene_overview, search_asset_library, search_documentation, set_layer_channel_override, set_paint_layer_parameters, toggle_layer_visibility, update_rule, view_image, view_moodboard_video
+
+## Brain: {"mode": "BRAIN_ACTIVE", "active": true, "root": "<PC_HOME>\\REA-GAME\\TheForest_Unity6_MCP", "rootExists": true, "indexFile": "<PC_HOME>\\MWBS-PC-Bridge-v0.1\\mwbs-pc-bridge\\reports\\brain-index.json", "total": 65336, "byCategory": {"brain-doc": 25561, "quality-gate": 421, "addon-info": 67, "texture": 4996, "internet-research": 8, "node-recipe": 21, "auto-tooling": 378, "mo
+- Regra «wireframe conjunto primeiro»: {
+  "query": "wireframe conjunto primeiro",
+  "indexHits": [],
+  "contentHits": []
+}
+- Regra «malha unica procedural»: {
+  "query": "malha unica procedural",
+  "indexHits": [],
+  "contentHits": []
+}
+- Regra «V111 vistoria»: {
+  "query": "V111 vistoria",
+  "indexHits": [],
+  "contentHits": []
+}
+- Regra «V139 multivista»: {
+  "query": "V139 multivista",
+  "indexHits": [],
+  "contentHits": []
+}
+- Regra «shader textura procedural»: {
+  "query": "shader textura procedural",
+  "indexHits": [],
+  "contentHits": []
+}
+
+## Varredura do ecossistema (antes de qualquer manual)
+- Mixar catálogo vivo: 90 ferramentas
+- Mixar addons instalados (26): MBLab, MixarVarredura, bl_ext.user_default.mwbs_multiview_sdf, bl_pkg, cycles, garment_forge, hydra_storm, io_anim_bvh, io_curve_svg, io_mesh_uv_layout, io_scene_fbx, io_scene_gltf2, mwbs_blueprint_anatomy, mwbs_brain, mwbs_hair_drape_wire_v467, mwbs_hair_flow_refine_v468, mwbs_hair_profile_engine_v456, mwbs_hair_radial_360_v466, mwbs_hair_root_flow_v436, mwbs_hair_strand_forge_v432, mwbs_hair_undercoat_v457, node_wrangler, pose_library, rigify, ui_translate, viewport_vr_preview
+- **ADDONS RELEVANTES À PEÇA (usar primeiro, nome real do inventário):**
+  - `MBLab` — criação de personagens (MB-Lab: templates humano/anime, morphs, rig, cabelo)
+  - `garment_forge` — roupa procedural / anime stylize sobre personagem
+- Brain: regras/instruções dos addons acima (buscas abaixo) + V287 Internet Solution Engine
+  - Brain «V287 internet solution engine»: {
+  "query": "V287 internet solution engine",
+  "indexHits": [
+    {
+      "path": "BR_Brain/AUTO_TOOLING/research_adapter.py",
+      "type": "file",
+      "category": "internet-research",
+      "ext": ".py",
+      "size
+  - Brain «MBLab»: {
+  "query": "MBLab",
+  "indexHits": [
+    {
+      "path": "BR_Brain/AUDITS/v240_mblab_ops_discovery.mjs",
+      "type": "file",
+      "category": "addon-info",
+      "ext": ".mjs",
+      "size": 543,
+      "mtime": "202
+  - Brain «garment_forge»: {
+  "query": "garment_forge",
+  "indexHits": [
+    {
+      "path": "BR_Brain/AUDITS/V289_GARMENT_FORGE_FIRST_TACTICAL_WEARABLES_QA_20261102.md",
+      "type": "file",
+      "category": "quality-gate",
+      "ext": ".md",
+- Saída se nada local cobrir: **V287 Internet Solution Engine** (Brain) — não gerar nada ruim
+- Ferramentas locais (skills custom): codegraph, complete_scope_tool_coupling, cross_muse_joint_execution, find-skills, google_ai_studio_build_rounds, motion_graphics_production, mwbs-agents, mwbs-logo-designer, mwbs-visao-ferramentas, paired_pc_task_operation, processo-3d-mwbs, rendered_output_verification
+- Ferramentas locais (motion tools): __pycache__, batch.py, feval.py, flow.py, gem.py, gen1.py, gen_all.py
+- Ferramentas locais (conectores custom): custom.github_approval_timing, custom.mwbs-pc-bridge
+- Flow/Nano Banana 3 (aba Chrome via Bridge): erro: {"content": [{"type": "text", "text": "Operacao bloqueada/falhou: fetch failed"}], "isError": true}
+
+## Regras locais
+- DESIGN motion: ok (17988 bytes)
+- APRENDIZADOS treinamento: ok (18430 bytes)
+- Skill motion: ok (17211 bytes)
+- Skill processo 3D: ok (5244 bytes)
+- Skill visão (esta): ok (5433 bytes)
+
+## Procedimentos obrigatórios
+- [ ] PRE-FLIGHT: rodar esta visão antes de qualquer construção 3D/motion
+- [ ] VARREDURA COMPLETA antes de manual: Mixar (catálogo + addons instalados), Brain (+V287 internet), ferramentas locais, Flow/Nano Banana 3
+- [ ] ADDON EXISTENTE PRIMEIRO: manual só se o addon não cobrir, declarado com evidência do que foi consultado
+- [ ] PENSAR ANTES DE AGIR: plano de escolha registrado antes de construir; listar tipos de corpos/templates reais do addon e testar candidatos descartáveis (rosto+corpo) abrindo imagens — template anime masculino tem rosto feminino (provado 2026-12-30); homem = human_male_base + personagem masculino real
+- [ ] Se nada local cobrir: V287 Internet Solution Engine (Brain) é a saída — não gerar nada ruim
+- [ ] ROUPA (Brain GARMENT_FORGE ALGORITMO_EXTRUSAO_PROCEDURAL): wireframe/Airframe desenhando a roupa envolvendo a pele -> gerar roupa por extrusão de contornos -> acessórios -> vistoria
+- [ ] Consultar Brain (guide/regras/gates) e catálogo vivo do Mixar antes da peça
+- [ ] ALGORITMO DE IMAGEM (Garment Forge V315/V321 + Reference Image Match + Blueprint Anatomy): com referencia, rodar read_silhouette/build_job na imagem como entrada de calculo (bbox, spans por linha, loops), render isolado fundo claro, comparar spans referencia x render e corrigir pelos numeros antes de detalhe
+- [ ] Wireframe do conjunto inteiro primeiro, folgas declaradas
+- [ ] MALHA ÚNICA PROCEDURAL: separado só destacável (parafuso, telha, tampa que abre)
+- [ ] Biblioteca/assets existentes antes de fabricar
+- [ ] Textura/shader por nós procedurais em cada elemento (qualidade absurda, custo zero)
+- [ ] Animação nasce com a peça, pivô correto (V141); lógica física (V138)
+- [ ] KIT DE MOVIMENTO DE PERSONAGENS (Marcelo 2026-12-30, reel ezectech): ~/workspace/motion-graphics/kit-movimento-personagens/ — 12 comandos (GAIT heel-toe, FOOT LOCKING, COUNTER-ROTATION, OVERLAPPING ACTION, ADDITIVE LEAN, STRIDE WARPING, ANTICIPATION, HANG TIME, LANDING RECOVERY, HAND IK, INERTIALIZATION, ACTIVE RAGDOLL); plano escolhe os aplicaveis, UM POR VEZ com prova em imagem e medicao do movimento antes do proximo; rig FK sem IK nativo = foot locking/hand IK por keyframe calculado e medido; ragdoll fisico total e frente com gate
+- [ ] Câmera dirigida sem perder o assunto; storyboard antes de vídeo
+- [ ] Sem legenda/título/marca fixa na tela salvo pedido do Marcelo no vídeo
+- [ ] Vistoria separada de quem construiu, multivista (V111/V139); HOLD sem imagem limpa
+- [ ] Autocrítica registrada por peça: o que do ecossistema ficou sem usar e por quê; erro vira correção do ecossistema
+- [ ] Salvar cena antes de render longo; nunca apagar versões
+- [ ] Custo zero via MCP: construir/gerenciar no Mixar é grátis, nada de crédito
+
+## Checklist da peça: CYCLE-0004 correcao geometria deformacao sueter calca ombro cotovelo gancho joelho
+- [ ] VARREDURA COMPLETA feita: catálogo+addons Mixar, Brain+V287, locais, Flow
+- [ ] ADDON EXISTENTE PRIMEIRO (nome real acima); manual só declarado com evidência
+- [ ] PLANO DE ESCOLHA antes de construir: candidatos reais listados, teste descartável aberto, escolha justificada contra referência/spans
+- [ ] Brain + catálogo consultados nesta peça
+- [ ] ALGORITMO DE IMAGEM: referencia como entrada de calculo (V315/V321 spans/loops), render isolado fundo claro, spans comparados e correcao pelos numeros
+- [ ] Wireframe/posição conferidos contra a referência
+- [ ] Malha única procedural (separado só se destacável)
+- [ ] Textura/shader por nós, cor conferida
+- [ ] Pivô/animação nascendo com a peça
+- [ ] Vistoria visual abrindo a imagem (não só número)
+- [ ] Autocrítica registrada; defeito corrigido ou HOLD declarado
+- [ ] Autocrítica do ecossistema: o que ficou sem usar e por quê
+- [ ] ORDEM DA ROUPA: wireframe/Airframe envolvendo a pele primeiro
+- [ ] Só depois gerar a roupa sobre o wireframe (extrusão de contornos)
+- [ ] Acessórios depois da roupa; vistoria sem atravessar pele/móvel

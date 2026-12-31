@@ -1,0 +1,63 @@
+{
+ "metodo": "mixar_scene_new (aba separada) + append exato dos 147 objetos da copia via bpy.data.libraries.load nessa aba; open_mainfile bloqueado pelo sandbox do execute_bpy_script (erro registrado), entao a aba viva contem os objetos exatos da copia, nao o arquivo aberto como documento",
+ "aba_cena": "CYCLE0004_TESTCOPY_v72",
+ "session": "5b4f6af1-8be5-4048-8da6-44ba822fc1d1",
+ "shown": true,
+ "bound": true,
+ "outras_abas_intactas": [
+  {
+   "name": "TREINAMENTO_3D_RODADA_01.003",
+   "session": "486d49e2-eacb-45a4-9f7d-f29eda8e4f2e"
+  },
+  {
+   "name": "CYCLE0002_AUDIT_v72_TESTCOPY",
+   "session": "b099b65d-bbe5-4919-a4f4-712dcdd61150"
+  }
+ ],
+ "arquivo_fonte_copia": "homem-human-v72-blueprint-fit_CYCLE0004_TESTCOPY.blend",
+ "sha256_copia_antes_e_depois_da_aba": "a12722ac11495fc444e45cf72fda98405a1d0d5fb836906c33a212defeb98d75",
+ "sha256_original": "ed56f1f08cab2ae5b65d6dc12b95840e6a362cbdcedeb8abeb484fb98cf0548a",
+ "objetos_na_aba": 149,
+ "objetos_append_da_copia": 147,
+ "nota_sufixos": "nomes ganharam sufixo (.002/.003) porque datablocks homonimos ja existiam no desktop; identidade provada por mesh_hash identico ao JSON run2, nao pelo nome",
+ "objetos_medidos_vivos": {
+  "m_la01.002": {
+   "verts": 17996,
+   "faces": 17074,
+   "mesh_hash": "ce9e19911eaaa3e5dbca29a403e6922bd9df811026307295d0c4abe4660a0695"
+  },
+  "GF_homem_roupa_sueter.003": {
+   "verts": 1387,
+   "faces": 1374,
+   "quads": 1268,
+   "tris": 106,
+   "ngons": 0,
+   "mesh_hash": "b315f18da93f94f289f5b596842efe7e73779a89e73d6b954785258e562bb727",
+   "solidify_thickness_mm_bpy": 3.5,
+   "solidify_offset": 0.0,
+   "nota": "get_object_details mostra thickness 0.004 por arredondamento a 3 casas; bpy exato = 0.0035"
+  },
+  "GF_homem_roupa_calca.003": {
+   "verts": 1390,
+   "faces": 1320,
+   "quads": 1318,
+   "tris": 2,
+   "ngons": 0,
+   "mesh_hash": "113d15a20c2ecd336d96434443d33783bfa314269864ea798f55968de5161cc6",
+   "solidify_thickness_mm_bpy": 3.5,
+   "solidify_offset": 0.0
+  }
+ },
+ "overview": "logs/live-overview.json",
+ "hierarchy": "logs/live-hierarchy.json",
+ "details": "logs/live-details.json",
+ "screenshot_render_viewport": {
+  "ref": "55af2466ced21300",
+  "width": 1024,
+  "height": 768,
+  "engine": "CYCLES",
+  "camera": "AUDIT4_cam",
+  "nota": "captura da cena viva exata; renders antes/depois em images-base64/"
+ },
+ "salvou_na_aba": false
+}

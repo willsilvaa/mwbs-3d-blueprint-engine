@@ -1,0 +1,429 @@
+{
+ "GF_homem_roupa_sueter.003": {
+  "objects": [
+   {
+    "name": "GF_homem_roupa_sueter.003",
+    "type": "MESH",
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "visible": true,
+    "bbox_center": [
+     -0.001,
+     -0.024,
+     1.308
+    ],
+    "bbox_size": [
+     1.048,
+     0.3,
+     0.609
+    ],
+    "bbox_min": [
+     -0.525,
+     -0.174,
+     1.004
+    ],
+    "bbox_max": [
+     0.523,
+     0.126,
+     1.613
+    ],
+    "parent": "m_la01_skeleton.002",
+    "materials": [
+     "GF_homem_sueter_verde_trico.003",
+     "GF_homem_barra_creme_canelada.003",
+     "GF_homem_creme_canelado.003"
+    ],
+    "mesh": {
+     "vertices": 1387,
+     "edges": 2763,
+     "faces": 1374,
+     "uv_layers": [
+      "UVMap"
+     ],
+     "tris": 106,
+     "quads": 1268,
+     "ngons": 0,
+     "non_manifold_edges": 136,
+     "topology_scan": {
+      "status": "complete"
+     },
+     "shape_keys": [
+      "Basis",
+      "corr_braco_elevado",
+      "corr_cotovelo",
+      "corr_joelho",
+      "corr_agachamento"
+     ],
+     "vertex_groups": [
+      "pelvis",
+      "spine01",
+      "spine02",
+      "spine03",
+      "clavicle_L",
+      "clavicle_R",
+      "upperarm_L",
+      "upperarm_R",
+      "lowerarm_R",
+      "neck",
+      "lowerarm_L"
+     ]
+    },
+    "modifiers": [
+     {
+      "name": "armature_roupa",
+      "type": "ARMATURE",
+      "properties": {
+       "object": "m_la01_skeleton.002"
+      }
+     },
+     {
+      "name": "espessura_tecido",
+      "type": "SOLIDIFY",
+      "properties": {
+       "thickness": 0.004,
+       "offset": 0.0
+      }
+     },
+     {
+      "name": "normais_ponderadas",
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "custom_properties": {
+     "garment_forge": "extrusao por loops V295/V296; malha unica; folga tronco 22mm+",
+     "blueprint_fit": "fit v72 cava reconstruida + colisao em pose; ver BLUEPRINT_FIT_V72_JSON"
+    }
+   }
+  ],
+  "not_found": [],
+  "materials": [
+   "GF_homem_barra_creme_canelada.003",
+   "GF_homem_creme_canelado.003",
+   "GF_homem_sueter_verde_trico.003"
+  ]
+ },
+ "GF_homem_roupa_calca.003": {
+  "objects": [
+   {
+    "name": "GF_homem_roupa_calca.003",
+    "type": "MESH",
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "visible": true,
+    "bbox_center": [
+     0.0,
+     -0.024,
+     0.605
+    ],
+    "bbox_size": [
+     0.526,
+     0.295,
+     1.012
+    ],
+    "bbox_min": [
+     -0.263,
+     -0.171,
+     0.099
+    ],
+    "bbox_max": [
+     0.263,
+     0.123,
+     1.111
+    ],
+    "parent": "m_la01_skeleton.002",
+    "materials": [
+     "GF_homem_jeans_navy.003",
+     "GF_homem_jeans_cos_navy.003"
+    ],
+    "mesh": {
+     "vertices": 1390,
+     "edges": 2711,
+     "faces": 1320,
+     "uv_layers": [
+      "UVMap"
+     ],
+     "tris": 2,
+     "quads": 1318,
+     "ngons": 0,
+     "non_manifold_edges": 144,
+     "topology_scan": {
+      "status": "complete"
+     },
+     "shape_keys": [
+      "Basis",
+      "corr_braco_elevado",
+      "corr_cotovelo",
+      "corr_joelho",
+      "corr_agachamento"
+     ],
+     "vertex_groups": [
+      "pelvis",
+      "spine02",
+      "spine01",
+      "thigh_twist_L",
+      "thigh_twist_R",
+      "thigh_L",
+      "thigh_R",
+      "calf_L",
+      "calf_twist_L",
+      "calf_R",
+      "calf_twist_R"
+     ]
+    },
+    "modifiers": [
+     {
+      "name": "armature_roupa",
+      "type": "ARMATURE",
+      "properties": {
+       "object": "m_la01_skeleton.002"
+      }
+     },
+     {
+      "name": "espessura_tecido",
+      "type": "SOLIDIFY",
+      "properties": {
+       "thickness": 0.004,
+       "offset": 0.0
+      }
+     },
+     {
+      "name": "normais_ponderadas",
+      "type": "WEIGHTED_NORMAL"
+     }
+    ],
+    "custom_properties": {
+     "garment_forge": "extrusao por loops V295/V296; malha unica ramificada; folga 20mm+",
+     "blueprint_fit": "fit v72 cava reconstruida + colisao em pose; ver BLUEPRINT_FIT_V72_JSON"
+    }
+   }
+  ],
+  "not_found": [],
+  "materials": [
+   "GF_homem_jeans_cos_navy.003",
+   "GF_homem_jeans_navy.003"
+  ]
+ },
+ "m_la01.002": {
+  "objects": [
+   {
+    "name": "m_la01.002",
+    "type": "MESH",
+    "location": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rotation_euler": [
+     0.0,
+     -0.0,
+     0.0
+    ],
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "visible": true,
+    "bbox_center": [
+     0.0,
+     -0.05,
+     0.913
+    ],
+    "bbox_size": [
+     1.183,
+     0.316,
+     1.83
+    ],
+    "bbox_min": [
+     -0.592,
+     -0.208,
+     -0.002
+    ],
+    "bbox_max": [
+     0.592,
+     0.108,
+     1.828
+    ],
+    "parent": "m_la01_skeleton.002",
+    "materials": [
+     "MBlab_eyelash.002",
+     "MBlab_generic.005",
+     "MBlab_pupil.002",
+     "MBlab_human_eyes.002",
+     "MBlab_cornea.002",
+     "MBLab_Iris_V4.002",
+     "MBLab_skin3.002",
+     "MBLab_tongue.002",
+     "MBlab_human_teeth.002",
+     "MBLab_nails.002"
+    ],
+    "mesh": {
+     "vertices": 17996,
+     "edges": 34925,
+     "faces": 17074,
+     "uv_layers": [
+      "UVMap",
+      "Eyes_map1",
+      "Eyes_map2",
+      "Eyes_cornea",
+      "Eyes_iris"
+     ],
+     "tris": 0,
+     "quads": 17074,
+     "ngons": 0,
+     "non_manifold_edges": 1554,
+     "topology_scan": {
+      "status": "complete"
+     },
+     "vertex_groups": [
+      "calf_L",
+      "calf_R",
+      "calf_twist_L",
+      "calf_twist_R",
+      "clavicle_L",
+      "clavicle_R",
+      "foot_L",
+      "foot_R",
+      "hand_L",
+      "hand_R",
+      "head",
+      "index00_L",
+      "index00_R",
+      "index01_L",
+      "index01_R",
+      "index02_L",
+      "index02_R",
+      "index03_L",
+      "index03_R",
+      "lowerarm_L",
+      "lowerarm_R",
+      "lowerarm_twist_L",
+      "lowerarm_twist_R",
+      "middle00_L",
+      "middle00_R",
+      "middle01_L",
+      "middle01_R",
+      "middle02_L",
+      "middle02_R",
+      "middle03_L",
+      "middle03_R",
+      "neck",
+      "pelvis",
+      "pinky00_L",
+      "pinky00_R",
+      "pinky01_L",
+      "pinky01_R",
+      "pinky02_L",
+      "pinky02_R",
+      "pinky03_L",
+      "pinky03_R",
+      "ring00_L",
+      "ring00_R",
+      "ring01_L",
+      "ring01_R",
+      "ring02_L",
+      "ring02_R",
+      "ring03_L",
+      "ring03_R",
+      "spine01",
+      "spine02",
+      "spine03",
+      "thigh_L",
+      "thigh_R",
+      "thigh_twist_L",
+      "thigh_twist_R",
+      "thumb01_L",
+      "thumb01_R",
+      "thumb02_L",
+      "thumb02_R",
+      "thumb03_L",
+      "thumb03_R",
+      "toes_L",
+      "toes_R",
+      "upperarm_L",
+      "upperarm_R",
+      "upperarm_twist_L",
+      "upperarm_twist_R"
+     ]
+    },
+    "modifiers": [
+     {
+      "name": "mbastlab_armature",
+      "type": "ARMATURE",
+      "properties": {
+       "object": "m_la01_skeleton.002"
+      }
+     },
+     {
+      "name": "mbastlab_corrective_modifier",
+      "type": "CORRECTIVE_SMOOTH"
+     },
+     {
+      "name": "mbastlab_subdvision",
+      "type": "SUBSURF",
+      "properties": {
+       "levels": 2,
+       "render_levels": 3
+      }
+     },
+     {
+      "name": "mbastlab_displacement",
+      "type": "DISPLACE",
+      "properties": {
+       "strength": 0.01,
+       "mid_level": 0.5
+      },
+      "show_viewport": false
+     },
+     {
+      "name": "colisao_cabelo",
+      "type": "COLLISION"
+     }
+    ],
+    "custom_properties": {
+     "manuellab_id": "m_la01",
+     "manuellab_rig": "base"
+    }
+   }
+  ],
+  "not_found": [],
+  "materials": [
+   "MBLab_Iris_V4.002",
+   "MBLab_nails.002",
+   "MBLab_skin3.002",
+   "MBLab_tongue.002",
+   "MBlab_cornea.002",
+   "MBlab_eyelash.002",
+   "MBlab_generic.005",
+   "MBlab_human_eyes.002",
+   "MBlab_human_teeth.002",
+   "MBlab_pupil.002"
+  ]
+ }
+}

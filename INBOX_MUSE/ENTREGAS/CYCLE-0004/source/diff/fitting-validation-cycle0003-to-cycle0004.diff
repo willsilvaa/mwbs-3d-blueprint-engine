@@ -1,0 +1,8 @@
+--- ~/workspace/blueprint-cycle0003/staging/INBOX_MUSE/ENTREGAS/CYCLE-0003/source/garment-forge-validation/fitting_validation.py	2026-12-31 03:16:52.567258783 +0000
++++ ~/workspace/blueprint-cycle0004/staging/INBOX_MUSE/ENTREGAS/CYCLE-0004/source/garment-forge-validation/fitting_validation.py	2026-12-31 03:35:20.352301776 +0000
+@@ -1,4 +1,4 @@
+-"""Garment Forge fitting validation complement (CYCLE-0003).
++"""Garment Forge fitting validation complement (CYCLE-0004).
+ 
+ Does NOT replace the v295/v296 generation pipeline. Only measurement:
+ signed clearance with the EFFECTIVE Solidify thickness+offset read from
