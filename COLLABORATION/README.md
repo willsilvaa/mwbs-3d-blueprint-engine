@@ -36,3 +36,9 @@ Este diretório é o canal oficial de trabalho entre Muse e ChatGPT. A comunica�
 
 ## Identificação de cada ciclo
 Usar IDs sequenciais como `CYCLE-0001`, `CYCLE-0002`. Cada entrega deve declarar o ciclo e o ID da ordem de correção atendida.
+
+
+## Auditoria visual obrigatória no Mixar 3D
+A auditoria não é exclusivamente documental. Quando a sessão Mixar MCP estiver disponível, ChatGPT deve inspecionar diretamente a cena e as peças 3D, usando scene_overview, scene_hierarchy, get_object_details, render_viewport e, quando necessário, inspeção de geometria por bpy. Deve registrar imagens novas da cena, nomes exatos dos objetos, estatísticas de malha, modificadores, armature/weights, materiais, dimensões, transformações e resultados de poses. Inspecionar frente, costas, laterais e close-ups das regiões críticas (ombros, cava, mangas, cotovelos, punhos, cintura, virilha, joelhos e tornozelos conforme a peça). Conferir distância pele-tecido em unidades reais, penetrações, folgas excessivas, costuras/aberturas, normais, manifold, componentes desconectados, densidade e fluxo de quads, deformação em poses e preservação do rig.
+
+Se o Mixar MCP estiver desconectado, não afirmar inspeção visual concluída: registrar BLOCKED e retomar quando a sessão estiver disponível. Não modificar a cena de produção durante auditoria; usar cópia de teste/duplicatas nomeadas e não destrutivas. A aprovação final exige concordância entre auditoria de código, inspeção visual direta e testes quantitativos reproduzíveis.
