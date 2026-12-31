@@ -1,0 +1,350 @@
+{
+ "cycle": "CYCLE-0009",
+ "head_antes": "92d3011090a7334efbf290b3680929ff288720ea",
+ "status": "READY_FOR_AUDIT",
+ "gates": {
+  "A": "PASS anterior",
+  "B": "HOLD",
+  "C": "HOLD",
+  "D": "PASS",
+  "promocao": "NOT AUTHORIZED"
+ },
+ "artefatos": [
+  {
+   "path": "DELIVERY.md",
+   "bytes": 1776,
+   "sha256": "ac632dde79eb735f10d3a8a39d409361a61b3cffd4d2596f771a4528739db706",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "docs/AXILLA-ARMHOLE-REBUILD.md",
+   "bytes": 2631,
+   "sha256": "cd75df5a33d4bc32e85d2448eca698158ba87f2fa7bfc173f2d79ce7f67e15d6",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "docs/DIAGNOSTICO-ECOSSISTEMA-MWBS.md",
+   "bytes": 6869,
+   "sha256": "0bead0a51ab0d2c02d054fe14459305472e8379c686aaebcf54d4f4a069b2d1e",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "docs/SKIN-FILM-PROJECTION.md",
+   "bytes": 2150,
+   "sha256": "7c86d45f0c5b9e35b12454e5ffbab574bc2f98fb4ec70b7ef93ed725b2385a56",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "docs/TOOLS-ONLY-TRANSFER-RECEIPT.md",
+   "bytes": 8637,
+   "sha256": "8fb9dc1a96afce0cedc32bed33d845e989d76df5fc59ff1618761cd5c43e2c64",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-01-repouso-frontal.jpg.b64",
+   "bytes": 30040,
+   "sha256": "4c8920f92c03f50fc32ae5742fb965dd1a873adb8b2905912515e5a2c4113b15",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-02-braco-elevado-frontal.jpg.b64",
+   "bytes": 27060,
+   "sha256": "edfb83eabb1cb6ff9398c7b27616613b0aed507b1aaba6e4d850829dbd9e8431",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-03-cotovelo-frontal.jpg.b64",
+   "bytes": 26360,
+   "sha256": "6c97701c09ae464da557351a8a42509bd1ffafa902e4f897bc81add0e71e3d91",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-04-braco-abaixado-frontal.jpg.b64",
+   "bytes": 25828,
+   "sha256": "67a255f3385c0c125b30e5ca591d93912b22bf0cd06ed3d8d905748c0f29fe18",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-05-joelho-lateral.jpg.b64",
+   "bytes": 24584,
+   "sha256": "b8d67f7e4b1e30d8e974dc594f1350628a781fb94362387a64353e266fa6a941",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-06-agachamento-lateral.jpg.b64",
+   "bytes": 21108,
+   "sha256": "a139569ed505a7bcb71bff0c93e54b73e04e530eb59493e4f69551ed6b6897a6",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-close-axila-abaixado.jpg.b64",
+   "bytes": 101224,
+   "sha256": "cec8eafc0208d322f75d64b8e461930a6e35a1a48386f55e795a6e24a9fbfd40",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-close-axila-esquerda-abaixado.jpg.b64",
+   "bytes": 99080,
+   "sha256": "0930aafd119ab561a652e7d317b50c2d597e765400972195df34dc75c945107b",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-antes-close-cava-elevado.jpg.b64",
+   "bytes": 86424,
+   "sha256": "139268c0651e33b5b9661f77f1759380232c268444e58f81360c88708d5bd0aa",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-corpo-so-frontal.jpg.b64",
+   "bytes": 55992,
+   "sha256": "5a738a83afea4be6fde676db1f6fbadb79e4459eb1d924a9de41cbe2683c2610",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-01-repouso-frontal.jpg.b64",
+   "bytes": 30040,
+   "sha256": "4c8920f92c03f50fc32ae5742fb965dd1a873adb8b2905912515e5a2c4113b15",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-02-braco-elevado-frontal.jpg.b64",
+   "bytes": 27060,
+   "sha256": "edfb83eabb1cb6ff9398c7b27616613b0aed507b1aaba6e4d850829dbd9e8431",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-03-cotovelo-frontal.jpg.b64",
+   "bytes": 26360,
+   "sha256": "6c97701c09ae464da557351a8a42509bd1ffafa902e4f897bc81add0e71e3d91",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-04-braco-abaixado-frontal.jpg.b64",
+   "bytes": 25828,
+   "sha256": "67a255f3385c0c125b30e5ca591d93912b22bf0cd06ed3d8d905748c0f29fe18",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-05-joelho-lateral.jpg.b64",
+   "bytes": 24584,
+   "sha256": "b8d67f7e4b1e30d8e974dc594f1350628a781fb94362387a64353e266fa6a941",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-06-agachamento-lateral.jpg.b64",
+   "bytes": 21108,
+   "sha256": "a139569ed505a7bcb71bff0c93e54b73e04e530eb59493e4f69551ed6b6897a6",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-close-axila-abaixado.jpg.b64",
+   "bytes": 101224,
+   "sha256": "cec8eafc0208d322f75d64b8e461930a6e35a1a48386f55e795a6e24a9fbfd40",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-close-axila-esquerda-abaixado.jpg.b64",
+   "bytes": 99080,
+   "sha256": "0930aafd119ab561a652e7d317b50c2d597e765400972195df34dc75c945107b",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-depois-close-cava-elevado.jpg.b64",
+   "bytes": 86424,
+   "sha256": "139268c0651e33b5b9661f77f1759380232c268444e58f81360c88708d5bd0aa",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-heatmap-costas.png.b64",
+   "bytes": 14832,
+   "sha256": "b79f2da15b59d10367eb5801b394374b72ca1f61b0c7e53be24e3ac50972ef7b",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-heatmap-frontal.png.b64",
+   "bytes": 14848,
+   "sha256": "dca9c2a7e2c30446e67397051fdbf2ec0512dcad2dd7692fa00d623734c3eec1",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-heatmap-lateral.png.b64",
+   "bytes": 17144,
+   "sha256": "dabc25e4fbb43610996a65ee20bdf92edc47494b3b16c70b841afe8f62f7bb9d",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-malha-costas.jpg.b64",
+   "bytes": 36172,
+   "sha256": "2c9d38f1ad29f3b27ff310cc5f6cfa88bde19cd8fb5aacf99b8beb126146d955",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-malha-frontal.jpg.b64",
+   "bytes": 36208,
+   "sha256": "d844e97961047dca0a79a4835da0f29f5e143f8802df16cc51f6388298f2d265",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-malha-lateral.jpg.b64",
+   "bytes": 25232,
+   "sha256": "7ed69915f30a6e1292ce264420b9dac1976f24e7af9277511cd315414f12ba32",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-overlay-corpo-frontal.jpg.b64",
+   "bytes": 78084,
+   "sha256": "6d183d945622cade5116829c4dbb6e8dbff1c4c24ad3cc10a63049d3bda437c2",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-overlay-costas.png.b64",
+   "bytes": 11380,
+   "sha256": "a91a227f1a322e359003fd8afb9dcb9e8edf9de42669e6bf31a1d04082c09dc3",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-overlay-frontal.png.b64",
+   "bytes": 11384,
+   "sha256": "38fa3372bb1694e79b912e8b0e4870c7b46685c3da90b30ebf4fb8a0ff1be2a6",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-overlay-lateral.png.b64",
+   "bytes": 13808,
+   "sha256": "cf9e6409ab8453c44020ea3941e4671dcc9e7cc4b07dc677df8d37f4eb0d1465",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/cycle0009-guia-so-frontal.png.b64",
+   "bytes": 7592,
+   "sha256": "44d4cd88bd9c79581f2aac5fe8c77487eb7b2b19b9959d39dcdaef48c1f74e43",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "images-base64/manifest.json",
+   "bytes": 7833,
+   "sha256": "9ad207f51f1e2226e9f68bbea6b5e87bdd18cfbbb1e180fc9cd374c65e1d3cf1",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/audit-run1.log",
+   "bytes": 11843,
+   "sha256": "51bc8856c7ab108f6ae2b0fbe5b912939fed0766606e4e8cf47e464954d52fd0",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/audit-run2.log",
+   "bytes": 11843,
+   "sha256": "9a593bd30bb6cb3cd0549bf2d536306bd9182254096f796dbb15fad1e8aedeab",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/environment.txt",
+   "bytes": 373,
+   "sha256": "0c314b153499452bc8b6b391994ebc6cb52c462ea8e47fb6971ce1e107040112",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/render-antes.log",
+   "bytes": 4586,
+   "sha256": "8541e6cfa34e3a5891a868425387a80f49cb317aea2c83d309368fa1e1026e88",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/render-depois.log",
+   "bytes": 4605,
+   "sha256": "e9b6549fcc6428aad93697c4f2e37f5b6bd3b2b32e6199a07e0f870d0099b659",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/render-guia.log",
+   "bytes": 3274,
+   "sha256": "4c97b4664893136ed56cf5c85c2be60587da10b3cdaeff1e01d6150d2e4f0d54",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/render-guia2.log",
+   "bytes": 2835,
+   "sha256": "a878ddd143cbba4bf8d2d64658d1a11dbfe1c96ae5027b45e459d5b245f4ec26",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/test-output.txt",
+   "bytes": 514,
+   "sha256": "ccd6e4648e480cb944f3b129a509a5f986c012b166515c1c6ae5baa77aaa0e62",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "logs/visao-preflight.txt",
+   "bytes": 9647,
+   "sha256": "c509be88be50d458b123292f2088802e03c90b1ef4fa5257f933f12b0c3ad0fc",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "metrics/cycle0009-metrics-run1.json",
+   "bytes": 968869,
+   "sha256": "e2ed62c1564125ebf6c1e61bad10e4c7fa3665121a37021c587d9013695f9121",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "metrics/cycle0009-metrics-run2.json",
+   "bytes": 968869,
+   "sha256": "5cca5d7027b9b1a94f0a59bc2f498179c494270473c595c86ce2a3afa9afbf69",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "metrics/gate-d-allowlist.json",
+   "bytes": 737539,
+   "sha256": "a5f5e46dee10ce776cbf199103e56a92974d194e8af91fc6735ff2f40d59e63e",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "metrics/gate-d-receipt.json",
+   "bytes": 8784,
+   "sha256": "84d37a40d9f7c058d294fd0dc33f337b2b9b5fcc4efd72c02610c7524852a8c2",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "source/audit/cycle0009_audit.py",
+   "bytes": 77926,
+   "sha256": "5de9520a6f43331d988b59dd083f914f24d0cc7f972e8e662a518b4dbc8defef",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "source/audit/gate_d_receipt.py",
+   "bytes": 5282,
+   "sha256": "acea93cae756e38e0abc33ef303a6b7705d4738476f62a76c645cc9573601c18",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "source/audit/render9.py",
+   "bytes": 5681,
+   "sha256": "7df1f9c65cb6599b40f76c7c76440650a3923f0329e9462d0695726155227abe",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "source/garment-forge-validation/fitting_validation.py",
+   "bytes": 2895,
+   "sha256": "70c2ff3ea1a2eb6e49f17ca234f940e0f037cbefa084c4ab2cdda6bada06f5ff",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "source/scanner/anatomical_proximity.py",
+   "bytes": 19004,
+   "sha256": "3f1577de7ddb4adeb43ba6999f2c64e9c6b4e4df40c9ebfbfee371965bd7e2a1",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "tests/REPRODUCAO.md",
+   "bytes": 758,
+   "sha256": "2d984ab48bc4064480ac353c1bb47ef0eb9a370eb8f9d699f7abed6379506e0f",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  },
+  {
+   "path": "tests/test_cycle0009.py",
+   "bytes": 2499,
+   "sha256": "204024c6195fdd6a2380ad82740fdda675c50448820ca0f427669ce2963b3d0f",
+   "proveniencia": "CYCLE-0009 execucao 2026-12-31"
+  }
+ ]
+}

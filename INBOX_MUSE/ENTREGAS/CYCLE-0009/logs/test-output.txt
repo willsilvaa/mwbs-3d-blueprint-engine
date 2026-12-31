@@ -1,0 +1,19 @@
+PASS original preserved
+PASS cycle0007 preserved
+PASS cycle0008 preserved + sha receipt
+PASS copy identical as copied
+PASS body+guide intact
+PASS sweep 5 offsets
+PASS sweep 5 poses each
+PASS gate B status consistent
+PASS baseline worst -1.027 reproduced
+PASS 2 candidates measured
+PASS 8 poses depois
+PASS fitting HOLD unless all strict gates
+PASS gate D receipt PASS/HOLD consistent
+PASS gate D denylist empty
+PASS gate D smoke all exit0
+PASS REPRODUCIBLE key metrics run1==run2
+16/16 PASS
+REPRODUCIBLE_OK
+EXIT 0

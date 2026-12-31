@@ -1,0 +1,47 @@
+00:01.766  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0009_TESTCOPY.blend"
+00:20.235  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-guia-malha-frontal.jpg'
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+RENDER9 cycle0009-guia-malha-frontal 30416 4fecf925bd7e9b9b4d555418c8acb59ea112f0b6e53a48cbfd3022c6cffd9c05
+00:24.860  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-guia-malha-lateral.jpg'
+RENDER9 cycle0009-guia-malha-lateral 21188 e0592a0d61a75518eb166924322fed2158d488b49c5eb4d15bc94134599ecfc0
+00:29.532  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-guia-malha-costas.jpg'
+RENDER9 cycle0009-guia-malha-costas 30425 0a54917c8c193e4ece93c15bc40f69102db2a67adb3882c139fe291ee5e29662
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+Writing: <PC_HOME>\AppData\Local\Temp\homem-human-v72-blueprint-fit_CYCLE0009_TESTCOPY.crash.txt
+
+STDERR
+Character updated in 4.541320085525513 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009\render9.py:29: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009\render9.py:58: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('R9_guia'); mat.use_nodes=True
+Error   : Microsoft C++ Exception
+Address : 0x00007FFE05C7569A
+Module  : KERNELBASE.dll
+Thread  : 00004154
+
+EXIT 3765269347

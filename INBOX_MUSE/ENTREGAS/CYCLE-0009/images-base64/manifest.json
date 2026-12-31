@@ -1,0 +1,185 @@
+{
+ "total": 30,
+ "imagens": [
+  {
+   "file": "cycle0009-antes-01-repouso-frontal.jpg",
+   "bytes": 22529,
+   "sha256": "44ab40fde8b1edbedabd4c4b607dd1ee6bac25b31806a830c363ba8887698222",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-02-braco-elevado-frontal.jpg",
+   "bytes": 20293,
+   "sha256": "2944288e9613323fbc7d13f575a63aa5a6e817bc72d0c075c11f5e40b0e0eaef",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-03-cotovelo-frontal.jpg",
+   "bytes": 19769,
+   "sha256": "25756218cd80ef2c9c8792a5e6e85b2b7b870506a1c6e31ec6933c0f30445ab4",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-04-braco-abaixado-frontal.jpg",
+   "bytes": 19371,
+   "sha256": "df2e416c229637914c44eb6704224e3a06c10cc70fd9cd4ccf272d368721e569",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-05-joelho-lateral.jpg",
+   "bytes": 18437,
+   "sha256": "a275b3b93e2d190a6286f0067b4f98720c7dca7eff2005f327794ea559bb079b",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-06-agachamento-lateral.jpg",
+   "bytes": 15830,
+   "sha256": "da6b84c9b9f7a60846df03c704cc02eaacce7a933c9baf937cd19e1759f5129f",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-close-axila-abaixado.jpg",
+   "bytes": 75917,
+   "sha256": "2fbf77f8a7841b77664d5e7184d541a5754865ba1bd4f78ca76b2aacf2f8e5a3",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-close-axila-esquerda-abaixado.jpg",
+   "bytes": 74310,
+   "sha256": "5ad8605dc465c83cce27bf176934202f4a2816c15d920de59c22a5356b2633e3",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-antes-close-cava-elevado.jpg",
+   "bytes": 64817,
+   "sha256": "8f631c32ad4a13ded09424f762493ccdfd3be7611db225b9de15ccf50fbe7e41",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-corpo-so-frontal.jpg",
+   "bytes": 41992,
+   "sha256": "5f7d2b01d4ef966118170cca8bf8b3c7a3fe278bc6857c47dd7ba161a74db2e1",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-01-repouso-frontal.jpg",
+   "bytes": 22529,
+   "sha256": "44ab40fde8b1edbedabd4c4b607dd1ee6bac25b31806a830c363ba8887698222",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-02-braco-elevado-frontal.jpg",
+   "bytes": 20293,
+   "sha256": "2944288e9613323fbc7d13f575a63aa5a6e817bc72d0c075c11f5e40b0e0eaef",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-03-cotovelo-frontal.jpg",
+   "bytes": 19769,
+   "sha256": "25756218cd80ef2c9c8792a5e6e85b2b7b870506a1c6e31ec6933c0f30445ab4",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-04-braco-abaixado-frontal.jpg",
+   "bytes": 19371,
+   "sha256": "df2e416c229637914c44eb6704224e3a06c10cc70fd9cd4ccf272d368721e569",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-05-joelho-lateral.jpg",
+   "bytes": 18437,
+   "sha256": "a275b3b93e2d190a6286f0067b4f98720c7dca7eff2005f327794ea559bb079b",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-06-agachamento-lateral.jpg",
+   "bytes": 15830,
+   "sha256": "da6b84c9b9f7a60846df03c704cc02eaacce7a933c9baf937cd19e1759f5129f",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-close-axila-abaixado.jpg",
+   "bytes": 75917,
+   "sha256": "2fbf77f8a7841b77664d5e7184d541a5754865ba1bd4f78ca76b2aacf2f8e5a3",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-close-axila-esquerda-abaixado.jpg",
+   "bytes": 74310,
+   "sha256": "5ad8605dc465c83cce27bf176934202f4a2816c15d920de59c22a5356b2633e3",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-depois-close-cava-elevado.jpg",
+   "bytes": 64817,
+   "sha256": "8f631c32ad4a13ded09424f762493ccdfd3be7611db225b9de15ccf50fbe7e41",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-heatmap-costas.png",
+   "bytes": 11123,
+   "sha256": "e4e3525f5be6962b09f8910155632fcffa7609ed3dba9840c2c67539c4c9918e",
+   "legenda": "heatmap signed mm: vermelho <-1 dentro, verde |s|<=1, azul >+1 fora; pose repouso; guia BODY_WIREFRAME_GUIDE vs corpo m_la01"
+  },
+  {
+   "file": "cycle0009-guia-heatmap-frontal.png",
+   "bytes": 11135,
+   "sha256": "c78da792347e8f9a0729a4d4790be73948988bafc7b911e60694fbdfad1e9d17",
+   "legenda": "heatmap signed mm: vermelho <-1 dentro, verde |s|<=1, azul >+1 fora; pose repouso; guia BODY_WIREFRAME_GUIDE vs corpo m_la01"
+  },
+  {
+   "file": "cycle0009-guia-heatmap-lateral.png",
+   "bytes": 12857,
+   "sha256": "0ae3cdcaca8258ce24d191d86bf824bda5318765d9cc79db0bdad6f7b0275171",
+   "legenda": "heatmap signed mm: vermelho <-1 dentro, verde |s|<=1, azul >+1 fora; pose repouso; guia BODY_WIREFRAME_GUIDE vs corpo m_la01"
+  },
+  {
+   "file": "cycle0009-guia-malha-costas.jpg",
+   "bytes": 27129,
+   "sha256": "ce1c1d1e73529d2b394d2e102f569347957249a8ac875a17f893d0e8b67120c0",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-malha-frontal.jpg",
+   "bytes": 27154,
+   "sha256": "672045688db89a8d75773be38edbd2cf32f14f2adf8eaaae50c0c3a192d2013a",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-malha-lateral.jpg",
+   "bytes": 18923,
+   "sha256": "58d247781d2867a39299c48e31da90385cae4ddca9bc6fdc4a8c3d21c79d104a",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-overlay-corpo-frontal.jpg",
+   "bytes": 58561,
+   "sha256": "f3dc2925f19155621c73009240bbd6fc1c3c25bab82f9a897499040d9835d093",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-overlay-costas.png",
+   "bytes": 8535,
+   "sha256": "a1ce918c43840d6f6d611ef8b7b5993feef32f9b77c727e96f2287750ce33813",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-overlay-frontal.png",
+   "bytes": 8538,
+   "sha256": "25f6fb37d740dca3848c9bcd7d7982b2da1530a54b9909e6ce21e22608baabce",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-overlay-lateral.png",
+   "bytes": 10356,
+   "sha256": "949c4587afe20551257c6b14b3c1eb06f2c7971e148b4bb64b6cb21c201f8ed7",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  },
+  {
+   "file": "cycle0009-guia-so-frontal.png",
+   "bytes": 5692,
+   "sha256": "fa85fa371f5cfb043b114aea676d9fc4d44def8b5e335041afc191f1eb81477b",
+   "legenda": "render ortografico Cycles processo separado, clareado pos-processo declarado"
+  }
+ ]
+}

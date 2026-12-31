@@ -1,0 +1,55 @@
+00:01.750  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0008_TESTCOPY.blend"
+00:23.093  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-01-repouso-frontal.jpg'
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+RENDER9 cycle0009-antes-01-repouso-frontal 14387 a0788c2d7850939dfbf04af890edfcc2b42e636552ea25bde754e670b732e80b
+00:30.640  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-02-braco-elevado-frontal.jpg'
+RENDER9 cycle0009-antes-02-braco-elevado-frontal 13754 e3926b04a85f35f0422e2651735623f566afab61a4016ddb0112f241af8a80bc
+00:38.265  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-03-cotovelo-frontal.jpg'
+RENDER9 cycle0009-antes-03-cotovelo-frontal 13246 c73801d563fad4d18c0d9ca72917e834b1f8a54c1727ce5f2a28ff19f920026c
+00:46.000  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-04-braco-abaixado-frontal.jpg'
+RENDER9 cycle0009-antes-04-braco-abaixado-frontal 12588 7acec944f9a666dd62db56c6dc612b8d4ec647b50d1dc3b61853d6c73f8bb314
+00:53.703  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-05-joelho-lateral.jpg'
+RENDER9 cycle0009-antes-05-joelho-lateral 12224 bd2fa0c499caf21ffe47b97dd8c6e6c67208fc4fc21869a11d294ebe3825f414
+01:01.500  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-06-agachamento-lateral.jpg'
+RENDER9 cycle0009-antes-06-agachamento-lateral 11398 a66909e3b09283fc3b8a13bb7b30682bab98838dd47ed438271b47b8353ad6f2
+01:11.531  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-close-axila-abaixado.jpg'
+RENDER9 cycle0009-antes-close-axila-abaixado 31137 69c58a038f5e37be9d937fd8cc08facc5c839a64882c5328a87ee702481df486
+01:22.046  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-close-axila-esquerda-abaixado.jpg'
+RENDER9 cycle0009-antes-close-axila-esquerda-abaixado 29596 63fd9024ce6c2e2cfb347c9012ab5f03bf2374d8e2367817e4454bd2ebb5d10d
+01:33.921  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009_out\cycle0009-antes-close-cava-elevado.jpg'
+RENDER9 cycle0009-antes-close-cava-elevado 29418 74ac87decf7416eff706751264f3d4c123c1960a3003dd0962b752808c47be13
+RENDER9_DONE antes
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
+
+STDERR
+Character updated in 4.574668884277344 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0009\render9.py:29: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+
+EXIT 0

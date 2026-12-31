@@ -1,0 +1,3 @@
+Mixar 4.5.15 (base 5.3) headless via MWBS-PC-Bridge/MCP, custo zero, sem clique
+Python VM testes stdlib; renders Cycles 8 samples processo separado; imagens clareadas pos-processo (brightness 1.55 + gamma 0.42, metadados removidos) declarado
+Crash medidos: Workbench Vulkan vk_texture_pool; render no mesmo processo do audit C++ exception 4x; overlay guia 1a tentativa C++
