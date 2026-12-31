@@ -1,0 +1,25 @@
+PASS solidify_3.5_offset0
+PASS json_3.5_vs_modifier_4.0_falha
+PASS sign_unknown_borda
+PASS sign_unknown_tangente
+PASS sign_unknown_parity
+PASS sign_outside
+PASS assignment_otimo_vence_greedy
+PASS assignment_otimo_exaustivo
+PASS loops_match_basico
+PASS loops_escala_0.5
+PASS loops_escala_2.0
+PASS loops_translacao
+PASS loops_orientacao_rotacao
+PASS loops_duplicados_unknown
+PASS loops_missing
+PASS loops_ambiguo_unknown
+PASS bbox_usado_no_custo
+PASS contato_parte_diferente_raso
+PASS penetracao_mesma_parte
+PASS penetracao_profunda
+PASS sem_contato
+PASS json_entrega
+PASS reprodutivel_run1_run2
+REPRODUCIBLE_OK
+CYCLE0005_TESTS_OK 23/23

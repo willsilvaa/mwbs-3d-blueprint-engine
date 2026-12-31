@@ -1,0 +1,78 @@
+{
+ "metodo": "mixar_scene_new (aba separada) + append exato dos 147 objetos da copia via bpy.data.libraries.load nessa aba; open_mainfile bloqueado pelo sandbox do execute_bpy_script (registrado no CYCLE-0004), entao a aba viva contem os objetos exatos da copia, nao o arquivo aberto como documento. Nao salvei na aba.",
+ "aba_cena": "CYCLE0005_TESTCOPY_v72",
+ "session": "95ea1d7a-0fc4-4b0a-8102-294d82f31f45",
+ "shown": true,
+ "bound": true,
+ "outras_abas_intactas": [
+  {
+   "name": "TREINAMENTO_3D_RODADA_01.003",
+   "session": "486d49e2-eacb-45a4-9f7d-f29eda8e4f2e"
+  },
+  {
+   "name": "CYCLE0002_AUDIT_v72_TESTCOPY",
+   "session": "b099b65d-bbe5-4919-a4f4-712dcdd61150"
+  },
+  {
+   "name": "CYCLE0004_TESTCOPY_v72",
+   "session": "5b4f6af1-8be5-4048-8da6-44ba822fc1d1"
+  }
+ ],
+ "arquivo_fonte_copia": "homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend",
+ "sha256_copia_run2_e_depois_da_aba": "cf7734635a399d320441fd7cf6ad50df09b04500f7bad2f7cb781a588677d95e",
+ "sha256_original_depois_da_aba": "ed56f1f08cab2ae5b65d6dc12b95840e6a362cbdcedeb8abeb484fb98cf0548a",
+ "objetos_na_aba": 149,
+ "objetos_append_da_copia": 147,
+ "nota_sufixos": "nomes ganharam sufixo (.003/.004) por homonimos no desktop; identidade provada por mesh_hash identico ao JSON run2",
+ "objetos_medidos_vivos": {
+  "m_la01.003": {
+   "verts": 17996,
+   "faces": 17074,
+   "mesh_hash": "ce9e19911eaaa3e5dbca29a403e6922bd9df811026307295d0c4abe4660a0695"
+  },
+  "GF_homem_roupa_sueter.004": {
+   "verts": 1387,
+   "faces": 1374,
+   "quads": 1268,
+   "tris": 106,
+   "ngons": 0,
+   "mesh_hash": "e0007add0ab828b9fc106e005f79f4e40ef4534eb1950f54adb09a90e67396fb",
+   "solidify_thickness_mm_bpy": 3.5,
+   "solidify_offset": 0.0,
+   "shape_keys": [
+    "Basis",
+    "corr_braco_elevado",
+    "corr_cotovelo",
+    "corr_joelho",
+    "corr_agachamento",
+    "corr_braco_abaixado"
+   ]
+  },
+  "GF_homem_roupa_calca.004": {
+   "verts": 1388,
+   "faces": 1319,
+   "quads": 1315,
+   "tris": 4,
+   "ngons": 0,
+   "mesh_hash": "aafab3f957a66262d5b3a9de2a200a48de4c7b45e3f928f1aa4a2917fe79fd36",
+   "solidify_thickness_mm_bpy": 3.5,
+   "solidify_offset": 0.0,
+   "shape_keys": [
+    "Basis",
+    "corr_braco_elevado",
+    "corr_cotovelo",
+    "corr_joelho",
+    "corr_agachamento",
+    "corr_braco_abaixado"
+   ]
+  }
+ },
+ "render_viewport": {
+  "ref": "768699402abcd886",
+  "width": 1024,
+  "height": 768,
+  "engine": "CYCLES",
+  "samples": 8
+ },
+ "get_object_details": "schema rejeitou {'names':[...]} (invalid_arguments); detalhes exatos via bpy execute_bpy_script acima"
+}

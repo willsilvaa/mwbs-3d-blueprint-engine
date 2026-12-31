@@ -1,0 +1,2628 @@
+{
+ "scene": "CYCLE0005_TESTCOPY_v72",
+ "active_object": null,
+ "mode": "OBJECT",
+ "frame_current": 1,
+ "frame_range": [
+  1,
+  250
+ ],
+ "camera": "Camera.002",
+ "units": {
+  "system": "METRIC",
+  "scale": 1.0
+ },
+ "selected_objects": [],
+ "selected_omitted": 0,
+ "object_count": 149,
+ "root_count": 118,
+ "type_counts": {
+  "CAMERA": 5,
+  "LIGHT": 8,
+  "CURVE": 12,
+  "EMPTY": 5,
+  "MESH": 118,
+  "ARMATURE": 1
+ },
+ "total_vertices": 330955,
+ "total_faces": 321741,
+ "roots": [
+  {
+   "name": "Camera.002",
+   "type": "CAMERA",
+   "visible": true,
+   "location": [
+    7.359,
+    -6.926,
+    4.958
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    7.359,
+    -6.926,
+    4.958
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "Light.002",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    4.076,
+    1.005,
+    5.904
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    4.076,
+    1.005,
+    5.904
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_TORSO_APPROX_LOW.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.876
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_TORSO_APPROX_HIGH.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    1.462
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_PELVIS_APPROX_LOW.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.693
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_PELVIS_APPROX_HIGH.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.968
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LEGS_APPROX_LOW.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.089
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LEGS_APPROX_HIGH.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.766
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LABEL_TORSO_APPROX.002",
+   "type": "EMPTY",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.05,
+    1.169
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    1.169
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LABEL_PELVIS_APPROX.002",
+   "type": "EMPTY",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.05,
+    0.83
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.83
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LABEL_LEGS_APPROX.002",
+   "type": "EMPTY",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.05,
+    0.428
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.428
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LABEL_HEAD_NECK_APPROX.002",
+   "type": "EMPTY",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.05,
+    1.626
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    1.626
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_LABEL_FEET_APPROX.002",
+   "type": "EMPTY",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.05,
+    0.089
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.089
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_HEAD_NECK_APPROX_LOW.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    1.425
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_HEAD_NECK_APPROX_HIGH.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    1.828
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_FEET_APPROX_LOW.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    -0.002
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "ZONE_FEET_APPROX_HIGH.002",
+   "type": "CURVE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.181
+   ],
+   "bbox_size": [
+    3.585,
+    2.316,
+    2.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "tenis_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.191,
+    -0.047,
+    0.045
+   ],
+   "bbox_size": [
+    0.124,
+    0.33,
+    0.104
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "tenis_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.191,
+    -0.047,
+    0.045
+   ],
+   "bbox_size": [
+    0.124,
+    0.33,
+    0.104
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "sola_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.191,
+    -0.047,
+    0.012
+   ],
+   "bbox_size": [
+    0.12,
+    0.31,
+    0.016
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "sola_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.191,
+    -0.047,
+    0.012
+   ],
+   "bbox_size": [
+    0.12,
+    0.31,
+    0.016
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "Scalp.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    1.76
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.014,
+    1.753
+   ],
+   "bbox_size": [
+    0.154,
+    0.208,
+    0.187
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "m_la01_skeleton.003",
+   "type": "ARMATURE",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 31,
+   "bbox_center": [
+    0.0,
+    -0.071,
+    0.919
+   ],
+   "bbox_size": [
+    1.175,
+    0.252,
+    1.813
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "livro_teal.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.462,
+    -0.07,
+    0.907
+   ],
+   "bbox_size": [
+    0.071,
+    0.17,
+    0.243
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "L.002",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    -2.0,
+    -2.0,
+    2.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -2.0,
+    -2.0,
+    2.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "L.003",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    2.0,
+    -3.0,
+    3.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    2.0,
+    -3.0,
+    3.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KitSun.001",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_wire_Scalp.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    1.76
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.015,
+    1.754
+   ],
+   "bbox_size": [
+    0.156,
+    0.208,
+    0.187
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_6.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    1.5,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    1.5,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_5.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    1.0,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    1.0,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_4.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.5,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.5,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_3.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_2.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.5,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.5,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_1.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -1.0,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -1.0,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_marca_0.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -1.5,
+    0.002
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -1.5,
+    0.002
+   ],
+   "bbox_size": [
+    0.8,
+    0.02,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_floor.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    8.0,
+    8.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "KIT_caixa_contato.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.62,
+    -0.42,
+    0.42
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.62,
+    -0.42,
+    0.42
+   ],
+   "bbox_size": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "Head_Hair.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.027,
+    1.744
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.043,
+    1.741
+   ],
+   "bbox_size": [
+    0.16,
+    0.196,
+    0.175
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "FIT_sun.001",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "CamKit.001",
+   "type": "CAMERA",
+   "visible": true,
+   "location": [
+    0.01,
+    -0.8,
+    3.8
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.01,
+    -0.8,
+    3.8
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "CamBlueprint.001",
+   "type": "CAMERA",
+   "visible": true,
+   "location": [
+    0.0,
+    -3.0,
+    1.4
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -3.0,
+    1.4
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "C.001",
+   "type": "CAMERA",
+   "visible": true,
+   "location": [
+    0.0,
+    -0.9,
+    1.669
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.9,
+    1.669
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_sun_back.001",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_sun.001",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_upperarm_twist_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.218,
+    0.033,
+    1.434
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.218,
+    0.033,
+    1.434
+   ],
+   "bbox_size": [
+    0.122,
+    0.08,
+    0.129
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_upperarm_twist_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.219,
+    0.049,
+    1.434
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.219,
+    0.049,
+    1.434
+   ],
+   "bbox_size": [
+    0.122,
+    0.074,
+    0.129
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_upperarm_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.257,
+    0.019,
+    1.38
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.257,
+    0.019,
+    1.38
+   ],
+   "bbox_size": [
+    0.201,
+    0.108,
+    0.237
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_upperarm_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.259,
+    0.037,
+    1.38
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.259,
+    0.037,
+    1.38
+   ],
+   "bbox_size": [
+    0.202,
+    0.097,
+    0.237
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_toes_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.2,
+    0.194,
+    0.02
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.2,
+    0.194,
+    0.02
+   ],
+   "bbox_size": [
+    0.058,
+    0.077,
+    0.066
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_toes_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.197,
+    -0.283,
+    0.041
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.197,
+    -0.283,
+    0.041
+   ],
+   "bbox_size": [
+    0.053,
+    0.066,
+    0.053
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb03_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.49,
+    -0.268,
+    1.075
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.49,
+    -0.268,
+    1.075
+   ],
+   "bbox_size": [
+    0.047,
+    0.054,
+    0.056
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb03_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.512,
+    -0.234,
+    1.076
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.512,
+    -0.234,
+    1.076
+   ],
+   "bbox_size": [
+    0.046,
+    0.053,
+    0.056
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb02_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.492,
+    -0.235,
+    1.085
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.492,
+    -0.235,
+    1.085
+   ],
+   "bbox_size": [
+    0.047,
+    0.045,
+    0.048
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb02_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.511,
+    -0.201,
+    1.086
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.511,
+    -0.201,
+    1.086
+   ],
+   "bbox_size": [
+    0.045,
+    0.043,
+    0.048
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb01_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.5,
+    -0.199,
+    1.089
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.5,
+    -0.199,
+    1.089
+   ],
+   "bbox_size": [
+    0.057,
+    0.054,
+    0.048
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thumb01_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.517,
+    -0.165,
+    1.09
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.517,
+    -0.165,
+    1.09
+   ],
+   "bbox_size": [
+    0.055,
+    0.052,
+    0.048
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thigh_twist_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.123,
+    0.012,
+    0.905
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.123,
+    0.012,
+    0.905
+   ],
+   "bbox_size": [
+    0.07,
+    0.094,
+    0.181
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thigh_twist_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.123,
+    -0.038,
+    0.908
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.123,
+    -0.038,
+    0.908
+   ],
+   "bbox_size": [
+    0.066,
+    0.112,
+    0.18
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thigh_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.134,
+    0.043,
+    0.767
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.134,
+    0.043,
+    0.767
+   ],
+   "bbox_size": [
+    0.093,
+    0.156,
+    0.457
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_thigh_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.134,
+    -0.088,
+    0.776
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.134,
+    -0.088,
+    0.776
+   ],
+   "bbox_size": [
+    0.088,
+    0.212,
+    0.445
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_spine03.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.001,
+    0.073,
+    1.38
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.001,
+    0.073,
+    1.38
+   ],
+   "bbox_size": [
+    0.048,
+    0.08,
+    0.151
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_spine02.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.0,
+    0.034,
+    1.241
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.0,
+    0.034,
+    1.241
+   ],
+   "bbox_size": [
+    0.045,
+    0.085,
+    0.152
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_spine01.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.0,
+    0.014,
+    1.132
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.0,
+    0.014,
+    1.132
+   ],
+   "bbox_size": [
+    0.045,
+    0.047,
+    0.081
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_root.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.0,
+    -0.067,
+    0.035
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.0,
+    -0.067,
+    0.035
+   ],
+   "bbox_size": [
+    0.045,
+    0.249,
+    0.087
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring03_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.576,
+    -0.215,
+    0.968
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.576,
+    -0.215,
+    0.968
+   ],
+   "bbox_size": [
+    0.062,
+    0.065,
+    0.043
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring03_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.593,
+    -0.176,
+    0.969
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.593,
+    -0.176,
+    0.969
+   ],
+   "bbox_size": [
+    0.064,
+    0.066,
+    0.043
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring02_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.568,
+    -0.203,
+    0.99
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.568,
+    -0.203,
+    0.99
+   ],
+   "bbox_size": [
+    0.069,
+    0.069,
+    0.049
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring02_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.585,
+    -0.165,
+    0.991
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.585,
+    -0.165,
+    0.991
+   ],
+   "bbox_size": [
+    0.069,
+    0.069,
+    0.049
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring01_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.556,
+    -0.188,
+    1.02
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.556,
+    -0.188,
+    1.02
+   ],
+   "bbox_size": [
+    0.071,
+    0.075,
+    0.059
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring01_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.572,
+    -0.15,
+    1.021
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.572,
+    -0.15,
+    1.021
+   ],
+   "bbox_size": [
+    0.072,
+    0.075,
+    0.059
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring00_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.534,
+    -0.17,
+    1.057
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.534,
+    -0.17,
+    1.057
+   ],
+   "bbox_size": [
+    0.082,
+    0.074,
+    0.069
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_ring00_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.549,
+    -0.134,
+    1.058
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.549,
+    -0.134,
+    1.058
+   ],
+   "bbox_size": [
+    0.082,
+    0.071,
+    0.069
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky03_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.565,
+    -0.188,
+    0.977
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.565,
+    -0.188,
+    0.977
+   ],
+   "bbox_size": [
+    0.057,
+    0.059,
+    0.037
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky03_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.581,
+    -0.149,
+    0.978
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.581,
+    -0.149,
+    0.978
+   ],
+   "bbox_size": [
+    0.059,
+    0.061,
+    0.037
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky02_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.56,
+    -0.179,
+    0.993
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.56,
+    -0.179,
+    0.993
+   ],
+   "bbox_size": [
+    0.065,
+    0.066,
+    0.043
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky02_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.575,
+    -0.141,
+    0.994
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.575,
+    -0.141,
+    0.994
+   ],
+   "bbox_size": [
+    0.066,
+    0.065,
+    0.043
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky01_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.55,
+    -0.168,
+    1.016
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.55,
+    -0.168,
+    1.016
+   ],
+   "bbox_size": [
+    0.069,
+    0.072,
+    0.053
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky01_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.565,
+    -0.13,
+    1.017
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.565,
+    -0.13,
+    1.017
+   ],
+   "bbox_size": [
+    0.07,
+    0.072,
+    0.053
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky00_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.532,
+    -0.151,
+    1.049
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.532,
+    -0.151,
+    1.049
+   ],
+   "bbox_size": [
+    0.079,
+    0.075,
+    0.066
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pinky00_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.546,
+    -0.115,
+    1.05
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.546,
+    -0.115,
+    1.05
+   ],
+   "bbox_size": [
+    0.079,
+    0.073,
+    0.066
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_pelvis.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.0,
+    -0.003,
+    0.99
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.0,
+    -0.003,
+    0.99
+   ],
+   "bbox_size": [
+    0.045,
+    0.081,
+    0.211
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_neck.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.052,
+    1.613
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.052,
+    1.613
+   ],
+   "bbox_size": [
+    0.048,
+    0.08,
+    0.116
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle03_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.574,
+    -0.237,
+    0.971
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.574,
+    -0.237,
+    0.971
+   ],
+   "bbox_size": [
+    0.064,
+    0.067,
+    0.044
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle03_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.593,
+    -0.198,
+    0.972
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.593,
+    -0.198,
+    0.972
+   ],
+   "bbox_size": [
+    0.065,
+    0.068,
+    0.044
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle02_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.566,
+    -0.226,
+    0.994
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.566,
+    -0.226,
+    0.994
+   ],
+   "bbox_size": [
+    0.069,
+    0.07,
+    0.05
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle02_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.584,
+    -0.187,
+    0.996
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.584,
+    -0.187,
+    0.996
+   ],
+   "bbox_size": [
+    0.07,
+    0.07,
+    0.05
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle01_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.556,
+    -0.21,
+    1.026
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.556,
+    -0.21,
+    1.026
+   ],
+   "bbox_size": [
+    0.066,
+    0.074,
+    0.06
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle01_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.573,
+    -0.172,
+    1.027
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.573,
+    -0.172,
+    1.027
+   ],
+   "bbox_size": [
+    0.069,
+    0.075,
+    0.06
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle00_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.532,
+    -0.189,
+    1.064
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.532,
+    -0.189,
+    1.064
+   ],
+   "bbox_size": [
+    0.087,
+    0.075,
+    0.072
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_middle00_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.547,
+    -0.153,
+    1.065
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.547,
+    -0.153,
+    1.065
+   ],
+   "bbox_size": [
+    0.086,
+    0.072,
+    0.072
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_twist_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.376,
+    -0.043,
+    1.231
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.376,
+    -0.043,
+    1.231
+   ],
+   "bbox_size": [
+    0.135,
+    0.123,
+    0.122
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_twist_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.382,
+    -0.017,
+    1.232
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.382,
+    -0.017,
+    1.232
+   ],
+   "bbox_size": [
+    0.138,
+    0.117,
+    0.122
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.418,
+    -0.077,
+    1.188
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.418,
+    -0.077,
+    1.188
+   ],
+   "bbox_size": [
+    0.219,
+    0.192,
+    0.208
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.427,
+    -0.049,
+    1.189
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.427,
+    -0.049,
+    1.189
+   ],
+   "bbox_size": [
+    0.227,
+    0.181,
+    0.208
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index03_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.567,
+    -0.252,
+    0.987
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.567,
+    -0.252,
+    0.987
+   ],
+   "bbox_size": [
+    0.063,
+    0.065,
+    0.038
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index03_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.587,
+    -0.213,
+    0.988
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.587,
+    -0.213,
+    0.988
+   ],
+   "bbox_size": [
+    0.064,
+    0.066,
+    0.038
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index02_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.56,
+    -0.243,
+    1.008
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.56,
+    -0.243,
+    1.008
+   ],
+   "bbox_size": [
+    0.068,
+    0.068,
+    0.046
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index02_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.58,
+    -0.205,
+    1.009
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.58,
+    -0.205,
+    1.009
+   ],
+   "bbox_size": [
+    0.068,
+    0.067,
+    0.046
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index01_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.551,
+    -0.229,
+    1.035
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.551,
+    -0.229,
+    1.035
+   ],
+   "bbox_size": [
+    0.066,
+    0.072,
+    0.057
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index01_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.57,
+    -0.192,
+    1.037
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.57,
+    -0.192,
+    1.037
+   ],
+   "bbox_size": [
+    0.068,
+    0.073,
+    0.057
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index00_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.526,
+    -0.205,
+    1.069
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.526,
+    -0.205,
+    1.069
+   ],
+   "bbox_size": [
+    0.088,
+    0.081,
+    0.071
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_index00_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.543,
+    -0.169,
+    1.07
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.543,
+    -0.169,
+    1.07
+   ],
+   "bbox_size": [
+    0.088,
+    0.078,
+    0.071
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_head.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.0,
+    0.069,
+    1.746
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.0,
+    0.069,
+    1.746
+   ],
+   "bbox_size": [
+    0.049,
+    0.113,
+    0.182
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_hand_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.512,
+    -0.157,
+    1.088
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.512,
+    -0.157,
+    1.088
+   ],
+   "bbox_size": [
+    0.073,
+    0.073,
+    0.059
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_hand_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.526,
+    -0.122,
+    1.089
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.526,
+    -0.122,
+    1.089
+   ],
+   "bbox_size": [
+    0.073,
+    0.072,
+    0.059
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_foot_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.188,
+    0.263,
+    0.103
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.188,
+    0.263,
+    0.103
+   ],
+   "bbox_size": [
+    0.064,
+    0.137,
+    0.163
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_foot_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.188,
+    -0.187,
+    0.09
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.188,
+    -0.187,
+    0.09
+   ],
+   "bbox_size": [
+    0.056,
+    0.168,
+    0.128
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_clavicle_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.11,
+    0.056,
+    1.499
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.11,
+    0.056,
+    1.499
+   ],
+   "bbox_size": [
+    0.158,
+    0.065,
+    0.074
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_clavicle_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.11,
+    0.064,
+    1.499
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.11,
+    0.064,
+    1.499
+   ],
+   "bbox_size": [
+    0.156,
+    0.055,
+    0.074
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_calf_twist_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.157,
+    0.129,
+    0.482
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.157,
+    0.129,
+    0.482
+   ],
+   "bbox_size": [
+    0.059,
+    0.116,
+    0.146
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_calf_twist_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.157,
+    -0.16,
+    0.491
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.157,
+    -0.16,
+    0.491
+   ],
+   "bbox_size": [
+    0.072,
+    0.078,
+    0.148
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_calf_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.167,
+    0.202,
+    0.358
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.167,
+    0.202,
+    0.358
+   ],
+   "bbox_size": [
+    0.079,
+    0.261,
+    0.394
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_calf_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.167,
+    -0.142,
+    0.348
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.167,
+    -0.142,
+    0.348
+   ],
+   "bbox_size": [
+    0.093,
+    0.113,
+    0.433
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_breast_R.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    -0.078,
+    -0.044,
+    1.38
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    -0.078,
+    -0.044,
+    1.38
+   ],
+   "bbox_size": [
+    0.069,
+    0.196,
+    0.08
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BP_v70_bone_breast_L.001",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.085,
+    -0.038,
+    1.38
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.085,
+    -0.038,
+    1.38
+   ],
+   "bbox_size": [
+    0.055,
+    0.195,
+    0.08
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "BODY_WIREFRAME_GUIDE.002",
+   "type": "MESH",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    -0.05,
+    0.913
+   ],
+   "bbox_size": [
+    1.585,
+    0.316,
+    1.83
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "AUDIT5_sun",
+   "type": "LIGHT",
+   "visible": true,
+   "location": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  },
+  {
+   "name": "AUDIT5_cam",
+   "type": "CAMERA",
+   "visible": true,
+   "location": [
+    1.84,
+    -4.0,
+    1.65
+   ],
+   "child_count": 0,
+   "bbox_center": [
+    1.84,
+    -4.0,
+    1.65
+   ],
+   "bbox_size": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "collection": "Scene Collection"
+  }
+ ],
+ "truncated": false
+}

@@ -1,0 +1,110 @@
+00:03.094  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend"
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+CYCLE0005_POSE repouso GF_homem_roupa_sueter min -0.269 mediana 11.96 neg 1 bvh 81 167 stretch_max 1.198
+CYCLE0005_POSE repouso GF_homem_roupa_calca min 7.526 mediana 18.244 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE braco_elevado GF_homem_roupa_sueter min -4.547 mediana 12.785 neg 2 bvh 65 130 stretch_max 4.537
+CYCLE0005_POSE braco_elevado GF_homem_roupa_calca min 7.526 mediana 18.244 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE cotovelo_flexionado GF_homem_roupa_sueter min -19.19 mediana 13.174 neg 24 bvh 239 501 stretch_max 2.664
+CYCLE0005_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.526 mediana 18.244 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE braco_abaixado GF_homem_roupa_sueter min -30.112 mediana 11.399 neg 126 bvh 479 962 stretch_max 2.296
+CYCLE0005_POSE braco_abaixado GF_homem_roupa_calca min -15.059 mediana 18.18 neg 36 bvh 290 543 stretch_max 1.0
+CYCLE0005_POSE joelho_flexionado GF_homem_roupa_sueter min -3.267 mediana 13.076 neg 3 bvh 70 148 stretch_max 3.442
+CYCLE0005_POSE joelho_flexionado GF_homem_roupa_calca min -1.62 mediana 17.975 neg 3 bvh 20 100 stretch_max 10.992
+CYCLE0005_POSE agachamento GF_homem_roupa_sueter min -8.638 mediana 13.069 neg 12 bvh 92 204 stretch_max 4.713
+CYCLE0005_POSE agachamento GF_homem_roupa_calca min -5.565 mediana 17.748 neg 21 bvh 59 269 stretch_max 2.762
+00:29.672  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-01-repouso-frontal.jpg'
+CYCLE0005_RENDER cycle0005-antes-01-repouso-frontal 16397
+00:37.094  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-02-braco-elevado-frontal.jpg'
+CYCLE0005_RENDER cycle0005-antes-02-braco-elevado-frontal 14971
+00:44.640  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-03-cotovelo-frontal.jpg'
+CYCLE0005_RENDER cycle0005-antes-03-cotovelo-frontal 16011
+00:52.172  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-04-braco-abaixado-frontal.jpg'
+CYCLE0005_RENDER cycle0005-antes-04-braco-abaixado-frontal 15234
+00:59.937  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-05-joelho-lateral.jpg'
+CYCLE0005_RENDER cycle0005-antes-05-joelho-lateral 12715
+01:07.500  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-06-agachamento-lateral.jpg'
+CYCLE0005_RENDER cycle0005-antes-06-agachamento-lateral 13032
+01:15.578  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-close-ombro-cava-elevado-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-antes-close-ombro-cava-elevado-wireframe 25876
+01:23.156  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-close-cotovelo-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-antes-close-cotovelo-wireframe 18946
+01:31.844  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-close-gancho-agachamento-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-antes-close-gancho-agachamento-wireframe 18843
+01:39.672  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-close-joelho-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-antes-close-joelho-wireframe 13809
+01:47.656  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-antes-close-abaixado-cava-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-antes-close-abaixado-cava-wireframe 25467
+CYCLE0005_SOLVED GF_homem_roupa_sueter
+CYCLE0005_SOLVED GF_homem_roupa_calca
+CYCLE0005_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 84 178 stretch_max 1.14
+CYCLE0005_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE braco_elevado GF_homem_roupa_sueter min 0.234 mediana 12.824 neg 0 bvh 79 216 stretch_max 2.036
+CYCLE0005_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 265 613 stretch_max 1.627
+CYCLE0005_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0005_POSE braco_abaixado GF_homem_roupa_sueter min -1.306 mediana 13.12 neg 23 bvh 366 835 stretch_max 2.789
+CYCLE0005_POSE braco_abaixado GF_homem_roupa_calca min -0.995 mediana 17.907 neg 6 bvh 207 461 stretch_max 1.979
+CYCLE0005_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 80 171 stretch_max 1.142
+CYCLE0005_POSE joelho_flexionado GF_homem_roupa_calca min -0.608 mediana 18.966 neg 1 bvh 18 56 stretch_max 3.091
+CYCLE0005_POSE agachamento GF_homem_roupa_sueter min -0.123 mediana 12.218 neg 1 bvh 80 180 stretch_max 1.145
+CYCLE0005_POSE agachamento GF_homem_roupa_calca min -2.849 mediana 18.641 neg 9 bvh 73 242 stretch_max 1.95
+03:04.062  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-01-repouso-frontal.jpg'
+CYCLE0005_RENDER cycle0005-depois-01-repouso-frontal 16939
+03:11.531  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-02-braco-elevado-frontal.jpg'
+CYCLE0005_RENDER cycle0005-depois-02-braco-elevado-frontal 15081
+03:19.281  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-03-cotovelo-frontal.jpg'
+CYCLE0005_RENDER cycle0005-depois-03-cotovelo-frontal 16969
+03:27.078  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-04-braco-abaixado-frontal.jpg'
+CYCLE0005_RENDER cycle0005-depois-04-braco-abaixado-frontal 16247
+03:35.062  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-05-joelho-lateral.jpg'
+CYCLE0005_RENDER cycle0005-depois-05-joelho-lateral 12796
+03:42.687  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-06-agachamento-lateral.jpg'
+CYCLE0005_RENDER cycle0005-depois-06-agachamento-lateral 12118
+03:51.031  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-close-ombro-cava-elevado-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-depois-close-ombro-cava-elevado-wireframe 26652
+03:58.781  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-close-cotovelo-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-depois-close-cotovelo-wireframe 19352
+04:07.078  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-close-gancho-agachamento-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-depois-close-gancho-agachamento-wireframe 18073
+04:15.187  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-close-joelho-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-depois-close-joelho-wireframe 13651
+04:23.031  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005_out\cycle0005-depois-close-abaixado-cava-wireframe.jpg'
+CYCLE0005_RENDER cycle0005-depois-close-abaixado-cava-wireframe 25255
+Janela de informações: Salvo "homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend"
+CYCLE0005_DONE run2 cycle0005-metrics-run2.json fitting HOLD
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
+
+STDERR
+Character updated in 3.908435344696045 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005\cycle0005_audit.py:441: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0005\cycle0005_audit.py:479: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True
+
+EXIT 0

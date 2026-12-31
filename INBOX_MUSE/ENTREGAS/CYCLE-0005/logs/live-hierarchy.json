@@ -1,0 +1,2250 @@
+{
+ "object_count": 149,
+ "roots": [
+  {
+   "name": "Camera.002",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Light.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "ZONE_TORSO_APPROX_LOW.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_TORSO_APPROX_HIGH.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_PELVIS_APPROX_LOW.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_PELVIS_APPROX_HIGH.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_LEGS_APPROX_LOW.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_LEGS_APPROX_HIGH.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_LABEL_TORSO_APPROX.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZONE_LABEL_PELVIS_APPROX.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZONE_LABEL_LEGS_APPROX.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZONE_LABEL_HEAD_NECK_APPROX.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZONE_LABEL_FEET_APPROX.002",
+   "type": "EMPTY"
+  },
+  {
+   "name": "ZONE_HEAD_NECK_APPROX_LOW.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_HEAD_NECK_APPROX_HIGH.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_FEET_APPROX_LOW.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "ZONE_FEET_APPROX_HIGH.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "tenis_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "tenis_branco.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "tenis_branco.001",
+     "faces": 512,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "tenis_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "tenis_branco.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "tenis_branco.001",
+     "faces": 512,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "sola_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "sola_verde.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "sola_verde.001",
+     "faces": 6,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "sola_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "sola_verde.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "sola_verde.001",
+     "faces": 6,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "Scalp.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "scalp_castanho.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "scalp_castanho.001",
+     "faces": 426,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "m_la01_skeleton.003",
+   "type": "ARMATURE",
+   "children": [
+    {
+     "name": "BP_costura_GF_homem_roupa_calca.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_costura_GF_homem_roupa_sueter.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v70_costura_GF_homem_roupa_calca.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v70_costura_GF_homem_roupa_sueter.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v70_wire_GF_homem_roupa_calca.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1320,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v70_wire_GF_homem_roupa_sueter.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1030,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v71_costura_GF_homem_roupa_calca.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v71_costura_GF_homem_roupa_sueter.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_costura.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_costura.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v71_wire_GF_homem_roupa_calca.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1320,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_v71_wire_GF_homem_roupa_sueter.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1030,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_wire_GF_homem_roupa_calca.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1320,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "BP_wire_GF_homem_roupa_sueter.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "BP_superficie_clara.003",
+      "BP_aresta_topologica.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "BP_superficie_clara.003",
+       "faces": 1328,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "BP_aresta_topologica.003",
+       "faces": 0,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_antes_calca.002",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_antes_calca.002"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_antes_calca.002",
+       "faces": 1320,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_antes_calca.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_antes_calca.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_antes_calca.003",
+       "faces": 1320,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_antes_sueter.002",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_antes_sueter.002"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_antes_sueter.002",
+       "faces": 1030,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_antes_sueter.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_antes_sueter.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_antes_sueter.003",
+       "faces": 1030,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_depois_calca.002",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_depois_calca.002"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_depois_calca.002",
+       "faces": 1320,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_depois_calca.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_depois_calca.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_depois_calca.003",
+       "faces": 1320,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_depois_sueter.002",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_depois_sueter.002"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_depois_sueter.002",
+       "faces": 1328,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "FIT_diag_depois_sueter.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "FIT_diag_mat_depois_sueter.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "FIT_diag_mat_depois_sueter.003",
+       "faces": 1030,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_airframe_calca.004",
+     "type": "CURVE"
+    },
+    {
+     "name": "GF_homem_airframe_sueter.004",
+     "type": "CURVE"
+    },
+    {
+     "name": "GF_homem_roupa_calca.004",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_jeans_navy.004",
+      "GF_homem_jeans_cos_navy.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_jeans_navy.004",
+       "faces": 1223,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_jeans_cos_navy.004",
+       "faces": 96,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_roupa_calca_v70_preservado.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_jeans_navy.004",
+      "GF_homem_jeans_cos_navy.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_jeans_navy.004",
+       "faces": 1224,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_jeans_cos_navy.004",
+       "faces": 96,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_roupa_calca_v71_preservado.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_jeans_navy.004",
+      "GF_homem_jeans_cos_navy.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_jeans_navy.004",
+       "faces": 1224,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_jeans_cos_navy.004",
+       "faces": 96,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_roupa_sueter.004",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_sueter_verde_trico.004",
+      "GF_homem_barra_creme_canelada.004",
+      "GF_homem_creme_canelado.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_sueter_verde_trico.004",
+       "faces": 1238,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_barra_creme_canelada.004",
+       "faces": 48,
+       "has_paint_stack": false
+      },
+      {
+       "index": 2,
+       "material": "GF_homem_creme_canelado.004",
+       "faces": 88,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_roupa_sueter_v70_preservado.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_sueter_verde_trico.004",
+      "GF_homem_barra_creme_canelada.004",
+      "GF_homem_creme_canelado.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_sueter_verde_trico.004",
+       "faces": 894,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_barra_creme_canelada.004",
+       "faces": 48,
+       "has_paint_stack": false
+      },
+      {
+       "index": 2,
+       "material": "GF_homem_creme_canelado.004",
+       "faces": 88,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "GF_homem_roupa_sueter_v71_preservado.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "GF_homem_sueter_verde_trico.004",
+      "GF_homem_barra_creme_canelada.004",
+      "GF_homem_creme_canelado.004"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "GF_homem_sueter_verde_trico.004",
+       "faces": 894,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "GF_homem_barra_creme_canelada.004",
+       "faces": 48,
+       "has_paint_stack": false
+      },
+      {
+       "index": 2,
+       "material": "GF_homem_creme_canelado.004",
+       "faces": 88,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "KIT_wire_GF_homem_roupa_calca.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "KIT_wire_orange.001"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "KIT_wire_orange.001",
+       "faces": 1320,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "KIT_wire_GF_homem_roupa_sueter.001",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "KIT_wire_orange.001"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "KIT_wire_orange.001",
+       "faces": 1030,
+       "has_paint_stack": false
+      }
+     ]
+    },
+    {
+     "name": "m_la01.003",
+     "type": "MESH",
+     "mesh_users": 1,
+     "materials": [
+      "MBlab_eyelash.003",
+      "MBlab_generic.006",
+      "MBlab_pupil.003",
+      "MBlab_human_eyes.003",
+      "MBlab_cornea.003",
+      "MBLab_Iris_V4.003",
+      "MBLab_skin3.003",
+      "MBLab_tongue.003",
+      "MBlab_human_teeth.003",
+      "MBLab_nails.003"
+     ],
+     "material_slots": [
+      {
+       "index": 0,
+       "material": "MBlab_eyelash.003",
+       "faces": 544,
+       "has_paint_stack": false
+      },
+      {
+       "index": 1,
+       "material": "MBlab_generic.006",
+       "faces": 214,
+       "has_paint_stack": false
+      },
+      {
+       "index": 2,
+       "material": "MBlab_pupil.003",
+       "faces": 120,
+       "has_paint_stack": false
+      },
+      {
+       "index": 3,
+       "material": "MBlab_human_eyes.003",
+       "faces": 440,
+       "has_paint_stack": true
+      },
+      {
+       "index": 4,
+       "material": "MBlab_cornea.003",
+       "faces": 568,
+       "has_paint_stack": false
+      },
+      {
+       "index": 5,
+       "material": "MBLab_Iris_V4.003",
+       "faces": 128,
+       "has_paint_stack": false
+      },
+      {
+       "index": 6,
+       "material": "MBLab_skin3.003",
+       "faces": 11206,
+       "has_paint_stack": true
+      },
+      {
+       "index": 7,
+       "material": "MBLab_tongue.003",
+       "faces": 112,
+       "has_paint_stack": true
+      },
+      {
+       "index": 8,
+       "material": "MBlab_human_teeth.003",
+       "faces": 3422,
+       "has_paint_stack": true
+      },
+      {
+       "index": 9,
+       "material": "MBLab_nails.003",
+       "faces": 320,
+       "has_paint_stack": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "livro_teal.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "livro_teal.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "livro_teal.001",
+     "faces": 6,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "L.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "L.003",
+   "type": "LIGHT"
+  },
+  {
+   "name": "KitSun.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "KIT_wire_Scalp.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_wire_orange.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_wire_orange.001",
+     "faces": 426,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_6.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_5.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_4.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_3.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_2.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_1.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_marca_0.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_marca_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_marca_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_floor.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_floor_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_floor_mat.001",
+     "faces": 1,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "KIT_caixa_contato.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "KIT_box_mat.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "KIT_box_mat.001",
+     "faces": 6,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "Head_Hair.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "cabelo_castanho.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "cabelo_castanho.001",
+     "faces": 372,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "FIT_sun.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "CamKit.001",
+   "type": "CAMERA"
+  },
+  {
+   "name": "CamBlueprint.001",
+   "type": "CAMERA"
+  },
+  {
+   "name": "C.001",
+   "type": "CAMERA"
+  },
+  {
+   "name": "BP_v70_sun_back.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "BP_v70_sun.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "BP_v70_bone_upperarm_twist_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_upperarm_twist_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_upperarm_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_upperarm_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_toes_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_toes_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb03_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb03_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb02_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb02_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb01_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thumb01_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thigh_twist_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thigh_twist_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thigh_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_thigh_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_spine03.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_spine02.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_spine01.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_root.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring03_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring03_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring02_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring02_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring01_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring01_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring00_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_ring00_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky03_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky03_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky02_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky02_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky01_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky01_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky00_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pinky00_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_pelvis.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_neck.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle03_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle03_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle02_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle02_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle01_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle01_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle00_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_middle00_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_twist_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_twist_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_lowerarm_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index03_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index03_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index02_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index02_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index01_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index01_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index00_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_index00_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_head.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_hand_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_hand_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_foot_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_foot_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_clavicle_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_clavicle_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_calf_twist_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_calf_twist_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_calf_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_calf_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_breast_R.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BP_v70_bone_breast_L.001",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "BP_rig.001"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "BP_rig.001",
+     "faces": 34,
+     "has_paint_stack": false
+    }
+   ]
+  },
+  {
+   "name": "BODY_WIREFRAME_GUIDE.002",
+   "type": "MESH",
+   "mesh_users": 1,
+   "materials": [
+    "MBlab_eyelash.003",
+    "MBlab_generic.006",
+    "MBlab_pupil.003",
+    "MBlab_human_eyes.003",
+    "MBlab_cornea.003",
+    "MBLab_Iris_V4.003",
+    "MBLab_skin3.003",
+    "MBLab_tongue.003",
+    "MBlab_human_teeth.003",
+    "MBLab_nails.003"
+   ],
+   "material_slots": [
+    {
+     "index": 0,
+     "material": "MBlab_eyelash.003",
+     "faces": 8704,
+     "has_paint_stack": false
+    },
+    {
+     "index": 1,
+     "material": "MBlab_generic.006",
+     "faces": 3424,
+     "has_paint_stack": false
+    },
+    {
+     "index": 2,
+     "material": "MBlab_pupil.003",
+     "faces": 1920,
+     "has_paint_stack": false
+    },
+    {
+     "index": 3,
+     "material": "MBlab_human_eyes.003",
+     "faces": 7040,
+     "has_paint_stack": true
+    },
+    {
+     "index": 4,
+     "material": "MBlab_cornea.003",
+     "faces": 9088,
+     "has_paint_stack": false
+    },
+    {
+     "index": 5,
+     "material": "MBLab_Iris_V4.003",
+     "faces": 2048,
+     "has_paint_stack": false
+    },
+    {
+     "index": 6,
+     "material": "MBLab_skin3.003",
+     "faces": 179296,
+     "has_paint_stack": true
+    },
+    {
+     "index": 7,
+     "material": "MBLab_tongue.003",
+     "faces": 1792,
+     "has_paint_stack": true
+    },
+    {
+     "index": 8,
+     "material": "MBlab_human_teeth.003",
+     "faces": 54752,
+     "has_paint_stack": true
+    },
+    {
+     "index": 9,
+     "material": "MBLab_nails.003",
+     "faces": 5120,
+     "has_paint_stack": true
+    }
+   ]
+  },
+  {
+   "name": "AUDIT5_sun",
+   "type": "LIGHT"
+  },
+  {
+   "name": "AUDIT5_cam",
+   "type": "CAMERA"
+  }
+ ]
+}

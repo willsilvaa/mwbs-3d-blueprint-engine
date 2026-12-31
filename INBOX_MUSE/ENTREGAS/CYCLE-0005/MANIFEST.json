@@ -1,0 +1,177 @@
+{
+ "cycle": "CYCLE-0005",
+ "files": {
+  "DELIVERY.md": {
+   "bytes": 9276,
+   "sha256": "4087a67a3773d116604e4f93d1c316100f8ad5ca80695c5558ecea2b913dffdc"
+  },
+  "images-base64/cycle0005-antes-01-repouso-frontal.jpg.b64": {
+   "bytes": 21865,
+   "sha256": "48800bbfe25845ac2370fbfceef184a2c38545942d6aa2ae5b4c556eedd99d6f"
+  },
+  "images-base64/cycle0005-antes-02-braco-elevado-frontal.jpg.b64": {
+   "bytes": 19965,
+   "sha256": "199e8656e839d932bf1f0873f21f6ef209d96931bdf4c7aaffc9f2b95cb5fa6a"
+  },
+  "images-base64/cycle0005-antes-03-cotovelo-frontal.jpg.b64": {
+   "bytes": 21349,
+   "sha256": "b3bb9fa03ccf3c3d376e127a53a1fe229d494a8a7232ed22057e436355700bb7"
+  },
+  "images-base64/cycle0005-antes-04-braco-abaixado-frontal.jpg.b64": {
+   "bytes": 20313,
+   "sha256": "8d13cebd98f11a57362f21eeaa8e9d6e75d14c5c299150a95b45e805c447640e"
+  },
+  "images-base64/cycle0005-antes-05-joelho-lateral.jpg.b64": {
+   "bytes": 16957,
+   "sha256": "7577c241869115cd146231d62cea80be8418ee6a0ff89d1e20cdedc9bf280026"
+  },
+  "images-base64/cycle0005-antes-06-agachamento-lateral.jpg.b64": {
+   "bytes": 17377,
+   "sha256": "0a96b5757ee047b01dc4d86ea1bf3d724f98f28bfc335f063d793b26e582a19c"
+  },
+  "images-base64/cycle0005-antes-close-abaixado-cava-wireframe.jpg.b64": {
+   "bytes": 33957,
+   "sha256": "98e67eb6c032d38d97c32f3d74d31576efb9fe54a6b031c8bd5329c930edfda7"
+  },
+  "images-base64/cycle0005-antes-close-cotovelo-wireframe.jpg.b64": {
+   "bytes": 25265,
+   "sha256": "c2d22e1634680f52042161a7c4f071535d6e3edef97b1b3fe1a6185550a2390f"
+  },
+  "images-base64/cycle0005-antes-close-gancho-agachamento-wireframe.jpg.b64": {
+   "bytes": 25125,
+   "sha256": "d7cb53a2a03d40cf9f7dfef249457938f0d270bbeae19b1a7aafc580fa1093fe"
+  },
+  "images-base64/cycle0005-antes-close-joelho-wireframe.jpg.b64": {
+   "bytes": 18413,
+   "sha256": "7c51103407d37150e04df5ea5c82edd7c4f94abc6287378f4f4469ad5a3fef4c"
+  },
+  "images-base64/cycle0005-antes-close-ombro-cava-elevado-wireframe.jpg.b64": {
+   "bytes": 34505,
+   "sha256": "227a281ca9c22a205af074841ad9a70b53b834fbd33e91be9f949688d493c426"
+  },
+  "images-base64/cycle0005-depois-01-repouso-frontal.jpg.b64": {
+   "bytes": 22589,
+   "sha256": "af696b07b26a0c41ed44c8aa26d3f71fa1015428722523d202d519f5c8973aa7"
+  },
+  "images-base64/cycle0005-depois-02-braco-elevado-frontal.jpg.b64": {
+   "bytes": 20109,
+   "sha256": "032aa8ad39cd4decfd35bb637eaefce2529011a79df117b7c21f62e833396d0d"
+  },
+  "images-base64/cycle0005-depois-03-cotovelo-frontal.jpg.b64": {
+   "bytes": 22629,
+   "sha256": "86a62cc293a6d0afdc2221e7ada4b5d18ac8d2b05ac1a5eca97b28e2bb560e40"
+  },
+  "images-base64/cycle0005-depois-04-braco-abaixado-frontal.jpg.b64": {
+   "bytes": 21665,
+   "sha256": "93b5a25840dcde18dda67ca6f48fc67ae018ee6b16fcbdc9861956b79adbf25f"
+  },
+  "images-base64/cycle0005-depois-05-joelho-lateral.jpg.b64": {
+   "bytes": 17065,
+   "sha256": "6e6f96542da105c8c2232a66b5f84f1379410215fddeab2bc2061987601b5abf"
+  },
+  "images-base64/cycle0005-depois-06-agachamento-lateral.jpg.b64": {
+   "bytes": 16161,
+   "sha256": "a233d7d2372a998d3c840394be0c3f2aee99f3cec14dcc79ad80e6241baa69f0"
+  },
+  "images-base64/cycle0005-depois-close-abaixado-cava-wireframe.jpg.b64": {
+   "bytes": 33677,
+   "sha256": "b09bb3ba22edcd4ce525c6773f4cd1a94a7654a55d9d842edee50a3525d86854"
+  },
+  "images-base64/cycle0005-depois-close-cotovelo-wireframe.jpg.b64": {
+   "bytes": 25805,
+   "sha256": "f8c0beaed41e8455d463f9a19ecbab8259a46d4d4aa621ef6232a4e1e73dba86"
+  },
+  "images-base64/cycle0005-depois-close-gancho-agachamento-wireframe.jpg.b64": {
+   "bytes": 24101,
+   "sha256": "27c67c155953fb5ba49572567dd77f5a4baed586e097b715448f36ad8249d8cc"
+  },
+  "images-base64/cycle0005-depois-close-joelho-wireframe.jpg.b64": {
+   "bytes": 18205,
+   "sha256": "e2dcc1a1d176e1acc57e8867d01b2519b6557fa5fb9f19128a76fae1a8ed33b8"
+  },
+  "images-base64/cycle0005-depois-close-ombro-cava-elevado-wireframe.jpg.b64": {
+   "bytes": 35537,
+   "sha256": "ec6a1d02977879a4b8847dd592d6729890625ca8a7d8b812907a7cc628c13bc7"
+  },
+  "images-base64/manifest.json": {
+   "bytes": 5454,
+   "sha256": "1f0149729abd2fb80cc158bfe810f701c16b299e2f136b9d55a6cc06c4ba6c94"
+  },
+  "logs/audit-run1.log": {
+   "bytes": 10188,
+   "sha256": "e8c94bba56e428e967b703f171db941d039d559dace866e30f5be4c2255c8d5b"
+  },
+  "logs/audit-run2.log": {
+   "bytes": 10187,
+   "sha256": "2758c8b75e66533976555b9efa9cfebbd8142517edc2f816b04533b0b2cfb2fa"
+  },
+  "logs/live-details.json": {
+   "bytes": 6233,
+   "sha256": "49937f2f9483e8d2c972a2b8939b076e22cb366ffd58e30c9ae84f794c44745b"
+  },
+  "logs/live-hierarchy.json": {
+   "bytes": 40557,
+   "sha256": "b48feed5f14bca888530d6e28898278178e9e464b90b47ce1413fe27e8003312"
+  },
+  "logs/live-overview.json": {
+   "bytes": 36807,
+   "sha256": "50f3efb5e27c49aaa25531a1cf405f8a3acf7b727888152b87cfdaf6801f5ccd"
+  },
+  "logs/live-scene-verification.json": {
+   "bytes": 2539,
+   "sha256": "dca74e6baf0cbe7d3001727a959847b231e6f69c3c0c8b613e6854d040421295"
+  },
+  "logs/test-output.txt": {
+   "bytes": 635,
+   "sha256": "7affdd09d99e53d2f58593d0dac88e406c390a7743a54700665177493b766886"
+  },
+  "logs/visao-preflight.txt": {
+   "bytes": 11953,
+   "sha256": "6c677e5557228a8be7479356e63f88a49330e2d03950332725e02eda41426dd8"
+  },
+  "metrics/cycle0005-metrics-run1.json": {
+   "bytes": 582604,
+   "sha256": "7f8bedaee53eab3a4342ab79a22b1399eec52bf99171a1ed7a9a64bbb423e96f"
+  },
+  "metrics/cycle0005-metrics-run2.json": {
+   "bytes": 582604,
+   "sha256": "95af66534711f83050d8d3f6582f1e3be93ac9564cd31e5cc9240f33edeff7ef"
+  },
+  "source/audit/cycle0005_audit.py": {
+   "bytes": 59753,
+   "sha256": "4d76ddbdf5348884218e07b730b3b554aa6a9d27d751c2377a5bdbffe6817b36"
+  },
+  "source/diff/audit-cycle0004-to-cycle0005.diff": {
+   "bytes": 48584,
+   "sha256": "89d68f5494611f5351cea4bb93f8c4be932b2c25a3154826caea744037402573"
+  },
+  "source/diff/fitting-validation-cycle0004-to-cycle0005.diff": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source/diff/scanner-cycle0004-to-cycle0005.diff": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "source/garment-forge-validation/fitting_validation.py": {
+   "bytes": 2895,
+   "sha256": "70c2ff3ea1a2eb6e49f17ca234f940e0f037cbefa084c4ab2cdda6bada06f5ff"
+  },
+  "source/scanner/README.md": {
+   "bytes": 1611,
+   "sha256": "5a361b36612de9a8d05f38bcdecf8f047a68b8bd8b9546db01855142fcab9680"
+  },
+  "source/scanner/anatomical_proximity.py": {
+   "bytes": 19004,
+   "sha256": "3f1577de7ddb4adeb43ba6999f2c64e9c6b4e4df40c9ebfbfee371965bd7e2a1"
+  },
+  "tests/REPRODUCAO.md": {
+   "bytes": 2110,
+   "sha256": "8f2aaf711a7f503980098732b547de1ef35f6166883721567e0524e715282512"
+  },
+  "tests/test_cycle0005.py": {
+   "bytes": 10114,
+   "sha256": "d340edd8ecb55f8c0a9b2e83d929bd75108799628568132886634e9f055d6a00"
+  }
+ }
+}

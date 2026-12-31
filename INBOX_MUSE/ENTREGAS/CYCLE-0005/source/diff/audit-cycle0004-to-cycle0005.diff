@@ -1,0 +1,751 @@
+--- /home/hatch/workspace/blueprint-cycle0004/staging/INBOX_MUSE/ENTREGAS/CYCLE-0004/source/audit/cycle0004_audit.py	2026-12-31 04:22:10.541990643 +0000
++++ /home/hatch/workspace/blueprint-cycle0005/staging/INBOX_MUSE/ENTREGAS/CYCLE-0005/source/audit/cycle0005_audit.py	2026-12-31 05:22:01.837536876 +0000
+@@ -1,21 +1,29 @@
+-"""CYCLE-0004 correction+audit (Mixar headless, custo zero). Order commit
+-5808e80. Works ONLY on disposable copy
+-homem-human-v72-blueprint-fit_CYCLE0004_TESTCOPY.blend; original v72 and
+-production hashes preserved (asserted). Real geometry/deformation fixes
+-in the copy: wrong-trigger sweater shape keys zeroed, mirrored+smoothed
+-shoulder correctives, armhole weight smoothing, crotch pelvis weight
+-blend, body/garment normal consistency, local topology (pentagon ->
+-quad+tri via face_split, adjacent tri pairs joined in priority regions;
+-never triangulate-all), corrective shape-key clearance push per pose (
+-smoothed, capped). Measures BEFORE/AFTER: Solidify of the exact measured
+-objects, topology quad/tri/ngon per region, loops (optimal assignment),
+-non-manifold, normals, unsigned/signed/UNKNOWN, contact vs penetration
+-raw counts, BVH base/solidified per region, edge stretch, 6 poses
+-min/mediana/p5/p95/max + negatives. Fitting HOLD if intersections remain.
+-Run: mixar -b --python cycle0004_audit.py -- <run_id>
+-Layout: cycle0004/cycle0004_audit.py + scanner/ + garment-forge-validation/
++"""CYCLE-0005 correction+audit (Mixar headless, custo zero). Order commit
++77a3842, audit CYCLE-0004 f1fee32. Works ONLY on disposable copy
++homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend; original v72 SHA
++ed56f1f0... preserved (asserted), production untouched.
++Real geometry/deformation corrections in the copy (not scanner-only):
++wrong-trigger shape keys zeroed; pentagon->quad+tri local topology;
++pants center-seam weld (remove_doubles 4mm, seam verts only);
++mirror-pair weight equalization + seam-identical L/R weights + pelvis
++boost at crotch; Laplacian weight smoothing (armhole/elbow/crotch/knee
++bands); NEW corr_braco_abaixado shape key + driver on sweater and pants
++(abaixado had no corrective: root cause of deep penetration);
++symmetrized existing shoulder correctives; Basis ease at repouso;
++corrective shape-key solver per pose (analytic armature Jacobian,
++verified exact vs depsgraph): clearance projection to real body surface
++(same-part target base +5.0mm, cross-part +2.25mm; inner = base-1.75mm
++from exact Solidify 3.5mm offset 0) + edge stretch/compression limits
+++ Laplacian disp smoothing + mirror symmetry (sweater) / seam-identical
++disp (pants center). Scanner identical to CYCLE-0004 (not weakened);
++UNKNOWN kept. Before/after same camera/pose/light/material: full-body
++6 poses + wireframe-overlay closes (ombro-cava/cotovelo/gancho/joelho).
++Fitting approved only if all gates pass, else HOLD.
++Run: mixar -b --python cycle0005_audit.py -- <run_id>
++Layout: cycle0005/cycle0005_audit.py + scanner/ + garment-forge-validation/
+ """
+ import base64, hashlib, json, math, shutil, sys
++import numpy as np
+ from collections import Counter, defaultdict
+ from pathlib import Path
+ import bpy, bmesh
+@@ -32,8 +40,8 @@
+ RUN_ID = sys.argv[sys.argv.index('--')+1] if '--' in sys.argv else 'run1'
+ PROJ = Path.home()/'MWBS-VIDEO-STUDIO'/'01_PROJETOS'/'TREINAMENTO_3D_RODADA_01'
+ ORIGINAL = PROJ/'homem-human-v72-blueprint-fit.blend'
+-COPY = PROJ/'homem-human-v72-blueprint-fit_CYCLE0004_TESTCOPY.blend'
+-OUT = PROJ/'cycle0004_out'; OUT.mkdir(exist_ok=True)
++COPY = PROJ/'homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend'
++OUT = PROJ/'cycle0005_out'; OUT.mkdir(exist_ok=True)
+ POSES = {
+  'repouso': {'upperarm_L':(0,0,-22),'upperarm_R':(0,0,22),'lowerarm_L':(8,0,0),'lowerarm_R':(8,0,0)},
+  'braco_elevado': {'upperarm_L':(0,0,80),'upperarm_R':(0,0,-80),'lowerarm_L':(8,0,0),'lowerarm_R':(8,0,0)},
+@@ -196,7 +204,7 @@
+ 
+ def main():
+     report={'run_id':RUN_ID,'metric_definitions':METRIC_DEFINITIONS,
+-      'ordem':'OUTBOX_CHATGPT/ORDENS/CYCLE-0004/CORRECTION-ORDER.md commit 5808e80',
++      'ordem':'OUTBOX_CHATGPT/ORDENS/CYCLE-0005/CORRECTION-ORDER.md commit 77a3842; auditoria CYCLE-0004 f1fee32',
+       'status_entrega':'PENDENTE','fitting_aprovado':False}
+     assert ORIGINAL.is_file()
+     report['original_file']=ORIGINAL.name
+@@ -339,9 +347,12 @@
+                 ratios.sort(reverse=True)
+                 stretch={'max_ratio':round(ratios[0][0],3) if ratios else None,
+                   'edges_ratio_gt2':sum(1 for r,_,_ in ratios if r>2),'edges_ratio_gt3':sum(1 for r,_,_ in ratios if r>3),
+-                  'top':[{'ratio':round(r,3),'edge':[a,b],'regiao':rest_regions[obj.name][a]} for r,a,b in ratios[:5]]}
++                  'top':[{'ratio':round(r,3),'edge':[a,b],'regiao':rest_regions[obj.name][a]} for r,a,b in ratios[:5]],
++                  'outliers_gt2_individuais':[{'ratio':round(r,3),'edge':[a,b],'regiao':rest_regions[obj.name][a],
++                    'rest_len_mm':round(1000*(obj.data.vertices[a].co-obj.data.vertices[b].co).length,2),
++                    'eval_len_mm':round(1000*(gv[a]-gv[b]).length,2)} for r,a,b in ratios if r>2]}
+                 samples,unsigned,unknown,no_corr,reasons={},{},{},{},Counter()
+-                contact_counts=Counter(); contact_raw={}
++                contact_counts=Counter(); contact_raw={}; individual_negatives=[]
+                 min_boundary=None
+                 for vi,p in enumerate(gv):
+                     region=rest_regions[obj.name][vi] if vi<len(rest_regions[obj.name]) else 'desconhecida'
+@@ -365,6 +376,8 @@
+                     if inner<0:
+                         key=f'{region}|{part}|{"mesma_parte" if same else "parte_diferente"}|{cls}'
+                         e=contact_raw.setdefault(key,{'n':0,'min_mm':inner}); e['n']+=1; e['min_mm']=min(e['min_mm'],inner)
++                        individual_negatives.append({'vertice':vi,'regiao':region,'parte_corpo':part,
++                          'mesma_parte':same,'classificacao':cls,'folga_interna_mm':round(inner,3)})
+                     per_pose_vertex.setdefault(pose_name,{}).setdefault(obj.name,{})[vi]=(inner,same,region)
+                     if pose_name in PRIORITY_POSES:
+                         cur=per_vertex_min.setdefault(obj.name,{}).get(vi)
+@@ -410,8 +423,9 @@
+                   'intersecoes_faces_bvh_base_por_regiao_parte':overlap_by_region(base_pairs,face_regions[obj.name]),
+                   'intersecoes_faces_bvh_solidificado_total':len(shell_pairs),
+                   'intersecoes_faces_bvh_solidificado_por_regiao_parte':overlap_by_region(shell_pairs,None,sv),
+-                  'sem_correspondencia_total':sum(no_corr.values()),'stretch':stretch}
+-                print('CYCLE0004_POSE',pose_name,obj.name,'min',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('min_mm'),
++                  'sem_correspondencia_total':sum(no_corr.values()),'stretch':stretch,
++                  'negativos_individuais':sorted(individual_negatives,key=lambda x:x['folga_interna_mm'])}
++                print('CYCLE0005_POSE',pose_name,obj.name,'min',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('min_mm'),
+                       'mediana',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('mediana_mm'),
+                       'neg',pr['pecas'][obj.name]['negativos_vertices'],'bvh',len(base_pairs),len(shell_pairs),
+                       'stretch_max',stretch['max_ratio'],flush=True)
+@@ -427,14 +441,14 @@
+         world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+         bg=world.node_tree.nodes.get('Background')
+         if bg: bg.inputs[0].default_value=(0.62,0.64,0.67,1); bg.inputs[1].default_value=0.6
+-        if 'AUDIT4_sun' not in bpy.data.objects:
+-            sd=bpy.data.lights.new('AUDIT4_sun','SUN'); sd.energy=3.0
+-            sun=bpy.data.objects.new('AUDIT4_sun',sd); sc.collection.objects.link(sun)
++        if 'AUDIT5_sun' not in bpy.data.objects:
++            sd=bpy.data.lights.new('AUDIT5_sun','SUN'); sd.energy=3.0
++            sun=bpy.data.objects.new('AUDIT5_sun',sd); sc.collection.objects.link(sun)
+             sun.rotation_euler=(math.radians(50),0,math.radians(-30))
+-        if 'AUDIT4_cam' not in bpy.data.objects:
+-            cd=bpy.data.cameras.new('AUDIT4_cam'); cam=bpy.data.objects.new('AUDIT4_cam',cd)
++        if 'AUDIT5_cam' not in bpy.data.objects:
++            cd=bpy.data.cameras.new('AUDIT5_cam'); cam=bpy.data.objects.new('AUDIT5_cam',cd)
+             sc.collection.objects.link(cam); sc.camera=cam; cd.type='ORTHO'
+-        return bpy.data.objects['AUDIT4_cam']
++        return bpy.data.objects['AUDIT5_cam']
+     cam=setup_render()
+     def render(name,pose,center,direction,ortho,res=(480,640)):
+         set_pose(pose)
+@@ -445,12 +459,40 @@
+         path=OUT/f'{name}.jpg'; sc.render.filepath=str(path)
+         bpy.ops.render.render(write_still=True)
+         (OUT/f'{name}.jpg.b64.txt').write_text(base64.b64encode(path.read_bytes()).decode())
+-        print('CYCLE0004_RENDER',name,path.stat().st_size,flush=True)
++        print('CYCLE0005_RENDER',name,path.stat().st_size,flush=True)
+         return {'file':path.name,'bytes':path.stat().st_size,'sha256':sha256_file(path),'pose':pose}
+     CLOSE_VIEWS=[('close-ombro-cava-elevado','braco_elevado',(0.24,0,1.45),(0.4,-1,0.15),0.6,(640,480)),
+                  ('close-cotovelo','cotovelo_flexionado',(0.42,0,1.3),(0.4,-1,0),0.5,(640,480)),
+                  ('close-gancho-agachamento','agachamento',(0,0,0.8),(0,-1,0.1),0.6,(640,480)),
+-                 ('close-joelho','joelho_flexionado',(0.13,0,0.55),(0.2,-1,0),0.5,(640,480))]
++                 ('close-joelho','joelho_flexionado',(0.13,0,0.55),(0.2,-1,0),0.5,(640,480)),
++                 ('close-abaixado-cava','braco_abaixado',(0.24,0,1.25),(0.4,-1,0.1),0.65,(640,480))]
++    POSE_VIEWS=[('01-repouso-frontal','repouso',(0,0,0.92),(0,-1,0),2.05,(480,640)),
++      ('02-braco-elevado-frontal','braco_elevado',(0,0,1.0),(0,-1,0),2.3,(480,640)),
++      ('03-cotovelo-frontal','cotovelo_flexionado',(0,0,0.92),(0,-1,0),2.05,(480,640)),
++      ('04-braco-abaixado-frontal','braco_abaixado',(0,0,0.92),(0,-1,0),2.05,(480,640)),
++      ('05-joelho-lateral','joelho_flexionado',(0,0,0.88),(1,0,0),2.05,(480,640)),
++      ('06-agachamento-lateral','agachamento',(0,0,0.88),(1,0,0),2.05,(480,640))]
++    def render_wireframe(name,pose,center,direction,ortho,res):
++        # temporary wireframe copies (armature+wireframe, dark emissive) over shaded originals; removed after
++        temps=[]
++        mat=bpy.data.materials.get('AUDIT5_wire') or bpy.data.materials.new('AUDIT5_wire')
++        mat.use_nodes=True
++        bsdf=mat.node_tree.nodes.get('Principled BSDF')
++        if bsdf:
++            bsdf.inputs['Base Color'].default_value=(0.75,0.85,0.9,1)
++            if 'Emission Color' in bsdf.inputs: bsdf.inputs['Emission Color'].default_value=(0.35,0.45,0.5,1)
++        for obj,_kind in garments:
++            dup=obj.copy(); dup.data=obj.data.copy(); dup.name='AUDIT5_wire_'+obj.name
++            sc.collection.objects.link(dup); temps.append(dup)
++            for m in list(dup.modifiers):
++                if m.type!='ARMATURE': dup.modifiers.remove(m)
++            wm=dup.modifiers.new('AUDIT5_wireframe','WIREFRAME'); wm.thickness=0.0014; wm.use_replace=True
++            dup.data.materials.clear(); dup.data.materials.append(mat)
++            dup.hide_render=False
++        out=render(name,pose,center,direction,ortho,res)
++        for dup in temps:
++            mesh=dup.data; bpy.data.objects.remove(dup); bpy.data.meshes.remove(mesh)
++        return out
+     # ---------- BEFORE ----------
+     effs={}; report['antes']={'pecas':{}}
+     for obj,kind in garments:
+@@ -459,181 +501,350 @@
+     report['antes']['sinal_amostras_controladas']=controlled_sign()
+     poses_before,_pvm,_ppv=measure_poses(effs); report['antes']['poses']=poses_before
+     renders={}
++    for view,pose,center,direction,ortho,res in POSE_VIEWS:
++        renders[f'antes-{view}']=render(f'cycle0005-antes-{view}',pose,center,direction,ortho,res)
+     for view,pose,center,direction,ortho,res in CLOSE_VIEWS:
+-        renders[f'antes-{view}']=render(f'cycle0004-antes-{view}',pose,center,direction,ortho,res)
++        renders[f'antes-{view}-wireframe']=render_wireframe(f'cycle0005-antes-{view}-wireframe',pose,center,direction,ortho,res)
+     # ---------- CORRECTIONS (copy only) ----------
+-    corr={'log':[]}
+-    def neighbors(obj):
+-        nb=defaultdict(set)
+-        for e in obj.data.edges:
+-            a,b=tuple(e.vertices); nb[a].add(b); nb[b].add(a)
+-        return nb
+-    # 1) wrong-trigger shape keys: sweater knee/squat keys carry shoulder disp
++    corr={'log':[],'parametros':{
++      'weight_smooth_sueter':'10 iter alpha 0.35, mascara ombro/braco/cotovelo/antebraco ou |x|>0.11,z>1.18',
++      'weight_smooth_calca':'8 iter alpha 0.30, mascara gancho/quadril/joelho/coxa',
++      'pelvis_boost_gancho':0.45,'solver_iters':220,
++      'solver_target_base_mesma_parte_mm':5.0,'solver_target_base_cross_part_mm':2.25,
++      'solver_stretch_target':1.55,'solver_disp_smooth':'alpha 0.12 x1/iter',
++      'nota_targets':'base = superficie base da peca; folga interna = base -1.75mm (Solidify exato 3.5mm offset 0)'}}
+     sueter,calca=garments[0][0],garments[1][0]
++    def evaluated_np(obj,solidify=False):
++        saved={}
++        for m in obj.modifiers:
++            saved[m.name]=m.show_viewport
++            if m.type=='SOLIDIFY': m.show_viewport=solidify
++            if obj is body and m.type!='ARMATURE': m.show_viewport=False
++        bpy.context.view_layer.update()
++        dg=bpy.context.evaluated_depsgraph_get(); ev=obj.evaluated_get(dg); mesh=ev.to_mesh()
++        verts=np.array([tuple(v.co) for v in mesh.vertices]); polys=[tuple(p.vertices) for p in mesh.polygons]
++        ev.to_mesh_clear()
++        for m in obj.modifiers: m.show_viewport=saved[m.name]
++        bpy.context.view_layer.update()
++        return verts,polys
++    # 1) wrong-trigger shape keys zeroed (root cause shoulder spike, cycle0004)
+     for obj,keys in ((sueter,('corr_joelho','corr_agachamento')),(calca,('corr_braco_elevado','corr_cotovelo'))):
+         for kn in keys:
+-            if not obj.data.shape_keys or kn not in obj.data.shape_keys.key_blocks: continue
+             k=obj.data.shape_keys.key_blocks[kn]
+             mx=max((k.data[i].co-obj.data.vertices[i].co).length for i in range(len(obj.data.vertices)))
+             for i in range(len(obj.data.vertices)): k.data[i].co=obj.data.vertices[i].co.copy()
+             corr['log'].append({'correcao':'shape_key_trigger_errado_zerada','objeto':obj.name,'key':kn,
+-              'max_disp_antes_mm':round(1000*mx,3),'max_disp_depois_mm':0.0,
+-              'motivo':'chave de joelho/agachamento no sueter carregava deslocamento de ombro (~28mm); somava com a outra chave em agachamento = espinho. Calca elevado/cotovelo ja eram zero, conferido.'})
+-    # 2) mirror right->left + smooth sweater shoulder correctives
+-    nb=neighbors(sueter); verts=[v.co.copy() for v in sueter.data.vertices]
+-    right=[i for i,v in enumerate(verts) if v.x<-0.02]
+-    kd_r=KDTree(len(right))
+-    for idx,i in enumerate(right): kd_r.insert(Vector((-verts[i].x,verts[i].y,verts[i].z)),idx)
+-    kd_r.balance()
+-    for kn in ('corr_braco_elevado','corr_cotovelo'):
+-        k=sueter.data.shape_keys.key_blocks[kn]
+-        disp=[k.data[i].co-verts[i] for i in range(len(verts))]
+-        max_r=max((disp[i].length for i in right),default=0); max_l=max((disp[i].length for i in range(len(verts)) if verts[i].x>0.02),default=0)
+-        new=[d.copy() for d in disp]; mirrored=0
+-        for i,v in enumerate(verts):
+-            if v.x>0.02:
+-                _c,idx,dist=kd_r.find(v)
+-                if dist<0.03:
+-                    src=disp[right[idx]]; cand=Vector((-src.x,src.y,src.z))*0.0  # espelhar testado e REJEITADO: piorou min elevado -4.5->-14mm
+-                    if cand.length>new[i].length: new[i]=cand; mirrored+=1
+-        for _ in range(3):
+-            sm=[d.copy() for d in new]
+-            for i in range(len(verts)):
+-                if new[i].length>0.0005 or any(new[j].length>0.0005 for j in nb[i]):
+-                    avg=sum((new[j] for j in nb[i]),Vector((0,0,0)))/max(len(nb[i]),1)
+-                    sm[i]=new[i]*0.55+avg*0.45
+-            new=sm
+-        for i in range(len(verts)): k.data[i].co=verts[i]+new[i]
+-        corr['log'].append({'correcao':'shape_key_ombro_suavizada_sem_espelhar','objeto':sueter.name,'key':kn,
+-          'max_disp_direita_antes_mm':round(1000*max_r,3),'max_disp_esquerda_antes_mm':round(1000*max_l,3),
+-          'vertices_espelhados':mirrored,
+-          'max_disp_depois_mm':round(1000*max(d.length for d in new),3)})
+-    # 3) weights: crotch pelvis blend + armhole smoothing
+-    def get_weights(obj):
+-        names=[g.name for g in obj.vertex_groups]
+-        return names,[{names[g.group]:g.weight for g in v.groups} for v in obj.data.vertices]
+-    def set_weights(obj,names,weights,indices):
+-        gidx={n:i for i,n in enumerate(names)}
+-        for i in indices:
+-            total=sum(weights[i].values()) or 1.0
+-            for n,w in weights[i].items():
+-                obj.vertex_groups[gidx[n]].add([i],w/total,'REPLACE')
+-    names,w=get_weights(calca); changed=[]
+-    for i,v in enumerate(calca.data.vertices):
+-        if abs(v.co.x)<0.025 and 0.78<v.co.z<0.92:
+-            thigh=sum(w[i].get(n,0) for n in ('thigh_twist_L','thigh_twist_R','thigh_L','thigh_R'))
+-            if thigh>0:
+-                move=0.0*thigh  # blend testado 40/55/65% e REJEITADO: min/BVH/stretch agachamento pioraram em todas
+-                for n in ('thigh_twist_L','thigh_twist_R','thigh_L','thigh_R'):
+-                    if n in w[i]: w[i][n]*=1.0
+-                w[i]['pelvis']=w[i].get('pelvis',0)+move; changed.append(i)
+-    set_weights(calca,names,w,changed)
+-    corr['log'].append({'correcao':'pesos_gancho_blend_pelvis_REJEITADO_nao_aplicado','objeto':calca.name,'vertices':len(changed),
+-      'motivo':'vertices centrais do gancho pesados nas duas coxas rasgavam (stretch 11x joelho); 40% do peso de coxa -> pelvis (65% visual melhor mas stretch/min piores; 40% compromisso medido)'})
+-    names,w=get_weights(sueter); nb_s=neighbors(sueter)
+-    target=[i for i,v in enumerate(sueter.data.vertices)
+-            if region_of('sueter',v.co,bones) in ('ombro','braco_superior','cotovelo')
+-            or (abs(v.co.x)>0.14 and v.co.z>1.25)]
+-    for _ in range(1):
+-        nw=[dict(x) for x in w]
+-        for i in target:
+-            keys=set(w[i])|set().union(*[set(w[j]) for j in nb_s[i]]) if nb_s[i] else set(w[i])
+-            for n in keys:
+-                avg=sum(w[j].get(n,0) for j in nb_s[i])/max(len(nb_s[i]),1)
+-                nw[i][n]=w[i].get(n,0)  # suavizar pesos testado e REJEITADO: stretch caiu mas penetracao/BVH subiram
+-        w=nw
+-    set_weights(sueter,names,w,target)
+-    corr['log'].append({'correcao':'pesos_ombro_cava_suavizados_REJEITADO_nao_aplicado','objeto':sueter.name,'vertices':len(target),
+-      'iteracoes':0,'alpha_vizinhos':0.0,'motivo':'transicao abrupta spine<->upperarm na cava (stretch 4.5x elevado)'})
+-    # 4+5) normals consistency + local topology via bmesh (verts unchanged)
+-    def fix_normals_topology(obj,kind,do_topology):
+-        bm=bmesh.new(); bm.from_mesh(obj.data); bm.faces.ensure_lookup_table(); bm.verts.ensure_lookup_table()
+-        # flip parity BFS over manifold edges
+-        edge_faces=defaultdict(list)
+-        for f in bm.faces:
+-            for e in f.edges: edge_faces[e.index].append(f)
+-        parity={}; comps=[]
+-        for f in bm.faces:
+-            if f.index in parity: continue
+-            comp=[f]; parity[f.index]=0; stack=[f]
+-            while stack:
+-                cur=stack.pop()
+-                for e in cur.edges:
+-                    others=[x for x in edge_faces[e.index] if x.index!=cur.index]
+-                    if len(edge_faces[e.index])!=2: continue
+-                    # shared edge direction in each face
+-                    def edir(face,edge):
+-                        for loop in face.loops:
+-                            if loop.edge.index==edge.index:
+-                                return (loop.vert.index,loop.link_loop_next.vert.index)
+-                    d_cur=edir(cur,e)
+-                    for other in others:
+-                        d_oth=edir(other,e)
+-                        # consistent if traversed opposite; flip parity needed if same
+-                        need=parity[cur.index]^(1 if d_cur==d_oth else 0)
+-                        if other.index not in parity:
+-                            parity[other.index]=need; comp.append(other); stack.append(other)
+-            comps.append(comp)
+-        flips=0
+-        for comp in comps:
+-            # signed volume with parity applied (approx, fan triangulation)
+-            vol=0.0
+-            for f in comp:
+-                pts=[v.co for v in f.verts]
+-                if parity[f.index]: pts=list(reversed(pts))
+-                for i in range(1,len(pts)-1):
+-                    vol+=pts[0].dot(pts[i].cross(pts[i+1]))/6.0
+-            invert=1 if (vol<0 and len(comp)>100 and abs(vol)>0.001) else 0
+-            for f in comp:
+-                if parity[f.index]^invert: f.normal_flip(); flips+=1
+-        topo_log={'faces_flipadas_normais':flips,'componentes':len(comps)}
+-        if do_topology:
+-            # pentagon -> quad+tri (best diagonal), never triangulate-all
+-            bm.faces.ensure_lookup_table()
+-            ngons=[f for f in bm.faces if len(f.verts)>4]; split=0
+-            for f in list(ngons):
+-                vs=list(f.verts); best=None
+-                for i in range(len(vs)):
+-                    a,b=vs[i],vs[(i+2)%len(vs)]
+-                    score=(a.co-b.co).length
+-                    if best is None or score<best[0]: best=(score,a,b)
+-                try:
+-                    bmesh.utils.face_split(f,best[1],best[2]); split+=1
+-                except Exception as ex:
+-                    topo_log.setdefault('face_split_falhas',[]).append(str(ex)[:120])
+-            bm.faces.ensure_lookup_table()
+-            prio={'ombro','braco_superior','cotovelo','gancho','joelho'}
+-            tris=[f for f in bm.faces if len(f.verts)==3 and
+-                  region_of(kind,f.calc_center_median(),bones) in prio]
+-            before_faces=len(bm.faces)
+-            try:
+-                bmesh.ops.join_triangles(bm,faces=tris,angle_face_threshold=0.35,
+-                    angle_shape_threshold=0.35,cmp_seam=True,cmp_sharp=True,
+-                    cmp_uvs=True,cmp_materials=True)
+-            except Exception as ex:
+-                topo_log['join_triangles_erro']=str(ex)[:200]
+-            bm.faces.ensure_lookup_table()
+-            topo_log.update({'ngons_divididos_quad_tri':split,'tris_prioridade_candidatos':len(tris),
+-                             'faces_antes_join':before_faces,'faces_depois_join':len(bm.faces)})
+-        nverts_before=len(obj.data.vertices)
++              'max_disp_antes_mm':round(1000*mx,3),'max_disp_depois_mm':0.0})
++    # 2) local topology: pentagon->quad+tri, join tris priority regions (quad-dominant)
++    def topo_fix(obj,kind):
++        bm=bmesh.new(); bm.from_mesh(obj.data); bm.faces.ensure_lookup_table()
++        ngons=[f for f in bm.faces if len(f.verts)>4]; split=0
++        for f in list(ngons):
++            vs=list(f.verts); best=None
++            for i in range(len(vs)):
++                a,b=vs[i],vs[(i+2)%len(vs)]; sc=(a.co-b.co).length
++                if best is None or sc<best[0]: best=(sc,a,b)
++            try: bmesh.utils.face_split(f,best[1],best[2]); split+=1
++            except Exception as ex: corr['log'].append({'correcao':'face_split_falha','objeto':obj.name,'erro':str(ex)[:120]})
++        bm.faces.ensure_lookup_table()
++        prio={'ombro','braco_superior','cotovelo','gancho','joelho'}
++        tris=[f for f in bm.faces if len(f.verts)==3 and region_of(kind,f.calc_center_median(),bones) in prio]
++        before=len(bm.faces)
++        try:
++            bmesh.ops.join_triangles(bm,faces=tris,angle_face_threshold=0.35,angle_shape_threshold=0.35,
++                cmp_seam=True,cmp_sharp=True,cmp_uvs=True,cmp_materials=True)
++        except Exception as ex:
++            corr['log'].append({'correcao':'join_triangles_erro','objeto':obj.name,'erro':str(ex)[:200]})
++        bm.faces.ensure_lookup_table()
++        sizes=Counter(len(f.verts) for f in bm.faces)
++        corr['log'].append({'correcao':'topologia_local_pentagono_quad_tri_join_tris','objeto':obj.name,
++          'ngons_divididos':split,'faces_antes_join':before,'faces_depois':len(bm.faces),
++          'face_sizes':{str(k):v for k,v in sorted(sizes.items())}})
+         bm.to_mesh(obj.data); bm.free(); obj.data.update()
+-        assert len(obj.data.vertices)==nverts_before,'vertex count mudou no bmesh'
+-        return topo_log
+-    corr['log'].append({'correcao':'normais_corpo_consistentes','objeto':body.name,
+-                        **fix_normals_topology(body,'corpo',False)})
+-    for obj,kind in garments:
+-        corr['log'].append({'correcao':'normais_consistentes_topologia_local','objeto':obj.name,
+-                            **fix_normals_topology(obj,kind,True)})
+-    # 6) Offset/corrective push was TESTED in draft runs and REJECTED by
+-    # measurement (best-measured-point rule): Basis push created stretch
+-    # 8.9x on tiny crotch edges; per-pose corrective key push raised BVH
+-    # overlaps (cotovelo 239->269 base) and crotch stretch (2.8->7.7x)
+-    # while negatives barely moved. Mirroring the shoulder key to the
+-    # left worsened elevado min -4.5->-14.1mm. None is applied; remaining
+-    # penetrations stay HOLD with root causes declared, not inflated away.
+-    corr['push_folga']={'metodo':'NAO APLICADO (testado e rejeitado por medicao; ver DELIVERY)',
+-      'evidencia_rejeicao':{'basis_push_stretch_gancho':'2.76->8.86x','corrective_key_bvh_cotovelo_base':'239->269',
+-        'corrective_key_stretch_agachamento_calca':'2.76->7.67x','espelhar_ombro_min_elevado_mm':'-4.547->-14.066'}}
++    topo_fix(sueter,'sueter'); topo_fix(calca,'calca')
++    # 3) pants center-seam weld (gancho rebuild): seam verts only, 4mm
++    def weld_seam(obj):
++        bm=bmesh.new(); bm.from_mesh(obj.data); bm.verts.ensure_lookup_table()
++        sel=[v for v in bm.verts if abs(v.co.x)<0.012 and 0.70<v.co.z<1.0]
++        before_v,before_f=len(bm.verts),len(bm.faces)
++        bmesh.ops.remove_doubles(bm,verts=sel,dist=0.0018)
++        bm.verts.ensure_lookup_table(); bm.faces.ensure_lookup_table()
++        sizes=Counter(len(f.verts) for f in bm.faces)
++        corr['log'].append({'correcao':'gancho_weld_costura_central','objeto':obj.name,
++          'verts_selecionados_costura':len(sel),'verts_antes':before_v,'verts_depois':len(bm.verts),
++          'faces_antes':before_f,'faces_depois':len(bm.faces),
++          'face_sizes':{str(k):v for k,v in sorted(sizes.items())},
++          'nota':'pares espelhados da costura central soldados a 1.8mm (4mm criava 1 aresta non-manifold com 4 faces no gancho, medido; 1.8mm mantem 0); tris locais justificadas no gancho'})
++        bm.to_mesh(obj.data); bm.free(); obj.data.update()
++    weld_seam(calca)
++    # 4) weights: mirror equalize + pelvis boost + Laplacian smoothing + seam-identical
++    def get_w(obj):
++        names=[g.name for g in obj.vertex_groups]
++        W=np.zeros((len(obj.data.vertices),len(names)))
++        for v in obj.data.vertices:
++            for g in v.groups: W[v.index,g.group]=g.weight
++        return names,W
++    def set_w(obj,names,W):
++        W=np.clip(W,0,None); s=W.sum(axis=1,keepdims=True); s[s==0]=1; W=W/s
++        for gi,name in enumerate(names):
++            vg=obj.vertex_groups[name]
++            for i in range(len(W)): vg.add([i],float(W[i,gi]),'REPLACE')
++        return W
++    def neighbors_of(obj):
++        nb=[[] for _ in obj.data.vertices]
++        for e in obj.data.edges:
++            a,b=tuple(e.vertices); nb[a].append(b); nb[b].append(a)
++        return nb
++    def smooth_weights(obj,mask,iters,alpha,label):
++        names,W=get_w(obj); nb=neighbors_of(obj)
++        for _ in range(iters):
++            NW=W.copy()
++            for i in range(len(W)):
++                if mask[i] and nb[i]: NW[i]=W[i]*(1-alpha)+W[nb[i]].mean(axis=0)*alpha
++            W=NW
++        set_w(obj,names,W)
++        corr['log'].append({'correcao':'pesos_suavizados_laplaciano','objeto':obj.name,'banda':label,
++          'vertices':int(mask.sum()),'iteracoes':iters,'alpha':alpha})
++    def mirror_equalize_pants():
++        names,W=get_w(calca); verts=np.array([tuple(v.co) for v in calca.data.vertices])
++        swap={n:(n[:-1]+('R' if n.endswith('L') else 'L') if n.endswith(('_L','_R')) else n) for n in names}
++        kd=KDTree(len(verts))
++        for i,v in enumerate(verts): kd.insert(Vector((-v[0],v[1],v[2])),i)
++        kd.balance(); pairs=0; done=set()
++        for i,v in enumerate(verts):
++            if abs(v[0])>0.02 or i in done: continue
++            _c,j,d=kd.find(Vector(v))
++            if j!=i and d<0.004:
++                Wj_swap=np.array([W[j,names.index(swap[n])] if swap[n] in names else 0 for n in names])
++                Wi_new=(W[i]+Wj_swap)/2
++                W[j]=np.array([Wi_new[names.index(swap[n])] if swap[n] in names else 0 for n in names])
++                W[i]=Wi_new; done.add(i); done.add(j); pairs+=1
++        return names,W,verts,pairs
++    names,W,verts,pairs=mirror_equalize_pants()
++    pi=names.index('pelvis'); boosted=0
++    for i,v in enumerate(verts):
++        if abs(v[0])<0.02 and 0.76<v[2]<0.96:
++            move=0.0
++            for n in ('thigh_twist_L','thigh_twist_R','thigh_L','thigh_R'):
++                gi=names.index(n); m=0.45*W[i,gi]; W[i,gi]-=m; move+=m
++            W[i,pi]+=move; boosted+=1
++    set_w(calca,names,W)
++    corr['log'].append({'correcao':'pesos_gancho_pares_espelhados_pelvis','objeto':calca.name,
++      'pares_igualados':pairs,'vertices_pelvis_boost_45pct':boosted})
++    sv=np.array([tuple(v.co) for v in sueter.data.vertices])
++    smask=np.array([region_of('sueter',Vector(v),bones) in ('ombro','braco_superior','cotovelo','antebraco')
++                    or (abs(v[0])>0.11 and v[2]>1.18) for v in sv])
++    smooth_weights(sueter,smask,10,0.35,'cava_ombro_cotovelo')
++    cv=np.array([tuple(v.co) for v in calca.data.vertices])
++    cmask=np.array([region_of('calca',Vector(v),bones) in ('gancho','quadril','joelho','coxa') for v in cv])
++    smooth_weights(calca,cmask,8,0.30,'gancho_quadril_joelho_coxa')
++    names,W,verts,pairs2=mirror_equalize_pants()
++    seam_verts=0
++    for i,v in enumerate(verts):
++        if abs(v[0])<0.012 and 0.70<v[2]<1.0:
++            seam_verts+=1
++            for n in names:
++                if n.endswith('_L') and (n[:-1]+'R') in names:
++                    a,b=names.index(n),names.index(n[:-1]+'R'); m=(W[i,a]+W[i,b])/2; W[i,a]=m; W[i,b]=m
++    set_w(calca,names,W)
++    corr['log'].append({'correcao':'pesos_costura_identicos_LR','objeto':calca.name,
++      'pares_reigualados_pos_suavizacao':pairs2,'vertices_costura_LR_iguais':seam_verts,
++      'nota':'costura central move como peca unica (sem rasgar 11x no joelho)'})
++    # 5) NEW corr_braco_abaixado key+driver (abaixado had no corrective)
++    def add_abaixado(obj):
++        kb=obj.shape_key_add(name='corr_braco_abaixado',from_mix=False)
++        for i in range(len(obj.data.vertices)): kb.data[i].co=obj.data.vertices[i].co.copy()
++        fc=kb.driver_add('value'); drv=fc.driver; drv.type='SCRIPTED'
++        drv.expression='max(0.0,min(1.0,((-(a+0.384))+(b-0.384))/2/0.628))'
++        for var,bone in (('a','upperarm_L'),('b','upperarm_R')):
++            v=drv.variables.new(); v.name=var; v.type='SINGLE_PROP'
++            t=v.targets[0]; t.id=arm; t.data_path=f'pose.bones["{bone}"].rotation_euler[2]'
++        corr['log'].append({'correcao':'shape_key_nova_corr_braco_abaixado_driver','objeto':obj.name,
++          'driver':drv.expression,'nota':'0 em repouso/elevado, 1 em abaixado (-58/+58 graus)'})
++    add_abaixado(sueter); add_abaixado(calca)
++    # 6) symmetrize existing sweater shoulder correctives (mirror average)
++    def symmetrize_disp(obj,keyname):
++        k=obj.data.shape_keys.key_blocks[keyname]
++        R=np.array([tuple(v.co) for v in obj.data.vertices])
++        D=np.array([tuple(k.data[i].co)-R[i] for i in range(len(R))])
++        kd=KDTree(len(R))
++        for i,v in enumerate(R): kd.insert(Vector((-v[0],v[1],v[2])),i)
++        kd.balance(); ND=D.copy(); matched=0
++        for i,v in enumerate(R):
++            _c,j,d=kd.find(Vector(v))
++            if d<0.01:
++                ND[i]=(D[i]+np.array([-D[j,0],D[j,1],D[j,2]]))/2; matched+=1
++        for i in range(len(R)): k.data[i].co=Vector(R[i]+ND[i])
++        corr['log'].append({'correcao':'shape_key_ombro_simetrizada','objeto':obj.name,'key':keyname,
++          'vertices_pareados':matched,'max_disp_mm':round(1000*float(np.linalg.norm(ND,axis=1).max()),2)})
++    symmetrize_disp(sueter,'corr_braco_elevado'); symmetrize_disp(sueter,'corr_cotovelo')
++    # 7) Garment solver machinery (analytic armature Jacobian, exact)
++    class GarmentSolver:
++        def __init__(self,obj,kind):
++            self.obj=obj; self.kind=kind
++            self.R=np.array([tuple(v.co) for v in obj.data.vertices])
++            self.names,self.W=get_w(obj)
++            self.edges=np.array([tuple(e.vertices) for e in obj.data.edges])
++            self.rest_len=np.linalg.norm(self.R[self.edges[:,0]]-self.R[self.edges[:,1]],axis=1)
++            self.nb=neighbors_of(obj)
++            self.regions=[region_of(kind,Vector(v),bones) for v in self.R]
++            self.covered=[covered_part(kind,self.regions[i],Vector(self.R[i])) for i in range(len(self.R))]
++            kd=KDTree(len(self.R))
++            for i,v in enumerate(self.R): kd.insert(Vector((-v[0],v[1],v[2])),i)
++            kd.balance(); self.sym_pairs=[]; seen=set()
++            for i,v in enumerate(self.R):
++                if i in seen: continue
++                if kind=='calca' and abs(v[0])>0.02: continue
++                _c,j,d=kd.find(Vector(v))
++                if j!=i and d<0.01 and j not in seen:
++                    self.sym_pairs.append((i,j)); seen.add(i); seen.add(j)
++            self.disp={}
++            for k in obj.data.shape_keys.key_blocks[1:]:
++                self.disp[k.name]=np.array([tuple(k.data[i].co)-self.R[i] for i in range(len(self.R))])
++            self._mats_cache={}
++        def bone_mats(self):
++            mats={}
++            for n in self.names:
++                if n in bones:
++                    M=arm.pose.bones[n].matrix @ bones[n].matrix_local.inverted()
++                    mats[n]=np.array(M)
++            return mats
++        def eval_pos(self,pose_values,cache_mats=None):
++            mats=cache_mats or self.bone_mats()
++            total=sum(pose_values.get(k,0)*d for k,d in self.disp.items())
++            P=np.zeros_like(self.R); J=np.zeros((len(self.R),3,3)); src=self.R+total
++            for gi,n in enumerate(self.names):
++                if n not in mats: continue
++                w=self.W[:,gi][:,None]
++                if w.max()==0: continue
++                M=mats[n]; P+=w*(src@M[:3,:3].T+M[:3,3]); J+=w[:,:,None]*M[:3,:3][None]
++            return P,J
++        def write_keys(self):
++            for name,D in self.disp.items():
++                k=self.obj.data.shape_keys.key_blocks[name]
++                for i in range(len(self.R)): k.data[i].co=Vector(self.R[i]+D[i])
++    def key_values(obj):
++        bpy.context.view_layer.update()
++        return {k.name:k.value for k in obj.data.shape_keys.key_blocks[1:]}
++    # 8) Basis ease at repouso (evaluated-based, keys shifted by same delta)
++    def basis_push(obj,kind,iters=60,target=0.0045):
++        # analytic (evaluated-based variant tested: stuck armpit verts 371/372/910/1267
++        # do not respond, delta exploded to 26mm - rejected by measurement)
++        set_pose('repouso'); bv,bp=evaluated_np(body)
++        bvh=BVHTree.FromPolygons([tuple(v) for v in bv],[tuple(p) for p in bp])
++        gtmp=GarmentSolver(obj,kind); vals={k:0.0 for k in gtmp.disp}
++        _P,J=gtmp.eval_pos(vals); Jinv=np.linalg.pinv(J,rcond=0.08)
++        delta=np.zeros_like(gtmp.R); P=_P.copy(); viol_final=0; worst_final=None
++        for it in range(iters):
++            D=np.zeros_like(P); viol=0; worst=9.0
++            for i,p in enumerate(P):
++                loc,nrm,fidx,dist=bvh.find_nearest(Vector(p))
++                if loc is None or dist>0.10: continue
++                signed=float((Vector(p)-loc).dot(nrm)); worst=min(worst,signed)
++                if signed<target: D[i]+=np.array(nrm)*min(target-signed,0.008); viol+=1
++            viol_final,worst_final=viol,worst
++            inc=np.einsum('nij,nj->ni',Jinv,D)
++            _n=np.linalg.norm(delta+inc,axis=1); inc*=np.minimum(1,0.008/np.maximum(_n,1e-9))[:,None]
++            delta=delta+inc; P=P+np.einsum('nij,nj->ni',J,inc)
++            avg=np.array([delta[gtmp.nb[i]].mean(axis=0) if gtmp.nb[i] else delta[i] for i in range(len(delta))])
++            newdelta=delta*0.85+avg*0.15
++            P=P+np.einsum('nij,nj->ni',J,newdelta-delta); delta=newdelta
++        for i,v in enumerate(obj.data.vertices): v.co=Vector(gtmp.R[i]+delta[i])
++        if obj.data.shape_keys:
++            # Basis key data must sync with mesh verts, else evaluated uses stale Basis
++            basis=obj.data.shape_keys.key_blocks[0]
++            for i in range(len(delta)): basis.data[i].co=Vector(gtmp.R[i]+delta[i])
++            for k in obj.data.shape_keys.key_blocks[1:]:
++                for i in range(len(delta)): k.data[i].co=Vector(np.array(k.data[i].co)+delta[i])
++        obj.data.update()
++        corr['log'].append({'correcao':'basis_ease_repouso_analitico','objeto':obj.name,'iteracoes':iters,
++          'target_base_mm':target*1000,'violacoes_ultima_iter':viol_final,
++          'pior_signed_ultima_iter_mm':round(1000*worst_final,2) if worst_final is not None else None,
++          'max_delta_mm':round(1000*float(np.linalg.norm(delta,axis=1).max()),2),
++          'mean_delta_mm':round(1000*float(np.linalg.norm(delta,axis=1).mean()),2),
++          'nota':'verts cava 371/372/910/1267 nao respondem (Jacobiano quase singular); negativos restantes listados individualmente no JSON'})
++    basis_push(sueter,'sueter'); basis_push(calca,'calca')
++    G_s=GarmentSolver(sueter,'sueter'); G_c=GarmentSolver(calca,'calca')
++    # analytic vs evaluated verification (elevado)
++    set_pose('braco_elevado'); _vals=key_values(sueter)
++    _P,_J=G_s.eval_pos(_vals); _ev,_=evaluated_np(sueter)
++    corr['solver_jacobiano_erro_max_mm']=round(1000*float(np.linalg.norm(_P-_ev,axis=1).max()),3)
++    # 9) corrective solver per pose
++    def solve(g,pose_key_map,iters=220,target_same=0.005,target_cross=0.00225,stretch_target=1.55):
++        cache={}
++        for pose,keys in pose_key_map:
++            if pose in cache: continue
++            set_pose(pose); vals=key_values(g.obj)
++            bv,bp=evaluated_np(body)
++            bvh=BVHTree.FromPolygons([tuple(v) for v in bv],[tuple(p) for p in bp])
++            g._mats_cache[pose]=g.bone_mats()
++            _P,J=g.eval_pos(vals,cache_mats=g._mats_cache[pose])
++            cache[pose]=(vals,bvh,np.linalg.pinv(J,rcond=0.08))
++        hist=[]
++        for it in range(iters):
++            for pose,keys in pose_key_map:
++                vals,bvh,Jinv=cache[pose]
++                P,_J=g.eval_pos(vals,cache_mats=g._mats_cache[pose])
++                D=np.zeros_like(P); viol=0; clear_mask=np.zeros(len(P),bool)
++                for i,p in enumerate(P):
++                    loc,nrm,fidx,dist=bvh.find_nearest(Vector(p))
++                    if loc is None or dist>0.10: continue
++                    signed=float((Vector(p)-loc).dot(nrm))
++                    part=body_face_part[fidx] if fidx is not None and fidx<len(body_face_part) else '?'
++                    target=target_same if part==g.covered[i] else target_cross
++                    if signed<target:
++                        D[i]+=np.array(nrm)*min(target-signed,0.014); viol+=1; clear_mask[i]=True
++                a,b=g.edges[:,0],g.edges[:,1]
++                vec=P[b]-P[a]; ln=np.linalg.norm(vec,axis=1); ratio=ln/np.maximum(g.rest_len,1e-6)
++                over=ratio>stretch_target
++                if over.any():
++                    k=np.zeros(len(ln))
++                    k[over]=0.5*(1-stretch_target/ratio[over])*0.55*(1.3 if g.kind=='calca' else 1.0)
++                    delta_e=vec*k[:,None]; Ds=np.zeros_like(P)
++                    np.add.at(Ds,a,delta_e); np.add.at(Ds,b,-delta_e)
++                    Ds[clear_mask]=0; D+=Ds; viol+=int(over.sum())
++                under=ratio<0.42
++                if under.any():
++                    k=np.zeros(len(ln)); k[under]=0.5*(0.55/ratio[under]-1)*0.4
++                    delta_e=vec*np.clip(k,0,0.4)[:,None]; Ds=np.zeros_like(P)
++                    np.add.at(Ds,a,-delta_e); np.add.at(Ds,b,delta_e)
++                    Ds[clear_mask]=0; D+=Ds
++                if it in (0,iters-1): hist.append({'pose':pose,'iter':it,'violacoes':viol})
++                inc=np.einsum('nij,nj->ni',Jinv,D)
++                nrm=np.linalg.norm(inc,axis=1); cap=np.minimum(1,0.012/np.maximum(nrm,1e-9)); inc*=cap[:,None]
++                vs=np.array([vals.get(k,0) for k in keys]); denom=float((vs*vs).sum()) or 1
++                for ki,key in enumerate(keys):
++                    if vs[ki]<=0.01: continue
++                    g.disp[key]+=inc*(vs[ki]/denom)
++            for key in set(k for _p,ks in pose_key_map for k in ks):
++                Dsp=g.disp[key]
++                avg=np.array([Dsp[g.nb[i]].mean(axis=0) if g.nb[i] else Dsp[i] for i in range(len(Dsp))])
++                Dsp=Dsp*0.88+avg*0.12
++                for i,j in g.sym_pairs:
++                    if g.kind=='calca':
++                        avg2=(Dsp[i]+Dsp[j])/2; Dsp[i]=avg2; Dsp[j]=avg2
++                    else:
++                        avg2=(Dsp[i]+np.array([-Dsp[j,0],Dsp[j,1],Dsp[j,2]]))/2
++                        Dsp[i]=avg2; Dsp[j]=np.array([-avg2[0],avg2[1],avg2[2]])
++                nrm=np.linalg.norm(Dsp,axis=1); cap=np.minimum(1,0.075/np.maximum(nrm,1e-9))
++                g.disp[key]=Dsp*cap[:,None]
++        corr['log'].append({'correcao':'solver_corretivo_por_pose','objeto':g.obj.name,'iteracoes':iters,
++          'poses_keys':[[p,ks] for p,ks in pose_key_map],'historico_violacoes':hist,
++          'max_disp_final_mm':{k:round(1000*float(np.linalg.norm(d,axis=1).max()),1) for k,d in g.disp.items()}})
++        print('CYCLE0005_SOLVED',g.obj.name,flush=True)
++    solve(G_s,[('braco_elevado',['corr_braco_elevado']),('cotovelo_flexionado',['corr_cotovelo']),
++               ('braco_abaixado',['corr_braco_abaixado']),('agachamento',['corr_agachamento']),
++               ('joelho_flexionado',['corr_agachamento'])])
++    G_s.write_keys()
++    solve(G_c,[('joelho_flexionado',['corr_joelho','corr_agachamento']),
++               ('agachamento',['corr_joelho','corr_agachamento']),
++               ('agachamento',['corr_joelho','corr_agachamento']),
++               ('braco_abaixado',['corr_braco_abaixado'])])
++    G_c.write_keys()
++    corr['rejeitado_medicao']={
++      'subdividir_arestas_longas_sueter':'279 arestas >55mm sao aneis normais; subdivisao explodiu basis (repouso min -37mm) - rejeitado',
++      'push_basis_generico_cycle0004':'stretch gancho 2.76->8.86x - nao aplicado',
++      'espelhar_ombro_sem_solver_cycle0004':'min elevado -4.5->-14.1mm - substituido por simetrizacao+solver'}
+     report['correcoes']=corr
+     # ---------- AFTER ----------
+     report['depois']={'pecas':{}}
+@@ -662,21 +873,42 @@
+                 'bvh_solidificado':d['intersecoes_faces_bvh_solidificado_total'],'stretch_max':d['stretch']['max_ratio'],
+                 'contato':d['contato_vs_penetracao']['contagens']}}
+     report['resumo_antes_depois']=resumo
+-    still=sum(poses_after[p]['pecas'][o.name]['negativos_vertices']+poses_after[p]['pecas'][o.name]['intersecoes_faces_bvh_solidificado_total']
+-              for p in POSES for o,_ in garments)
+-    report['fitting_status']='HOLD' if still>0 else 'SEM_INTERSECAO_MEDIDA'
+-    report['fitting_aprovado']=False
++    gates={'por_pose_peca':{},'profundos_lt_menos3_total':0,'negativos_mesma_parte_total':0,
++           'contato_raso_cross_part_total':0,'stretch_gt2_total':0,'bvh_solidificado_total':0}
++    for p in POSES:
++        gates['por_pose_peca'][p]={}
++        for o,_k in garments:
++            pc=poses_after[p]['pecas'][o.name]; negs=pc['negativos_individuais']
++            deep=[n for n in negs if n['folga_interna_mm']<-3]
++            same=[n for n in negs if n['mesma_parte']]
++            cross_shallow=[n for n in negs if not n['mesma_parte'] and n['folga_interna_mm']>=-3]
++            gates['por_pose_peca'][p][o.name]={
++              'min_mm':pc['geral_folga_interna_conhecida'].get('min_mm'),'negativos':len(negs),
++              'profundos_lt_menos3':len(deep),'negativos_mesma_parte':len(same),
++              'contato_raso_cross_part_individual':cross_shallow,
++              'stretch_max':pc['stretch']['max_ratio'],'stretch_gt2':pc['stretch']['edges_ratio_gt2'],
++              'stretch_outliers_gt2':pc['stretch']['outliers_gt2_individuais'],
++              'bvh_base':pc['intersecoes_faces_bvh_base_total'],
++              'bvh_solidificado':pc['intersecoes_faces_bvh_solidificado_total'],
++              'unknown':pc['sinal_unknown_total']}
++            gates['profundos_lt_menos3_total']+=len(deep)
++            gates['negativos_mesma_parte_total']+=len(same)
++            gates['contato_raso_cross_part_total']+=len(cross_shallow)
++            gates['stretch_gt2_total']+=pc['stretch']['edges_ratio_gt2']
++            gates['bvh_solidificado_total']+=pc['intersecoes_faces_bvh_solidificado_total']
++    gates['criterios']={'zero_profundo':gates['profundos_lt_menos3_total']==0,
++      'zero_negativo_mesma_parte':gates['negativos_mesma_parte_total']==0,
++      'zero_stretch_gt2':gates['stretch_gt2_total']==0,
++      'zero_bvh_solidificado':gates['bvh_solidificado_total']==0}
++    report['gates_depois']=gates
++    all_pass=all(gates['criterios'].values())
++    report['fitting_status']='APROVADO' if all_pass else 'HOLD'
++    report['fitting_aprovado']=bool(all_pass)
+     # renders after: 6 poses + closes
+-    pose_views=[('01-repouso-frontal','repouso',(0,0,0.92),(0,-1,0),2.05,(480,640)),
+-      ('02-braco-elevado-frontal','braco_elevado',(0,0,1.0),(0,-1,0),2.3,(480,640)),
+-      ('03-cotovelo-frontal','cotovelo_flexionado',(0,0,0.92),(0,-1,0),2.05,(480,640)),
+-      ('04-braco-abaixado-frontal','braco_abaixado',(0,0,0.92),(0,-1,0),2.05,(480,640)),
+-      ('05-joelho-lateral','joelho_flexionado',(0,0,0.88),(1,0,0),2.05,(480,640)),
+-      ('06-agachamento-lateral','agachamento',(0,0,0.88),(1,0,0),2.05,(480,640))]
+-    for view,pose,center,direction,ortho,res in pose_views:
+-        renders[view]=render(f'cycle0004-{view}',pose,center,direction,ortho,res)
+-    for idx,(view,pose,center,direction,ortho,res) in enumerate(CLOSE_VIEWS):
+-        renders[f'depois-{view}']=render(f'cycle0004-depois-{view}',pose,center,direction,ortho,res)
++    for view,pose,center,direction,ortho,res in POSE_VIEWS:
++        renders[f'depois-{view}']=render(f'cycle0005-depois-{view}',pose,center,direction,ortho,res)
++    for view,pose,center,direction,ortho,res in CLOSE_VIEWS:
++        renders[f'depois-{view}-wireframe']=render_wireframe(f'cycle0005-depois-{view}-wireframe',pose,center,direction,ortho,res)
+     report['renders']=renders
+     # restore visibility-ish, pose repouso for live opening, save copy only
+     set_pose('repouso')
+@@ -688,7 +920,7 @@
+     report['original_sha256_final']=sha256_file(ORIGINAL)
+     report['original_preserved_final']=(report['original_sha256_final']==report['original_sha256_before'])
+     assert report['original_preserved_final'],'ORIGINAL MUDOU'
+-    out_json=OUT/f'cycle0004-metrics-{RUN_ID}.json'
++    out_json=OUT/f'cycle0005-metrics-{RUN_ID}.json'
+     out_json.write_text(json.dumps(report,indent=1,ensure_ascii=False,sort_keys=True))
+-    print('CYCLE0004_DONE',RUN_ID,out_json.name,'fitting',report['fitting_status'],flush=True)
++    print('CYCLE0005_DONE',RUN_ID,out_json.name,'fitting',report['fitting_status'],flush=True)
+ main()

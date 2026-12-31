@@ -1,0 +1,44 @@
+# DELIVERY — CYCLE-0005
+- Ordem: `OUTBOX_CHATGPT/ORDENS/CYCLE-0005/CORRECTION-ORDER.md` commit `77a3842`; auditoria CYCLE-0004 `f1fee32` (resumo obrigatório do pai; correção real de geometria/deformação, só cópia descartável, cena viva exata, sem promoção). Nota: `work/order5.md`/`work/audit4.md` locais eram placeholders de download, não o texto integral — execução pelo resumo do pai + métricas/entrega CYCLE-0004.
+- Data/autor: 2026-12-31 -03, Muse (Optimus). Pre-flight `visao.py` em `logs/visao-preflight.txt` (Bridge conectado, Mixar 90 ferramentas, Brain ativo; garment_forge/MBLab inventariados). MCP sem clique, custo zero, sem ComfyUI/Blender/FreeCAD, nada apagado, Zora não usada, sem segredos. Não publicado no GitHub (pai publica).
+- Status: **READY_FOR_AUDIT (entrega, cena exata viva aberta + evidência completa); fitting HOLD separado** — gates abaixo não fecharam todos; fitting NÃO aprovado/promovido, produção intacta.
+- Arquivo: original `homem-human-v72-blueprint-fit.blend` sha256 `ed56f1f08cab2ae5b65d6dc12b95840e6a362cbdcedeb8abeb484fb98cf0548a` idêntico antes/depois/depois-da-aba. Cópia descartável `homem-human-v72-blueprint-fit_CYCLE0005_TESTCOPY.blend`: run1 `52ab33e3abd71a35ed121a1be87b0485d161bf15c173a47447a031a661c19782`, run2 (final) `cf7734635a399d320441fd7cf6ad50df09b04500f7bad2f7cb781a588677d95e`, conferida depois da aba viva. Cena do arquivo `CAND_human-la`, METRIC 1.0.
+- Cena viva: aba separada `CYCLE0005_TESTCOPY_v72`, session `95ea1d7a-0fc4-4b0a-8102-294d82f31f45`, shown+bound, 149 objetos (147 append exatos da cópia via `libraries.load`; `open_mainfile` bloqueado no sandbox, registrado no CYCLE-0004). Sufixos `.003/.004` por homônimos; identidade por mesh_hash idêntico ao JSON run2: corpo `ce9e1991…a0695`, suéter `e0007add…7396fb`, calça `aafab3f9…9fd36`. Solidify bpy exato 3,5 mm offset 0 nas duas peças vivas. Overview/hierarquia/details/verificação + `render_viewport` (ref `768699402abcd886`, 1024×768) em `logs/live-*.json`. Não salvei na aba.
+
+## Correções reais aplicadas (só na cópia)
+1. **Causa raiz abaixado**: não existia chave corretiva para braço abaixado (drivers zeravam) → penetração profunda −30,1/−15,1 mm. Criada `corr_braco_abaixado` + driver nas duas peças (`max(0,min(1,((-(a+0.384))+(b-0.384))/2/0.628))`, 0 em repouso/elevado, 1 em abaixado).
+2. **Solver corretivo por pose** (220 iter): Jacobiano analítico do armature (erro máx vs depsgraph **0,0 mm**), projeção de folga à superfície real do corpo (alvo base mesma-parte +5,0 mm, cross-part +2,25 mm; folga interna = base −1,75 mm do Solidify exato 3,5/offset 0), limite stretch/compressão de aresta (alvo 1,55×, prioridade folga), suavização laplaciana do campo de deslocamento, simetria espelhada (suéter) / disp idêntico na costura (calça). Chaves resolvidas: suéter elevado/cotovelo/abaixado/agachamento(barra); calça joelho+agachamento conjuntos (2 poses, pesos de driver) + abaixado.
+3. **Pesos**: suavização laplaciana cava/ombro/cotovelo (suéter 901v, 10×α0,35) e gancho/quadril/joelho/coxa (calça 710v, 8×α0,30); pares espelhados do gancho igualados (34 pares), boost pelvis 45% (72v), costura central com pesos L/R idênticos (56v) — costura move como peça única.
+4. **Topologia local quad-dominant**: 47 pentágonos suéter → quad+tri, join tris prioritário: suéter 1220q/61t/47n → **1268q/106t/0n** (tris: braço superior 63, ombro 15, peito 14, costas 11, cotovelo 3); **weld costura central calça a 1,8 mm** (1390→1388v; 4 mm criava 1 aresta non-manifold de 4 faces no gancho, medido e rejeitado): calça **1315q/4t/0n**, tris só no gancho (justificadas), non-manifold 0/0, winding inconsistente 0/0, loops intencionais suéter 136/calça 144, unknown 0, missing [].
+5. Shape keys trigger-errado zeradas (suéter joelho/agachamento 28,4/29,5 mm), corretivas de ombro simetrizadas (1062 pares), **Basis ease em repouso** (delta máx 5,04 mm, Basis key sincronizada — sem sync o avaliado usa Basis velha, defeito achado e corrigido).
+6. **Testado e rejeitado por medição**: subdividir arestas longas do suéter (279 arestas >55 mm são anéis normais; repouso min → −37 mm), basis push avaliado (verts cava 371/372/910/1267 não respondem, delta explodiu 26 mm), weld 4 mm (non-manifold), push genérico/espelho sem solver (CYCLE-0004).
+
+## Scanner
+Idêntico ao CYCLE-0004 (diff vazio em `source/diff/scanner-*` e `fitting-validation-*`): assignment ótimo, bbox no custo, contato vs penetração, unsigned/signed/UNKNOWN separados, Solidify do objeto exato com assert JSON×modifier (3,5 mm; 4,0 falha em teste). Não enfraquecido.
+
+## Poses antes→depois (folga interna conhecida mm; BVH base/solidificado; stretch máx)
+| pose | peça | min | p5 | mediana | p95 | max | neg | unk | BVH | stretch |
+|---|---|---|---|---|---|---|---|---|---|---|
+| repouso | suéter | −0,269→**2,356** | 9,079→8,816 | 11,960→12,148 | 22,648→22,086 | 39,230→36,573 | 1→**0** | 0→0 | 81/167→84/178 | 1,198→1,140 |
+| repouso | calça | 7,526→7,550 | 13,608→13,744 | 18,244→18,247 | 24,948→24,949 | 34,988→34,988 | 0→0 | 0→0 | 0/0→0/0 | 1,0→1,0 |
+| elevado | suéter | −4,547→**0,234** | 8,584→7,107 | 12,785→12,824 | 24,904→26,128 | 69,787→53,971 | 2→**0** | 0→0 | 65/130→79/216 | 4,537→2,036 |
+| elevado | calça | 7,526→7,550 | 13,608→13,744 | 18,244→18,247 | 24,948→24,949 | 34,988 | 0→0 | 0→0 | 0/0 | 1,0 |
+| cotovelo | suéter | −19,190→**0,624** | 7,597→7,819 | 13,174→13,600 | 23,184→22,377 | 36,329→36,164 | 24→**0** | 0→0 | 239/501→265/613 | 2,664→1,627 |
+| cotovelo | calça | 7,526→7,550 | 13,608→13,744 | 18,244→18,247 | 24,948→24,949 | 34,988 | 0→0 | 0→0 | 0/0 | 1,0 |
+| abaixado | suéter | −30,112→**−1,306** | −7,179→2,445 | 11,399→13,120 | 21,278→21,503 | 32,085→34,341 | 126→23 | 0→0 | 479/962→366/835 | 2,296→2,789 |
+| abaixado | calça | −15,059→**−0,995** | 9,248→9,970 | 18,180→17,907 | 24,948→24,949 | 34,988→34,976 | 36→6 | 0→0 | 290/543→207/461 | 1,0→1,979 |
+| joelho | suéter | −3,267→**3,205** | 9,101→8,999 | 13,076→12,202 | 23,905→22,312 | 45,097→36,383 | 3→**0** | 0→0 | 70/148→80/171 | 3,442→1,142 |
+| joelho | calça | −1,620→−0,608 | 9,955→7,725 | 17,975→18,966 | 24,946→27,214 | 34,988→39,761 | 3→1 | 0→0 | 20/100→18/56 | 10,992→3,091 |
+| agachamento | suéter | −8,638→−0,123 | 8,847→8,427 | 13,069→12,218 | 24,903→22,791 | 63,746→35,548 | 12→1 | 0→0 | 92/204→80/180 | 4,713→1,145 |
+| agachamento | calça | −5,565→−2,849 | 6,013→3,482 | 17,748→18,641 | 25,174→27,296 | 34,988→39,372 | 21→9 | 0→1 | 59/269→73/242 | 2,762→1,950 |
+
+## Gates depois (JSON `gates_depois`, negativos/outliers individuais listados)
+- **Zero profundo (<−3 mm): PASSA** (0; antes mín −30,1 mm). Contato raso cross-part individual: 30 vértices listados (abaixado suéter 18, calça 6; agachamento suéter 1/calça 4; joelho calça 1), todos ≥−1,91 mm, sem relabel.
+- Zero negativo mesma-parte: **não passa** — 10 rasos: gancho agachamento 5 (−2,85…−0,39 mm, verts 350/853/304/852/303) e abaixado suéter 5 (−0,90…−0,02 mm).
+- Zero stretch >2×: **não passa** — 9 arestas individuais: cava abaixado 700-701 2,789× (16,8→46,9 mm) e 720-721 2,085×; cava elevado 701-721 2,036×; coxa/gancho joelho 6 arestas 2,29–3,09× (costura interna da coxa na flexão unilateral). Justificadas por região no JSON, não aceitas como genéricas.
+- Zero BVH solidificado: **não passa** — 2952 pares (tecido próximo/dobra em contato: cotovelo 613, abaixado 835+461; elevado/repouso/joelho suéter subiram vs antes apesar de folga de vértice melhor — casca cruza pele onde o tecido encosta). BVH por região×parte no JSON.
+- Visual (antes/depois mesma câmera/pose/luz/material, closes wireframe): espinhos do gancho em agachamento muito reduzidos (restam tris dobradas escuras pequenas na frente do gancho), manga abaixada limpa sem atravessar torso/coxa, cotovelo sem penetração (resta fenda/dobra escura pequena na dobra interna), ombro/cava elevado sem espinho, joelho limpo. Wireframe overlay visível como moiré fino sobre o tecido.
+- **Fitting HOLD** (não aprovado/promovido). Próximo salto sugerido: rebuild local da dobra interna do cotovelo e do gusset do gancho/coxa (topologia/pesos), e folga de casca (Solidify) nas dobras para baixar BVH sem perder folga de vértice.
+
+## Evidência / testes
+`source/` (audit/scanner/fitting + `source/diff/` vs CYCLE-0004; scanner/fitting diff vazio), `tests/test_cycle0005.py` **23/23 + REPRODUCIBLE_OK** (run1×run2 métricas idênticas; só run_id/renders/hash salvo/mesh_hash pós-correção por ordem de faces bmesh diferem, declarado), `metrics/` 2 JSON reproduzíveis, `logs/` (pre-flight, audit run1/run2, testes, live overview/hierarchy/details/verificação), `images-base64/` **22 JPEG** (antes/depois 6 poses corpo inteiro + closes wireframe ombro-cava/cotovelo/gancho/joelho/abaixado-cava) + manifesto sha256, `MANIFEST.json` com sha256 de todos os arquivos do staging. Reprodução em `tests/REPRODUCAO.md`.

@@ -1,0 +1,75 @@
+{
+ "scenes_before": {
+  "result": {
+   "scenes": [
+    {
+     "name": "TREINAMENTO_3D_RODADA_01.003",
+     "session": "486d49e2-eacb-45a4-9f7d-f29eda8e4f2e",
+     "state": "idle",
+     "shown": false,
+     "bound": false
+    },
+    {
+     "name": "CYCLE0002_AUDIT_v72_TESTCOPY",
+     "session": "b099b65d-bbe5-4919-a4f4-712dcdd61150",
+     "state": "idle",
+     "shown": false,
+     "bound": false
+    },
+    {
+     "name": "CYCLE0004_TESTCOPY_v72",
+     "session": "5b4f6af1-8be5-4048-8da6-44ba822fc1d1",
+     "state": "idle",
+     "shown": true,
+     "bound": true
+    }
+   ],
+   "bound_session": "5b4f6af1-8be5-4048-8da6-44ba822fc1d1"
+  }
+ },
+ "scene_new": {
+  "result": {
+   "name": "Scene",
+   "session": "95ea1d7a-0fc4-4b0a-8102-294d82f31f45",
+   "state": "idle",
+   "shown": true,
+   "bound_session": "95ea1d7a-0fc4-4b0a-8102-294d82f31f45"
+  }
+ },
+ "scenes_final": {
+  "result": {
+   "scenes": [
+    {
+     "name": "TREINAMENTO_3D_RODADA_01.003",
+     "session": "486d49e2-eacb-45a4-9f7d-f29eda8e4f2e",
+     "state": "idle",
+     "shown": false,
+     "bound": false
+    },
+    {
+     "name": "CYCLE0002_AUDIT_v72_TESTCOPY",
+     "session": "b099b65d-bbe5-4919-a4f4-712dcdd61150",
+     "state": "idle",
+     "shown": false,
+     "bound": false
+    },
+    {
+     "name": "CYCLE0004_TESTCOPY_v72",
+     "session": "5b4f6af1-8be5-4048-8da6-44ba822fc1d1",
+     "state": "idle",
+     "shown": false,
+     "bound": false
+    },
+    {
+     "name": "CYCLE0005_TESTCOPY_v72",
+     "session": "95ea1d7a-0fc4-4b0a-8102-294d82f31f45",
+     "state": "idle",
+     "shown": true,
+     "bound": true
+    }
+   ],
+   "bound_session": "95ea1d7a-0fc4-4b0a-8102-294d82f31f45"
+  }
+ },
+ "append_output_excerpt": "{\"message\": \"OK. created_objects: ['BP_v70_bone_thigh_R.001', 'BP_v70_bone_thumb03_R.001', 'KIT_wire_GF_homem_roupa_calca.001', 'BP_v71_costura_GF_homem_roupa_sueter.001', 'ZONE_LEGS_APPROX_LOW.002', ... (147 items total, head+tail shown), 'ZONE_FEET_APPROX_HIGH.002', 'BP_v70_bone_thumb01_L.001', 'CamKit.001', 'BP_v70_bone_thumb01_R.001', 'BP_wire_GF_homem_roupa_sueter.003'], output: LIB_OBJECTS 147\\nLIVE_SCENE CYCLE0005_TESTCOPY_v72 objects 149 linked 147\\nLIVE_OBJ {\\\"name\\\": \\\"m_la01.003\\\", \\\"type\\\": \\\"MESH\\\", \\\"verts\\\": 17996, \\\"faces\\\": 17074, \\\"mesh\\\": \\\"MBLab_human_male.004\\\", \\\"mesh_hash\\\": \\\"ce9e19911eaaa3e5dbca29a403e6922bd9df811026307295d0c4abe4660a0695\\\", \\\"modifiers\\\": [{\\\"name\\\": \\\"mbastlab_armature\\\", \\\"type\\\": \\\"ARMATURE\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"mbastlab_corrective_modifier\\\", \\\"type\\\": \\\"CORRECTIVE_SMOOTH\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"mbastlab_subdvision\\\", \\\"type\\\": \\\"SUBSURF\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"mbastlab_displacement\\\", \\\"type\\\": \\\"DISPLACE\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"colisao_cabelo\\\", \\\"type\\\": \\\"COLLISION\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}], \\\"shape_keys\\\": []}\\nLIVE_OBJ {\\\"name\\\": \\\"GF_homem_roupa_sueter.004\\\", \\\"type\\\": \\\"MESH\\\", \\\"verts\\\": 1387, \\\"faces\\\": 1374, \\\"mesh\\\": \\\"GF_homem_roupa_sueter_MESH.019\\\", \\\"mesh_hash\\\": \\\"e0007add0ab828b9fc106e005f79f4e40ef4534eb1950f54adb09a90e67396fb\\\", \\\"modifiers\\\": [{\\\"name\\\": \\\"armature_roupa\\\", \\\"type\\\": \\\"ARMATURE\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"espessura_tecido\\\", \\\"type\\\": \\\"SOLIDIFY\\\", \\\"thickness_mm\\\": 3.5, \\\"offset\\\": 0.0}, {\\\"name\\\": \\\"normais_ponderadas\\\", \\\"type\\\": \\\"WEIGHTED_NORMAL\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}], \\\"shape_keys\\\": [\\\"Basis\\\", \\\"corr_braco_elevado\\\", \\\"corr_cotovelo\\\", \\\"corr_joelho\\\", \\\"corr_agachamento\\\", \\\"corr_braco_abaixado\\\"]}\\nLIVE_OBJ {\\\"name\\\": \\\"GF_homem_roupa_calca.004\\\", \\\"type\\\": \\\"MESH\\\", \\\"verts\\\": 1388, \\\"faces\\\": 1319, \\\"mesh\\\": \\\"GF_homem_roupa_calca_MESH.019\\\", \\\"mesh_hash\\\": \\\"aafab3f957a66262d5b3a9de2a200a48de4c7b45e3f928f1aa4a2917fe79fd36\\\", \\\"modifiers\\\": [{\\\"name\\\": \\\"armature_roupa\\\", \\\"type\\\": \\\"ARMATURE\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}, {\\\"name\\\": \\\"espessura_tecido\\\", \\\"type\\\": \\\"SOLIDIFY\\\", \\\"thickness_mm\\\": 3.5, \\\"offset\\\": 0.0}, {\\\"name\\\": \\\"normais_ponderadas\\\", \\\"type\\\": \\\"WEIGHTED_NORMAL\\\", \\\"thickness_mm\\\": null, \\\"offset\\\": null}], \\\"shape_keys\\\": [\\\"Basis\\\", \\\"corr_braco_elevado\\\", \\\"corr_cotovelo\\\", \\\"corr_joelho\\\", \\\"corr_agachamento\\\", \\\"corr_braco_abaixado\\\"]}\\nLIVE_OBJ {\\\"name\\\": \\\"m_la01_skeleton.003\\\", \\\"type\\\": \\\"ARMATURE\\\"}\\nLIVE_SUFFIXED ['BP_v70_bone_index01_R.001', 'BP_v70_bone_index01_L.001', 'BP_v70_bone_index00_R.001', 'BP_v70_bone_index00_L.001', 'BP_v70_bone_head.001', 'BP_v70_bone_hand_R.001', 'BP_v70_bone_hand_L.001', 'BP_v70_bone_foot_R.001', 'BP_v70_bone_foot_L.001', 'BP_v70_bone_clavicle_R.001', 'BP_v70_bone_clavicle_L.001', 'BP_v70_bone_calf_twist_R.001', 'BP_v70_bone_calf_twist_L.001', 'BP_v70_bone_calf_R.001', 'BP_v70_bone_calf_L.001', 'BP_v70_bone_breast_R.001', 'BP_v70_bone_breast_L.001', 'BP_costura_GF_homem_roupa_sueter.003', 'BP_costura_GF_homem_roupa_calca.003', 'BODY_WIREFRAME_GUIDE.002']\\n\", \"effects\": {\"created_objects\": [\"BP_v70_bone_thigh_R.001\", \"BP_v70_bone_thumb03_R.001\", \"KIT_wire_GF_homem_roupa_calca.001\", \"BP_v71_costura_GF_homem_roupa_sueter.001\", \"ZONE_LEGS_APPROX_LOW.002\", \"ZONE_LABEL_TORSO_APPROX.002\", \"BP_v70_bone_index00_L.001\", \"BP_v70_bone_upperarm_twist_L.001\", \"m_la01_skeleton.003\", \"BP_v70_bone_breast_R.001\", \"FIT_diag_depois_calca.002\", \"BP_v70_bone_spine03.001\", \"KIT_marca_5.001\", \"KIT_floor.001\", \"Scalp.001\", \"BP_v70_bone_thumb02_L.001\", \"GF_homem_roupa_sueter.004\", \"BP_v70_bone_pelvis.001\", \"FIT_diag_depois_sueter.002\", \"BP_v70_bone_index01_R.001\", \"BP_v70_bone_lowerarm_R.001\", \"BP_v71_costura_GF_homem_roupa_calca.001\", \"L.003\", \"FIT_diag_antes_calca.003"
+}
