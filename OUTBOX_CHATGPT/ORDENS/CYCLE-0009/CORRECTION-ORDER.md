@@ -161,3 +161,25 @@ Each report must distinguish PASS, FAIL, HOLD, NOT RUN and NOT APPLICABLE. Do no
 | Production promotion | NOT AUTHORIZED |
 
 CYCLE-0009 is complete only when each newly executed gate has reproducible evidence. If any gate remains HOLD, report the exact blocker and smallest next action. Do not advance by schedule or optimism.
+
+## 8. Mandatory ecosystem health report — answer the owner directly
+
+Before continuing implementation, provide a factual status report answering this question:
+
+**"Muse, como está o ecossistema MWBS neste momento? O que está instalado, funcional, integrado e pronto para uso — e o que ainda está incompleto, desconectado ou bloqueado?"**
+
+Cover the complete reusable-tool ecosystem, not project content:
+- **Blender/Mixar:** installed versions, addon count, enabled/registered state, import/activation smoke tests, MCP connectivity, active scene/session identity and any GUI/headless limitations.
+- **Brain:** canonical root, inventory count, reusable algorithm/tool categories, read-first/orchestrator/gate status, duplicate or obsolete implementations, dependency health.
+- **Scanner + wireframe:** scanner addon location/version, actual callable operations, guide generation/validation capabilities, rig/pose correspondence, known limitations and test evidence.
+- **Garment Forge + Smart Cut:** installed source and registration, modules actually callable, tests, implemented vs placeholder/HOLD functions (including the fact that `develop_panel` is not a completed solver), integration points and remaining gaps.
+- **Geometry/toolchain:** available Blender geometry, mesh/BVH, remesh, UV/pattern, cloth/physics and export tools; distinguish installed tools from tools actually validated in this environment.
+- **Unity/MCP:** connection and editor availability, project integration status, reusable bridge/tooling only; do not copy or audit project payload as part of the tools-only transfer.
+- **Tools-only mirror:** exact source/destination roots, transfer progress/completion, copied file count/bytes, allowlist/denylist, SHA-256 reconciliation, missing dependencies and smoke-test result. Do not claim the reported remaining ~13 MB is complete until verified.
+- **Operational health:** blockers, error logs, version conflicts, broken paths, missing packages, memory/OOM constraints, and any tool requiring manual user action.
+
+For every capability, label one of: `INSTALLED`, `ENABLED`, `SMOKE-TESTED`, `INTEGRATED`, `PRODUCTION-READY`, `HOLD`, or `NOT PRESENT`. These are distinct states; never infer one from another. Attach evidence paths, command outputs, versions and timestamps. Summarize the top five blockers and the three highest-value next actions.
+
+End with a concise direct answer to the owner's question, and explicitly state whether the ecosystem is currently cohesive and operational or still a collection of partially integrated tools. Do not overstate readiness.
+
+This report is required even if Gates B/C/D remain HOLD. It is an audit/reporting task and does not authorize production edits, project copying, extra transfers, or promotion.
