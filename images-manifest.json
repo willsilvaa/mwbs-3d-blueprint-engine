@@ -1,0 +1,44 @@
+[
+  {
+    "file": "referencia-oficial-1-frontal-traseira.jpg",
+    "bytes": 79531,
+    "sha256": "6686f71673b7b5840cc77fad92fcd9b1eeefd7e2e2d6de1acf1d1cdf16f734c1",
+    "base64": "images-base64/referencia-oficial-1-frontal-traseira.jpg.b64"
+  },
+  {
+    "file": "referencia-oficial-2-lateral.jpg",
+    "bytes": 93693,
+    "sha256": "bdde300be7814426622d2d09b19687a99a8216d84110f0d261b75e8a7e8eb4a4",
+    "base64": "images-base64/referencia-oficial-2-lateral.jpg.b64"
+  },
+  {
+    "file": "referencia-oficial-3-traseira.jpg",
+    "bytes": 133832,
+    "sha256": "f338f95815265a81b7624ed202c9956e134e0ab7eb483c1da449586a2dc992b4",
+    "base64": "images-base64/referencia-oficial-3-traseira.jpg.b64"
+  },
+  {
+    "file": "painel-A-L-defeituoso.png",
+    "bytes": 186169,
+    "sha256": "fa5ef0bd6914b0ef2afa609d12b9a5b33721fa5af37829496c84826a78f623eb",
+    "base64": "images-base64/painel-A-L-defeituoso.png.b64"
+  },
+  {
+    "file": "fit-v71-antes-depois.jpg",
+    "bytes": 233774,
+    "sha256": "7992ad02d44cd527ed2fa7591223cb01d578e64e5019e21ae00df834a5ee8a5b",
+    "base64": "images-base64/fit-v71-antes-depois.jpg.b64"
+  },
+  {
+    "file": "fit-v72-antes-depois.jpg",
+    "bytes": 108018,
+    "sha256": "d07c1c889fe5030ebbb1082789c049b8c0bedfadfb8b30156df13dda91bc6775",
+    "base64": "images-base64/fit-v72-antes-depois.jpg.b64"
+  },
+  {
+    "file": "fit-v72-testes-G.jpg",
+    "bytes": 65238,
+    "sha256": "cfb99804f4967d37c9e286538e9f13f6f0d0749295ea56947336eafbae4af818",
+    "base64": "images-base64/fit-v72-testes-G.jpg.b64"
+  }
+]

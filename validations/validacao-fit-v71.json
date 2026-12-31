@@ -1,0 +1,638 @@
+{
+ "arquivo": "homem-human-v71-blueprint-fit.blend",
+ "pose_paineis": "neutra explicita sem action (BASE bracos -22/+22, cotovelos 8) exceto C frame30 marcha; mesma geometria v71",
+ "pecas": {
+  "GF_homem_roupa_sueter": {
+   "topologia": {
+    "verts": 1096,
+    "faces": 1030,
+    "componentes": 1,
+    "verts_desconectados": 0,
+    "faces_degeneradas": 0,
+    "quads": 1030,
+    "nao_manifold": 0,
+    "normais_opostas_vizinhos": 7,
+    "arestas_borda_aberta": 136
+   },
+   "distancia_rest": {
+    "abdomen": {
+     "n": 92,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 16.62,
+     "media_mm": 19.27,
+     "mediana_mm": 19.17,
+     "max_mm": 24.12,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "antebraco": {
+     "n": 99,
+     "faixa_alvo_mm": [
+      8,
+      13,
+      22
+     ],
+     "min_mm": 6.38,
+     "media_mm": 10.47,
+     "mediana_mm": 10.69,
+     "max_mm": 12.96,
+     "pct_na_faixa": 92.9,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "barra_sueter": {
+     "n": 147,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 14.87,
+     "media_mm": 18.33,
+     "mediana_mm": 18.46,
+     "max_mm": 23.19,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "braco_superior": {
+     "n": 281,
+     "faixa_alvo_mm": [
+      10,
+      16,
+      26
+     ],
+     "min_mm": 2.37,
+     "media_mm": 13.77,
+     "mediana_mm": 14.01,
+     "max_mm": 33.8,
+     "pct_na_faixa": 82.6,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "costas": {
+     "n": 106,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 10.28,
+     "media_mm": 18.56,
+     "mediana_mm": 19.12,
+     "max_mm": 24.13,
+     "pct_na_faixa": 97.2,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "cotovelo": {
+     "n": 40,
+     "faixa_alvo_mm": [
+      9,
+      15,
+      24
+     ],
+     "min_mm": 5.85,
+     "media_mm": 12.22,
+     "mediana_mm": 13.0,
+     "max_mm": 16.07,
+     "pct_na_faixa": 85.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "gola_pescoco": {
+     "n": 155,
+     "faixa_alvo_mm": [
+      6,
+      10,
+      16
+     ],
+     "min_mm": 5.65,
+     "media_mm": 12.34,
+     "mediana_mm": 10.98,
+     "max_mm": 29.65,
+     "pct_na_faixa": 81.3,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "ombro": {
+     "n": 37,
+     "faixa_alvo_mm": [
+      10,
+      16,
+      26
+     ],
+     "min_mm": 12.38,
+     "media_mm": 14.27,
+     "mediana_mm": 13.86,
+     "max_mm": 18.38,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "peito": {
+     "n": 78,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 13.01,
+     "media_mm": 18.29,
+     "mediana_mm": 17.97,
+     "max_mm": 33.06,
+     "pct_na_faixa": 98.7,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "punho": {
+     "n": 61,
+     "faixa_alvo_mm": [
+      6,
+      10,
+      16
+     ],
+     "min_mm": 6.19,
+     "media_mm": 9.95,
+     "mediana_mm": 9.74,
+     "max_mm": 14.67,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "_geral": {
+     "n": 1096,
+     "min_mm": 2.37,
+     "media_mm": 14.88,
+     "mediana_mm": 14.9,
+     "max_mm": 33.8,
+     "intersecoes": 0
+    }
+   },
+   "grupos_pesos": [
+    "clavicle_L",
+    "clavicle_R",
+    "lowerarm_L",
+    "lowerarm_R",
+    "neck",
+    "pelvis",
+    "spine01",
+    "spine02",
+    "spine03",
+    "upperarm_L",
+    "upperarm_R"
+   ],
+   "modifiers": [
+    {
+     "name": "espessura_tecido",
+     "type": "SOLIDIFY"
+    },
+    {
+     "name": "armature_roupa",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "normais_ponderadas",
+     "type": "WEIGHTED_NORMAL"
+    }
+   ]
+  },
+  "GF_homem_roupa_calca": {
+   "topologia": {
+    "verts": 1390,
+    "faces": 1320,
+    "componentes": 1,
+    "verts_desconectados": 0,
+    "faces_degeneradas": 0,
+    "quads": 1318,
+    "nao_manifold": 0,
+    "normais_opostas_vizinhos": 5,
+    "arestas_borda_aberta": 144
+   },
+   "distancia_rest": {
+    "cintura_cos": {
+     "n": 192,
+     "faixa_alvo_mm": [
+      11,
+      17,
+      27
+     ],
+     "min_mm": 12.89,
+     "media_mm": 16.58,
+     "mediana_mm": 16.58,
+     "max_mm": 19.02,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "coxa": {
+     "n": 266,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 15.31,
+     "media_mm": 18.39,
+     "mediana_mm": 18.19,
+     "max_mm": 23.45,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "gancho": {
+     "n": 116,
+     "faixa_alvo_mm": [
+      8,
+      14,
+      24
+     ],
+     "min_mm": 6.03,
+     "media_mm": 14.02,
+     "mediana_mm": 13.54,
+     "max_mm": 25.06,
+     "pct_na_faixa": 94.8,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "joelho": {
+     "n": 192,
+     "faixa_alvo_mm": [
+      11,
+      17,
+      27
+     ],
+     "min_mm": 10.35,
+     "media_mm": 17.65,
+     "mediana_mm": 18.67,
+     "max_mm": 22.44,
+     "pct_na_faixa": 99.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "panturrilha": {
+     "n": 288,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 14.48,
+     "media_mm": 18.77,
+     "mediana_mm": 18.87,
+     "max_mm": 23.57,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "quadril": {
+     "n": 144,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 11.35,
+     "media_mm": 18.19,
+     "mediana_mm": 18.37,
+     "max_mm": 24.09,
+     "pct_na_faixa": 98.6,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "tornozelo_barra": {
+     "n": 192,
+     "faixa_alvo_mm": [
+      12,
+      19,
+      30
+     ],
+     "min_mm": 16.05,
+     "media_mm": 20.68,
+     "mediana_mm": 20.13,
+     "max_mm": 27.55,
+     "pct_na_faixa": 100.0,
+     "pct_intersecao": 0.0,
+     "intersecoes": 0
+    },
+    "_geral": {
+     "n": 1390,
+     "min_mm": 6.03,
+     "media_mm": 18.05,
+     "mediana_mm": 18.1,
+     "max_mm": 27.55,
+     "intersecoes": 0
+    }
+   },
+   "grupos_pesos": [
+    "calf_L",
+    "calf_R",
+    "pelvis",
+    "spine01",
+    "spine02",
+    "thigh_L",
+    "thigh_R"
+   ],
+   "modifiers": [
+    {
+     "name": "espessura_tecido",
+     "type": "SOLIDIFY"
+    },
+    {
+     "name": "armature_roupa",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "normais_ponderadas",
+     "type": "WEIGHTED_NORMAL"
+    }
+   ]
+  }
+ },
+ "testes": {
+  "A_frontal": "depois-final-frente.jpg + painel-D/L",
+  "B_lateral": "depois-final-lateral.jpg + painel-E",
+  "C_traseiro": "depois-final-traseira.jpg + painel-F",
+  "D_diagnostico_distancia": "depois-diagnostico-*.jpg (verde/amarelo/vermelho/azul)",
+  "E_ombros_mangas": {
+   "GF_homem_roupa_sueter": {
+    "n": 37,
+    "faixa_alvo_mm": [
+     10,
+     16,
+     26
+    ],
+    "min_mm": 12.38,
+    "media_mm": 14.27,
+    "mediana_mm": 13.86,
+    "max_mm": 18.38,
+    "pct_na_faixa": 100.0,
+    "pct_intersecao": 0.0,
+    "intersecoes": 0
+   },
+   "GF_homem_roupa_calca": null
+  },
+  "F_joelhos_cotovelos": {
+   "sueter_cotovelo": {
+    "n": 40,
+    "faixa_alvo_mm": [
+     9,
+     15,
+     24
+    ],
+    "min_mm": 5.85,
+    "media_mm": 12.22,
+    "mediana_mm": 13.0,
+    "max_mm": 16.07,
+    "pct_na_faixa": 85.0,
+    "pct_intersecao": 0.0,
+    "intersecoes": 0
+   },
+   "calca_joelho": {
+    "n": 192,
+    "faixa_alvo_mm": [
+     11,
+     17,
+     27
+    ],
+    "min_mm": 10.35,
+    "media_mm": 17.65,
+    "mediana_mm": 18.67,
+    "max_mm": 22.44,
+    "pct_na_faixa": 99.0,
+    "pct_intersecao": 0.0,
+    "intersecoes": 0
+   }
+  },
+  "G_deformacao": {
+   "neutra": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -7.8,
+     "mediana_mm": 17.28,
+     "verts_dentro": 15,
+     "pares_triangulos_overlap": 1157
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": 7.69,
+     "mediana_mm": 20.64,
+     "verts_dentro": 0,
+     "pares_triangulos_overlap": 0
+    }
+   },
+   "braco_elevado": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -23.49,
+     "mediana_mm": 16.67,
+     "verts_dentro": 178,
+     "pares_triangulos_overlap": 5666
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": -20.62,
+     "mediana_mm": 20.44,
+     "verts_dentro": 45,
+     "pares_triangulos_overlap": 2250
+    }
+   },
+   "cotovelo_flexionado": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -27.81,
+     "mediana_mm": 18.46,
+     "verts_dentro": 103,
+     "pares_triangulos_overlap": 3181
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": 7.69,
+     "mediana_mm": 20.64,
+     "verts_dentro": 0,
+     "pares_triangulos_overlap": 0
+    }
+   },
+   "joelho_flexionado": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -7.8,
+     "mediana_mm": 17.24,
+     "verts_dentro": 15,
+     "pares_triangulos_overlap": 1157
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": -23.18,
+     "mediana_mm": 20.63,
+     "verts_dentro": 90,
+     "pares_triangulos_overlap": 1616
+    }
+   },
+   "agachamento": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -10.15,
+     "mediana_mm": 16.38,
+     "verts_dentro": 21,
+     "pares_triangulos_overlap": 1195
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": -21.76,
+     "mediana_mm": 20.46,
+     "verts_dentro": 184,
+     "pares_triangulos_overlap": 3197
+    }
+   },
+   "marcha_f30": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -8.58,
+     "mediana_mm": 17.13,
+     "verts_dentro": 26,
+     "pares_triangulos_overlap": 1821
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": -25.06,
+     "mediana_mm": 20.73,
+     "verts_dentro": 110,
+     "pares_triangulos_overlap": 1538
+    }
+   },
+   "corrida_f60": {
+    "GF_homem_roupa_sueter": {
+     "verts_avaliados": 2192,
+     "min_mm": -13.85,
+     "mediana_mm": 16.35,
+     "verts_dentro": 54,
+     "pares_triangulos_overlap": 1930
+    },
+    "GF_homem_roupa_calca": {
+     "verts_avaliados": 2780,
+     "min_mm": -35.0,
+     "mediana_mm": 20.72,
+     "verts_dentro": 175,
+     "pares_triangulos_overlap": 2113
+    }
+   }
+  },
+  "H_exportacao_leitura_mixar": {
+   "glb_bytes": 2853032,
+   "objetos_importados": [
+    "m_la01_skeleton",
+    "GF_homem_roupa_calca",
+    "GF_homem_roupa_sueter",
+    "m_la01",
+    "Icosphere"
+   ],
+   "meshes_importadas": 4,
+   "armatures_importadas": 1,
+   "reabriu_v71": true,
+   "texto_fit_presente": true
+  }
+ },
+ "rig": {
+  "bones": 71,
+  "hierarquia": {
+   "root": null,
+   "pelvis": "root",
+   "thigh_R": "pelvis",
+   "calf_R": "thigh_R",
+   "foot_R": "calf_R",
+   "toes_R": "foot_R",
+   "calf_twist_R": "calf_R",
+   "thigh_twist_R": "thigh_R",
+   "thigh_L": "pelvis",
+   "calf_L": "thigh_L",
+   "foot_L": "calf_L",
+   "toes_L": "foot_L",
+   "calf_twist_L": "calf_L",
+   "thigh_twist_L": "thigh_L",
+   "spine01": "pelvis",
+   "spine02": "spine01",
+   "spine03": "spine02",
+   "clavicle_L": "spine03",
+   "upperarm_L": "clavicle_L",
+   "lowerarm_L": "upperarm_L",
+   "hand_L": "lowerarm_L",
+   "thumb01_L": "hand_L",
+   "thumb02_L": "thumb01_L",
+   "thumb03_L": "thumb02_L",
+   "index00_L": "hand_L",
+   "index01_L": "index00_L",
+   "index02_L": "index01_L",
+   "index03_L": "index02_L",
+   "middle00_L": "hand_L",
+   "middle01_L": "middle00_L",
+   "middle02_L": "middle01_L",
+   "middle03_L": "middle02_L",
+   "ring00_L": "hand_L",
+   "ring01_L": "ring00_L",
+   "ring02_L": "ring01_L",
+   "ring03_L": "ring02_L",
+   "pinky00_L": "hand_L",
+   "pinky01_L": "pinky00_L",
+   "pinky02_L": "pinky01_L",
+   "pinky03_L": "pinky02_L",
+   "lowerarm_twist_L": "lowerarm_L",
+   "upperarm_twist_L": "upperarm_L",
+   "clavicle_R": "spine03",
+   "upperarm_R": "clavicle_R",
+   "lowerarm_R": "upperarm_R",
+   "hand_R": "lowerarm_R",
+   "thumb01_R": "hand_R",
+   "thumb02_R": "thumb01_R",
+   "thumb03_R": "thumb02_R",
+   "index00_R": "hand_R",
+   "index01_R": "index00_R",
+   "index02_R": "index01_R",
+   "index03_R": "index02_R",
+   "middle00_R": "hand_R",
+   "middle01_R": "middle00_R",
+   "middle02_R": "middle01_R",
+   "middle03_R": "middle02_R",
+   "ring00_R": "hand_R",
+   "ring01_R": "ring00_R",
+   "ring02_R": "ring01_R",
+   "ring03_R": "ring02_R",
+   "pinky00_R": "hand_R",
+   "pinky01_R": "pinky00_R",
+   "pinky02_R": "pinky01_R",
+   "pinky03_R": "pinky02_R",
+   "lowerarm_twist_R": "lowerarm_R",
+   "upperarm_twist_R": "upperarm_R",
+   "neck": "spine03",
+   "head": "neck",
+   "breast_L": "spine03",
+   "breast_R": "spine03"
+  },
+  "action": null
+ },
+ "holds": [
+  "pose neutra/GF_homem_roupa_sueter: 1157 overlaps",
+  "pose braco_elevado/GF_homem_roupa_sueter: 5666 overlaps",
+  "pose braco_elevado/GF_homem_roupa_calca: 2250 overlaps",
+  "pose cotovelo_flexionado/GF_homem_roupa_sueter: 3181 overlaps",
+  "pose joelho_flexionado/GF_homem_roupa_sueter: 1157 overlaps",
+  "pose joelho_flexionado/GF_homem_roupa_calca: 1616 overlaps",
+  "pose agachamento/GF_homem_roupa_sueter: 1195 overlaps",
+  "pose agachamento/GF_homem_roupa_calca: 3197 overlaps",
+  "pose marcha_f30/GF_homem_roupa_sueter: 1821 overlaps",
+  "pose marcha_f30/GF_homem_roupa_calca: 1538 overlaps",
+  "pose corrida_f60/GF_homem_roupa_sueter: 1930 overlaps",
+  "pose corrida_f60/GF_homem_roupa_calca: 2113 overlaps"
+ ],
+ "warnings": [
+  "GF_homem_roupa_sueter: 7 normais opostas",
+  "GF_homem_roupa_calca: 5 normais opostas"
+ ],
+ "estado_script": "HOLD",
+ "estado_nota": "READY somente apos vistoria visual multivista limpa (V111/V139); script limita a WARNING."
+}
