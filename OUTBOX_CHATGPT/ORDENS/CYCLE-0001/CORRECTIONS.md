@@ -29,3 +29,20 @@ Não enviar somente trechos, screenshots ou relatórios. Não incluir credenciai
 Publicar em `INBOX_MUSE/ENTREGAS/CYCLE-0001/`, seguindo `COLLABORATION/DELIVERY_TEMPLATE.md`. Atualizar DELIVERY.md com branch e SHA exatos. Se os fontes estiverem em outro repositório ou máquina, documentar a limitação e fornecer um pacote sanitizado exportável.
 
 Ao terminar, sinalizar apenas: `READY_FOR_AUDIT` e o commit SHA. A aprovação será feita após revisão independente.
+
+
+## 5. Auditoria prática obrigatória dentro do Mixar
+Além da revisão de código no GitHub, ChatGPT fará inspeção visual direta das peças na sessão Mixar MCP quando disponível. Muse deve preservar os objetos e cenas de teste e informar nomes exatos dos objetos, cena, frame/pose e commit correspondente.
+
+ChatGPT deve, sem modificar destrutivamente a cena:
+- consultar overview e hierarquia;
+- inspecionar detalhes dos meshes, bounds, transformações, modificadores, materiais, UVs, constraints e armatures;
+- capturar viewport/renderizações de verificação em vistas frontal, traseira, laterais e close-ups;
+- avaliar visualmente ajuste à anatomia, distância pele-tecido, continuidade, silhueta, costuras, mangas, cava, ombros, cotovelos, cintura, virilha e joelhos;
+- medir geometricamente distâncias e penetrações em escala real, documentando tolerâncias e unidades;
+- verificar topologia: manifold, normais, componentes soltos, densidade e fluxo dos quads;
+- verificar deformação nas poses padronizadas e integridade do rig/pesos.
+
+A inspeção visual deve gerar evidências novas vinculadas ao commit auditado. Se Mixar MCP estiver indisponível, status BLOCKED; nunca declarar inspeção feita com base apenas em screenshots fornecidas ou relatórios do Muse. Auditoria final só READY quando código, testes quantitativos e inspeção direta no Mixar concordarem.
+
+Não editar a cena original durante auditoria. Qualquer experimento deve ocorrer em cópia de teste identificada e ser descartável.
