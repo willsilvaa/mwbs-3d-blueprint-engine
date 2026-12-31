@@ -1,0 +1,44 @@
+[
+  {
+    "file": "motion-graphics-folha-paineis-A-L.png.b64",
+    "original": "folha-paineis-A-L.png",
+    "bytes": 840048,
+    "sha256": "b54e020aa667ba4d181011e77e86589b39ceb995cd699ec70df2d5dc49386da2"
+  },
+  {
+    "file": "motion-graphics-antes-depois-wireframe.png.b64",
+    "original": "antes-depois-wireframe.png",
+    "bytes": 286177,
+    "sha256": "d420f5eb7b267e2da37e1d08094d1651a077f792b731586daebd1d072c5ffd65"
+  },
+  {
+    "file": "fit-v71-folha-antes-depois.jpg.b64",
+    "original": "folha-antes-depois.jpg",
+    "bytes": 233774,
+    "sha256": "7992ad02d44cd527ed2fa7591223cb01d578e64e5019e21ae00df834a5ee8a5b"
+  },
+  {
+    "file": "blueprint-engine-folha-testes-G.jpg.b64",
+    "original": "folha-testes-G.jpg",
+    "bytes": 108301,
+    "sha256": "c6a6868ef9b241234a9975ea5ccf5bfcc2563e2b6e8f54617c01f1633c6e90dd"
+  },
+  {
+    "file": "fit-v72-folha-antes-depois.jpg.b64",
+    "original": "folha-antes-depois.jpg",
+    "bytes": 108018,
+    "sha256": "d07c1c889fe5030ebbb1082789c049b8c0bedfadfb8b30156df13dda91bc6775"
+  },
+  {
+    "file": "blueprint-engine-folha-testes-G.jpg.b64",
+    "original": "folha-testes-G.jpg",
+    "bytes": 65238,
+    "sha256": "cfb99804f4967d37c9e286538e9f13f6f0d0749295ea56947336eafbae4af818"
+  },
+  {
+    "file": "fit-v72-close-ombros-depois.jpg.b64",
+    "original": "close-ombros-depois.jpg",
+    "bytes": 35980,
+    "sha256": "e8113bd33a387cbf9836b354f5ce1aca8300bcbc371906c08846a09f08439a7c"
+  }
+]

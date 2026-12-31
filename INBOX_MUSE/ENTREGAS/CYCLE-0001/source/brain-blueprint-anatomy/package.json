@@ -1,0 +1,9 @@
+{
+  "name": "mwbs-blueprint-engine-verification",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local static and algorithm tests; no package dependencies and no asset generation",
+  "scripts": {
+    "test": "py -3 -m unittest discover -s tests -p test_*.py"
+  }
+}

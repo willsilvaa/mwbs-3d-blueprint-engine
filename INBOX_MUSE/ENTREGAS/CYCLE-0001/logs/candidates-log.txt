@@ -1,0 +1,143 @@
+00:01.703  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v71-blueprint-fit.blend"
+Character updated in 2.87432861328125 secs
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+REPARO cava_so sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+REPARO cava_so calca {'zona_verts': 133} opostas 2
+CAND2 cava_so neutra sueter {"min_mm": -3.42, "mediana_mm": 16.79, "dentro": 9, "overlaps": 1078}
+CAND2 cava_so neutra calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_so braco_elevado_real sueter {"min_mm": -19.06, "mediana_mm": 16.51, "dentro": 40, "overlaps": 1511}
+CAND2 cava_so braco_elevado_real calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_so braco_abaixado_v71 sueter {"min_mm": -23.94, "mediana_mm": 15.98, "dentro": 184, "overlaps": 5569}
+CAND2 cava_so braco_abaixado_v71 calca {"min_mm": -20.62, "mediana_mm": 20.58, "dentro": 45, "overlaps": 2250}
+CAND2 cava_so cotovelo sueter {"min_mm": -27.55, "mediana_mm": 18.37, "dentro": 107, "overlaps": 3254}
+CAND2 cava_so cotovelo calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_so joelho sueter {"min_mm": -3.42, "mediana_mm": 16.73, "dentro": 9, "overlaps": 1078}
+CAND2 cava_so joelho calca {"min_mm": -23.57, "mediana_mm": 20.94, "dentro": 89, "overlaps": 1593}
+CAND2 cava_so agachamento sueter {"min_mm": -9.62, "mediana_mm": 15.85, "dentro": 15, "overlaps": 1266}
+CAND2 cava_so agachamento calca {"min_mm": -22.12, "mediana_mm": 20.83, "dentro": 178, "overlaps": 3107}
+CAND2 cava_so marcha_f30 sueter {"min_mm": -7.91, "mediana_mm": 16.68, "dentro": 18, "overlaps": 1733}
+CAND2 cava_so marcha_f30 calca {"min_mm": -25.16, "mediana_mm": 21.07, "dentro": 107, "overlaps": 1496}
+CAND2 cava_so corrida_f60 sueter {"min_mm": -26.93, "mediana_mm": 16.09, "dentro": 39, "overlaps": 2047}
+CAND2 cava_so corrida_f60 calca {"min_mm": -35.13, "mediana_mm": 21.06, "dentro": 172, "overlaps": 2078}
+REPARO cava_pesosW1 sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+REPARO cava_pesosW1 calca {'zona_verts': 133} opostas 2
+CAND2 cava_pesosW1 neutra sueter {"min_mm": -10.09, "mediana_mm": 16.44, "dentro": 8, "overlaps": 1003}
+CAND2 cava_pesosW1 neutra calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW1 braco_elevado_real sueter {"min_mm": 2.91, "mediana_mm": 16.57, "dentro": 0, "overlaps": 858}
+CAND2 cava_pesosW1 braco_elevado_real calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW1 braco_abaixado_v71 sueter {"min_mm": -50.09, "mediana_mm": 15.27, "dentro": 127, "overlaps": 5261}
+CAND2 cava_pesosW1 braco_abaixado_v71 calca {"min_mm": -20.62, "mediana_mm": 20.58, "dentro": 45, "overlaps": 2250}
+CAND2 cava_pesosW1 cotovelo sueter {"min_mm": -8.58, "mediana_mm": 16.64, "dentro": 9, "overlaps": 2199}
+CAND2 cava_pesosW1 cotovelo calca {"min_mm": 5.85, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW1 joelho sueter {"min_mm": -10.09, "mediana_mm": 16.39, "dentro": 8, "overlaps": 1003}
+CAND2 cava_pesosW1 joelho calca {"min_mm": -46.7, "mediana_mm": 20.82, "dentro": 11, "overlaps": 313}
+CAND2 cava_pesosW1 agachamento sueter {"min_mm": -12.37, "mediana_mm": 16.33, "dentro": 13, "overlaps": 1159}
+CAND2 cava_pesosW1 agachamento calca {"min_mm": -51.61, "mediana_mm": 20.95, "dentro": 46, "overlaps": 1350}
+CAND2 cava_pesosW1 marcha_f30 sueter {"min_mm": -32.61, "mediana_mm": 16.3, "dentro": 10, "overlaps": 1163}
+CAND2 cava_pesosW1 marcha_f30 calca {"min_mm": -15.53, "mediana_mm": 20.71, "dentro": 4, "overlaps": 148}
+CAND2 cava_pesosW1 corrida_f60 sueter {"min_mm": -9.83, "mediana_mm": 16.41, "dentro": 13, "overlaps": 1288}
+CAND2 cava_pesosW1 corrida_f60 calca {"min_mm": -46.23, "mediana_mm": 20.7, "dentro": 28, "overlaps": 596}
+REPARO cava_pesosW2 sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+REPARO cava_pesosW2 calca {'zona_verts': 133} opostas 2
+CAND2 cava_pesosW2 neutra sueter {"min_mm": -51.24, "mediana_mm": 16.53, "dentro": 4, "overlaps": 1026}
+CAND2 cava_pesosW2 neutra calca {"min_mm": 5.84, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW2 braco_elevado_real sueter {"min_mm": 2.77, "mediana_mm": 16.46, "dentro": 0, "overlaps": 876}
+CAND2 cava_pesosW2 braco_elevado_real calca {"min_mm": 5.84, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW2 braco_abaixado_v71 sueter {"min_mm": -21.19, "mediana_mm": 15.09, "dentro": 145, "overlaps": 4755}
+CAND2 cava_pesosW2 braco_abaixado_v71 calca {"min_mm": -20.62, "mediana_mm": 20.58, "dentro": 45, "overlaps": 2250}
+CAND2 cava_pesosW2 cotovelo sueter {"min_mm": -65.19, "mediana_mm": 16.72, "dentro": 13, "overlaps": 2086}
+CAND2 cava_pesosW2 cotovelo calca {"min_mm": 5.84, "mediana_mm": 20.78, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW2 joelho sueter {"min_mm": -51.24, "mediana_mm": 16.5, "dentro": 4, "overlaps": 1026}
+CAND2 cava_pesosW2 joelho calca {"min_mm": -19.58, "mediana_mm": 20.63, "dentro": 2, "overlaps": 64}
+CAND2 cava_pesosW2 agachamento sueter {"min_mm": -6.58, "mediana_mm": 16.3, "dentro": 3, "overlaps": 945}
+CAND2 cava_pesosW2 agachamento calca {"min_mm": -22.31, "mediana_mm": 20.66, "dentro": 4, "overlaps": 326}
+CAND2 cava_pesosW2 marcha_f30 sueter {"min_mm": 0.12, "mediana_mm": 16.44, "dentro": 0, "overlaps": 905}
+CAND2 cava_pesosW2 marcha_f30 calca {"min_mm": 4.38, "mediana_mm": 20.59, "dentro": 0, "overlaps": 0}
+CAND2 cava_pesosW2 corrida_f60 sueter {"min_mm": -6.2, "mediana_mm": 16.32, "dentro": 2, "overlaps": 983}
+CAND2 cava_pesosW2 corrida_f60 calca {"min_mm": -15.03, "mediana_mm": 20.45, "dentro": 22, "overlaps": 302}
+REPARO cava_W2_bump sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+BUMP cava_W2_bump sueter 171
+REPARO cava_W2_bump calca {'zona_verts': 133} opostas 2
+BUMP cava_W2_bump calca 357
+CAND2 cava_W2_bump neutra sueter {"min_mm": -34.73, "mediana_mm": 17.53, "dentro": 3, "overlaps": 957}
+CAND2 cava_W2_bump neutra calca {"min_mm": 6.01, "mediana_mm": 21.19, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump braco_elevado_real sueter {"min_mm": 2.31, "mediana_mm": 17.6, "dentro": 0, "overlaps": 864}
+CAND2 cava_W2_bump braco_elevado_real calca {"min_mm": 6.01, "mediana_mm": 21.19, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump braco_abaixado_v71 sueter {"min_mm": -21.81, "mediana_mm": 15.86, "dentro": 148, "overlaps": 4725}
+CAND2 cava_W2_bump braco_abaixado_v71 calca {"min_mm": -20.08, "mediana_mm": 21.01, "dentro": 41, "overlaps": 2241}
+CAND2 cava_W2_bump cotovelo sueter {"min_mm": -34.81, "mediana_mm": 17.55, "dentro": 8, "overlaps": 1772}
+CAND2 cava_W2_bump cotovelo calca {"min_mm": 6.01, "mediana_mm": 21.19, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump joelho sueter {"min_mm": -34.73, "mediana_mm": 17.57, "dentro": 3, "overlaps": 957}
+CAND2 cava_W2_bump joelho calca {"min_mm": -16.55, "mediana_mm": 21.11, "dentro": 1, "overlaps": 24}
+CAND2 cava_W2_bump agachamento sueter {"min_mm": -5.47, "mediana_mm": 17.27, "dentro": 3, "overlaps": 1171}
+CAND2 cava_W2_bump agachamento calca {"min_mm": -30.44, "mediana_mm": 20.91, "dentro": 4, "overlaps": 207}
+CAND2 cava_W2_bump marcha_f30 sueter {"min_mm": -0.33, "mediana_mm": 17.33, "dentro": 1, "overlaps": 889}
+CAND2 cava_W2_bump marcha_f30 calca {"min_mm": -3.81, "mediana_mm": 21.14, "dentro": 1, "overlaps": 23}
+CAND2 cava_W2_bump corrida_f60 sueter {"min_mm": -2.74, "mediana_mm": 17.1, "dentro": 3, "overlaps": 973}
+CAND2 cava_W2_bump corrida_f60 calca {"min_mm": -18.03, "mediana_mm": 20.92, "dentro": 14, "overlaps": 167}
+REPARO cava_W2_bump_subdiv sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+BUMP cava_W2_bump_subdiv sueter 171
+REPARO cava_W2_bump_subdiv calca {'zona_verts': 133} opostas 2
+BUMP cava_W2_bump_subdiv calca 357
+CAND2 cava_W2_bump_subdiv neutra sueter {"min_mm": -45.99, "mediana_mm": 17.11, "dentro": 35, "overlaps": 1051}
+CAND2 cava_W2_bump_subdiv neutra calca {"min_mm": 0.75, "mediana_mm": 21.15, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump_subdiv braco_elevado_real sueter {"min_mm": -45.81, "mediana_mm": 17.06, "dentro": 31, "overlaps": 991}
+CAND2 cava_W2_bump_subdiv braco_elevado_real calca {"min_mm": 0.75, "mediana_mm": 21.15, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump_subdiv braco_abaixado_v71 sueter {"min_mm": -25.5, "mediana_mm": 15.4, "dentro": 594, "overlaps": 5457}
+CAND2 cava_W2_bump_subdiv braco_abaixado_v71 calca {"min_mm": -20.1, "mediana_mm": 20.92, "dentro": 141, "overlaps": 2431}
+CAND2 cava_W2_bump_subdiv cotovelo sueter {"min_mm": -46.0, "mediana_mm": 17.02, "dentro": 79, "overlaps": 1966}
+CAND2 cava_W2_bump_subdiv cotovelo calca {"min_mm": 0.75, "mediana_mm": 21.15, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump_subdiv joelho sueter {"min_mm": -45.99, "mediana_mm": 17.23, "dentro": 35, "overlaps": 1051}
+CAND2 cava_W2_bump_subdiv joelho calca {"min_mm": -9.14, "mediana_mm": 20.84, "dentro": 1, "overlaps": 17}
+CAND2 cava_W2_bump_subdiv agachamento sueter {"min_mm": -47.54, "mediana_mm": 16.91, "dentro": 39, "overlaps": 1126}
+CAND2 cava_W2_bump_subdiv agachamento calca {"min_mm": -17.13, "mediana_mm": 20.57, "dentro": 4, "overlaps": 118}
+CAND2 cava_W2_bump_subdiv marcha_f30 sueter {"min_mm": -47.04, "mediana_mm": 16.94, "dentro": 33, "overlaps": 1346}
+CAND2 cava_W2_bump_subdiv marcha_f30 calca {"min_mm": 4.9, "mediana_mm": 20.96, "dentro": 0, "overlaps": 0}
+CAND2 cava_W2_bump_subdiv corrida_f60 sueter {"min_mm": -43.81, "mediana_mm": 16.78, "dentro": 39, "overlaps": 1288}
+CAND2 cava_W2_bump_subdiv corrida_f60 calca {"min_mm": -28.72, "mediana_mm": 20.69, "dentro": 28, "overlaps": 420}
+REPARO cava_W2_shrinkAbove sueter {'zona_verts': 192, 'movidos_espelho': 152} opostas 7 asym {'n': 172, 'mediana_mm': 13.28, 'max_mm': 44.5}
+REPARO cava_W2_shrinkAbove calca {'zona_verts': 133} opostas 2
+CAND2 cava_W2_shrinkAbove neutra sueter {"min_mm": -17.32, "mediana_mm": 4.39, "dentro": 1, "overlaps": 4562}
+CAND2 cava_W2_shrinkAbove neutra calca {"min_mm": -10.97, "mediana_mm": 4.29, "dentro": 1, "overlaps": 2035}
+CAND2 cava_W2_shrinkAbove braco_elevado_real sueter {"min_mm": -24.94, "mediana_mm": 4.52, "dentro": 2, "overlaps": 4099}
+CAND2 cava_W2_shrinkAbove braco_elevado_real calca {"min_mm": -10.97, "mediana_mm": 4.29, "dentro": 1, "overlaps": 2035}
+CAND2 cava_W2_shrinkAbove braco_abaixado_v71 sueter {"min_mm": -6.42, "mediana_mm": 3.93, "dentro": 7, "overlaps": 8709}
+CAND2 cava_W2_shrinkAbove braco_abaixado_v71 calca {"min_mm": -10.97, "mediana_mm": 4.04, "dentro": 1, "overlaps": 4588}
+CAND2 cava_W2_shrinkAbove cotovelo sueter {"min_mm": -7.61, "mediana_mm": 4.3, "dentro": 2, "overlaps": 6066}
+CAND2 cava_W2_shrinkAbove cotovelo calca {"min_mm": -10.97, "mediana_mm": 4.29, "dentro": 1, "overlaps": 2035}
+CAND2 cava_W2_shrinkAbove joelho sueter {"min_mm": -17.32, "mediana_mm": 4.39, "dentro": 1, "overlaps": 4562}
+CAND2 cava_W2_shrinkAbove joelho calca {"min_mm": -13.61, "mediana_mm": 4.85, "dentro": 3, "overlaps": 4126}
+CAND2 cava_W2_shrinkAbove agachamento sueter {"min_mm": -10.23, "mediana_mm": 4.44, "dentro": 3, "overlaps": 5591}
+CAND2 cava_W2_shrinkAbove agachamento calca {"min_mm": -32.29, "mediana_mm": 4.56, "dentro": 6, "overlaps": 5204}
+CAND2 cava_W2_shrinkAbove marcha_f30 sueter {"min_mm": 0.59, "mediana_mm": 4.43, "dentro": 0, "overlaps": 4658}
+CAND2 cava_W2_shrinkAbove marcha_f30 calca {"min_mm": -15.14, "mediana_mm": 4.43, "dentro": 3, "overlaps": 3292}
+CAND2 cava_W2_shrinkAbove corrida_f60 sueter {"min_mm": -1.88, "mediana_mm": 4.44, "dentro": 3, "overlaps": 5267}
+CAND2 cava_W2_shrinkAbove corrida_f60 calca {"min_mm": -5.89, "mediana_mm": 4.79, "dentro": 5, "overlaps": 3462}
+CANDIDATE_OK
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit

@@ -1,0 +1,135 @@
+00:01.672  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit.blend"
+Character updated in 4.017496347427368 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\fit_v72_validate.py:27: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w = sc.world or bpy.data.worlds.new('World'); sc.world = w; w.use_nodes = True
+<string>:394: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:29.813  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-B-rig.jpg'
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+PAINEL painel-B-rig frente
+00:38.547  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-C-animation-f30.jpg'
+PAINEL painel-C-animation-f30 frente
+00:47.172  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-D-wireframe-frontal.jpg'
+PAINEL painel-D-wireframe-frontal frente
+00:54.078  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-E-wireframe-lateral.jpg'
+PAINEL painel-E-wireframe-lateral lateral
+01:00.969  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-F-wireframe-traseiro.jpg'
+PAINEL painel-F-wireframe-traseiro traseira
+01:08.266  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-G-3d.jpg'
+PAINEL painel-G-3d 3d
+01:15.125  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-H-clay.jpg'
+PAINEL painel-H-clay frente
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\fit_v72_validate.py:117: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  nm.use_nodes = True; nt = nm.node_tree; nt.nodes.clear()
+01:24.203  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-I-normals.jpg'
+PAINEL painel-I-normals frente
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\fit_v72_validate.py:126: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  dm.use_nodes = True; nt = dm.node_tree; nt.nodes.clear()
+01:33.688  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-J-depth.jpg'
+PAINEL painel-J-depth frente
+01:40.641  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-K-diffuse.jpg'
+PAINEL painel-K-diffuse frente
+01:48.188  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\painel-L-final.jpg'
+PAINEL painel-L-final frente
+POSE neutra {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -0.88, "mediana_mm": 15.96, "verts_dentro": 1, "pares_triangulos_overlap": 894}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": 5.84, "mediana_mm": 20.78, "verts_dentro": 0, "pares_triangulos_overlap": 0}}
+01:58.000  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-neutra.jpg'
+PAINEL teste-G-neutra lateral
+POSE braco_elevado {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -1.18, "mediana_mm": 16.48, "verts_dentro": 2, "pares_triangulos_overlap": 905}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": 5.85, "mediana_mm": 20.78, "verts_dentro": 0, "pares_triangulos_overlap": 0}}
+02:07.953  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-braco_elevado.jpg'
+PAINEL teste-G-braco_elevado lateral
+POSE braco_abaixado_v71 {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -22.07, "mediana_mm": 15.0, "verts_dentro": 207, "pares_triangulos_overlap": 4644}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": -20.62, "mediana_mm": 20.58, "verts_dentro": 45, "pares_triangulos_overlap": 2250}}
+02:18.063  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-braco_abaixado_v71.jpg'
+PAINEL teste-G-braco_abaixado_v71 lateral
+POSE cotovelo_flexionado {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -10.29, "mediana_mm": 17.09, "verts_dentro": 6, "pares_triangulos_overlap": 1010}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": 5.85, "mediana_mm": 20.78, "verts_dentro": 0, "pares_triangulos_overlap": 0}}
+02:28.000  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-cotovelo_flexionado.jpg'
+PAINEL teste-G-cotovelo_flexionado lateral
+POSE joelho_flexionado {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -13.52, "mediana_mm": 16.81, "verts_dentro": 4, "pares_triangulos_overlap": 797}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": -16.38, "mediana_mm": 20.68, "verts_dentro": 1, "pares_triangulos_overlap": 56}}
+02:38.406  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-joelho_flexionado.jpg'
+PAINEL teste-G-joelho_flexionado lateral
+POSE agachamento {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -15.79, "mediana_mm": 16.73, "verts_dentro": 5, "pares_triangulos_overlap": 818}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": -9.22, "mediana_mm": 20.7, "verts_dentro": 5, "pares_triangulos_overlap": 105}}
+02:48.344  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\blueprint-fit-v72\teste-G-agachamento.jpg'
+PAINEL teste-G-agachamento lateral
+POSE marcha_f30 {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -25.63, "mediana_mm": 16.45, "verts_dentro": 1, "pares_triangulos_overlap": 910}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": 4.38, "mediana_mm": 20.62, "verts_dentro": 0, "pares_triangulos_overlap": 0}}
+POSE corrida_f60 {"GF_homem_roupa_sueter": {"verts_avaliados": 2774, "min_mm": -6.31, "mediana_mm": 16.36, "verts_dentro": 4, "pares_triangulos_overlap": 1146}, "GF_homem_roupa_calca": {"verts_avaliados": 2780, "min_mm": -14.94, "mediana_mm": 20.48, "verts_dentro": 22, "pares_triangulos_overlap": 302}}
+INFO Draco is available, use library at <PC_HOME>\AppData\Local\Programs\Mixar450\mixar.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at <PC_HOME>\AppData\Local\Programs\Mixar450\mixar.shared\bf_intern_meshopt_bridge.dll
+21:46:25 | INFO: Starting glTF 2.0 export
+21:46:25 | WARNING: Armature must be the parent of skinned meshArmature is selected by its name, but may be false in case of instances
+21:46:25 | INFO: Extracting primitive: GF_homem_roupa_calca_MESH
+21:46:25 | INFO: Primitives created: 2
+21:46:25 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+21:46:25 | INFO: Extracting primitive: GF_homem_roupa_sueter_MESH
+21:46:25 | INFO: Primitives created: 3
+21:46:25 | INFO: Extracting primitive: MBLab_human_male
+21:46:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+21:46:26 | INFO: Primitives created: 10
+21:48:33 | INFO: Finished glTF 2.0 export in 127.89257478713989 s
+
+Warning: addon-module mwbs_hair_crown_v450 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_crown_v450.py'
+Warning: addon-module mwbs_hair_execution_v440 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_execution_v440.py'
+Warning: addon-module mwbs_hair_finish_front_v452 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_finish_front_v452.py'
+Warning: addon-module mwbs_hair_front_last_v451 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_front_last_v451.py'
+Warning: addon-module mwbs_hair_layering_policy_v443 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_layering_policy_v443.py'
+Warning: addon-module mwbs_hair_lower_back_v448 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_lower_back_v448.py'
+Warning: addon-module mwbs_hair_nape_base_v445 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_nape_base_v445.py'
+Warning: addon-module mwbs_hair_rebuild_v441 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_rebuild_v441.py'
+Warning: addon-module mwbs_hair_sculpted_locks_v446 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_sculpted_locks_v446.py'
+Warning: addon-module mwbs_hair_sculpted_locks_v447 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_sculpted_locks_v447.py'
+Warning: addon-module mwbs_hair_upper_back_v449 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_hair_upper_back_v449.py'
+Warning: addon-module mwbs_welded_scalp_forge_v438 found module but without '__addon_enabled__' field, possible name collision from file: '<PC_HOME>\\AppData\\Roaming\\Mixar\\Mixar\\5.3\\scripts\\addons\\mwbs_welded_scalp_forge_v438.py'
+21:48:34 | INFO: Data are loaded, start creating Blender stuff
+21:48:34 | INFO: Blender create Mesh node MBLab_human_male
+21:48:34 | INFO: Blender create Mesh node GF_homem_roupa_calca_MESH
+21:48:34 | INFO: Blender create Mesh node GF_homem_roupa_sueter_MESH
+21:48:34 | INFO: glTF import finished in 0.30s
+05:03.875  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit.blend"
+Character updated in 4.0167555809021 secs
+Error in bpy.app.handlers.load_post[11]:
+Traceback (most recent call last):
+  File "<PC_HOME>\AppData\Roaming\Mixar\Mixar\5.3\scripts\addons\MBLab\__init__.py", line 222, in check_manuelbastionilab_session
+    start_lab_session()
+    ~~~~~~~~~~~~~~~~~^^
+  File "<PC_HOME>\AppData\Roaming\Mixar\Mixar\5.3\scripts\addons\MBLab\__init__.py", line 206, in start_lab_session
+    algorithms.remove_censors()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<PC_HOME>\AppData\Roaming\Mixar\Mixar\5.3\scripts\addons\MBLab\algorithms.py", line 1126, in remove_censors
+    if (not my_prefs.preferences.use_censors):
+            ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'preferences'
+Error in bpy.app.handlers.load_post[12]:
+Traceback (most recent call last):
+  File "<PC_HOME>\AppData\Local\Programs\Mixar450\5.3\scripts\addons_core\rigify\utils\action_layers.py", line 439, in versioning_5_0
+    for action_setup in obj.data.rigify_action_slots:
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Armature' object has no attribute 'rigify_action_slots'
+Traceback (most recent call last):
+  File "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\fit_v72_validate.py", line 271, in <module>
+    if s['pares_triangulos_overlap'] > 0:
+       ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'pares_triangulos_overlap'
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit

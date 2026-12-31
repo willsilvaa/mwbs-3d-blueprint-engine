@@ -1,0 +1,13 @@
+# DELIVERY — CYCLE-0001
+- Cycle ID: CYCLE-0001
+- Correction Order ID atendida: OUTBOX_CHATGPT/ORDENS/CYCLE-0001/CORRECTIONS.md
+- Data/hora e autor: 2026-12-30 23:xx -03, Muse (Optimus)
+- Status: READY_FOR_AUDIT (entrega); geometria HOLD — READY só após auditoria código + quantitativo + inspeção direta Mixar pelo ChatGPT
+- Branch: main (commit SHA informado na publicação; ver histórico do repo)
+- Versões: Mixar 4.5.15 (base Blender 5.3), Python do Mixar, MBLab human_male_base m_la01, garment_forge instalado (operadores em metrics/validacao-v70.json), mwbs_blueprint_anatomy instalado, MixarVarredura instalado
+- Objetivo: recuperar fontes completos Fit v70/v71/v72, módulos Garment Forge usados, MixarVarredura, mwbs_blueprint_anatomy, dependências, imagens, logs/métricas e reprodução. Sem novas funcionalidades.
+- Cenas/objetos para auditoria direta Mixar: arquivos no PC MWBS-VIDEO-STUDIO/01_PROJETOS/TREINAMENTO_3D_RODADA_01/homem-human-v72-blueprint-fit.blend (v70/v71 intactas, cópias *_v71_preservado ocultas); objetos BP_wire_GF_homem_roupa_* e peças suéter/calça garment_forge; personagem human male m_la01. Não modificar cena original; auditar em cópia.
+- Como reproduzir: tests/REPRODUCAO.md
+- Testes executados: validações v70/v71/v72 em metrics/, logs em logs/, imagens em screenshots-base64/ (base64 por limite UTF-8 do conector; manifesto com sha256)
+- Limitações: overlaps suéter ~850-1150 persistem, abertura ombro direito, 24 normais opostas suéter; personagem 53/100; HOLD
+- Segredos: nenhum token/senha/chave incluído; caminhos pessoais sanitizados para <PC_HOME>

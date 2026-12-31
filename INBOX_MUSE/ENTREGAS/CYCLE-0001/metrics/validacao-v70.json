@@ -1,0 +1,95 @@
+{
+ "base": "homem-human-v69-kit-movimento.blend (MBLab human_male m_la01)",
+ "garment_forge_ops": [
+  "anime_build_from_wireframe_v321",
+  "anime_mblab_init_v320",
+  "anime_mblab_stylize_v320",
+  "anime_wireframe_scan_v321",
+  "body_profile",
+  "body_scan_guides",
+  "export_body_profile",
+  "extrude_connected_chair_v317",
+  "import_latest_motion_v315",
+  "import_motion_take",
+  "import_motion_v315",
+  "import_reconstruction_job",
+  "scan_motion_video_v315",
+  "tshirt_prototype",
+  "web_reconstruct_v315"
+ ],
+ "pecas": {
+  "GF_homem_roupa_sueter": {
+   "verts": 1096,
+   "faces": 1030,
+   "arestas": 2128,
+   "componentes": 1,
+   "verts_desconectados": 0,
+   "faces_degeneradas": 0,
+   "quads": 1030,
+   "tris": 0,
+   "ngons": 0,
+   "arestas_borda_aberta": 136,
+   "nao_manifold": 0,
+   "normais_opostas_vizinhos": 43,
+   "espessura_solidify_m": 0.0035000001080334187,
+   "bbox_m": [
+    1.1107,
+    0.3518,
+    0.6769
+   ],
+   "z_min_max": [
+    0.968,
+    1.645
+   ],
+   "folga_corpo_mm": {
+    "min": 0.1,
+    "media": 31.9,
+    "max": 74.0
+   },
+   "verts_dentro_corpo_amostra": 52,
+   "amostra": 731
+  },
+  "GF_homem_roupa_calca": {
+   "verts": 1390,
+   "faces": 1320,
+   "arestas": 2711,
+   "componentes": 1,
+   "verts_desconectados": 0,
+   "faces_degeneradas": 0,
+   "quads": 1318,
+   "tris": 2,
+   "ngons": 0,
+   "arestas_borda_aberta": 144,
+   "nao_manifold": 0,
+   "normais_opostas_vizinhos": 0,
+   "espessura_solidify_m": 0.0035000001080334187,
+   "bbox_m": [
+    0.5487,
+    0.6453,
+    1.0268
+   ],
+   "z_min_max": [
+    0.11,
+    1.137
+   ],
+   "folga_corpo_mm": {
+    "min": 0.1,
+    "media": 38.5,
+    "max": 108.7
+   },
+   "verts_dentro_corpo_amostra": 51,
+   "amostra": 927
+  }
+ },
+ "corpo": {
+  "altura_m": 1.857,
+  "largura_m": 1.183
+ },
+ "holds": [
+  "GF_homem_roupa_sueter: normais opostas",
+  "GF_homem_roupa_sueter: 52 verts dentro do corpo (amostra)",
+  "GF_homem_roupa_calca: 51 verts dentro do corpo (amostra)"
+ ],
+ "estado": "HOLD",
+ "estado_nota": "READY exige vistoria visual multivista aprovada (V111/V139) alem dos numeros; personagem segue HOLD de qualidade (53/100 v66) — blueprint nao promove o personagem."
+}

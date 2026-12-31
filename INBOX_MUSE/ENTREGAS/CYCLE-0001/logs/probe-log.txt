@@ -1,0 +1,161 @@
+00:01.859  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v71-blueprint-fit.blend"
+Character updated in 2.791656494140625 secs
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+OBJETOS [('L', 'LIGHT', False), ('L.001', 'LIGHT', False), ('C', 'CAMERA', False), ('GF_homem_airframe_sueter', 'CURVE', True), ('GF_homem_airframe_calca', 'CURVE', True), ('GF_homem_roupa_sueter', 'MESH', False), ('GF_homem_roupa_calca', 'MESH', False), ('KitSun', 'LIGHT', False), ('CamKit', 'CAMERA', False), ('KIT_wire_GF_homem_roupa_sueter', 'MESH', True), ('KIT_wire_GF_homem_roupa_calca', 'MESH', True), ('KIT_wire_Scalp', 'MESH', True), ('BP_v70_wire_GF_homem_roupa_sueter', 'MESH', True), ('BP_v70_costura_GF_homem_roupa_sueter', 'MESH', True), ('BP_v70_wire_GF_homem_roupa_calca', 'MESH', True), ('BP_v70_costura_GF_homem_roupa_calca', 'MESH', True), ('BP_v70_sun', 'LIGHT', True), ('CamBlueprint', 'CAMERA', False), ('BP_v70_sun_back', 'LIGHT', True), ('FIT_sun', 'LIGHT', False), ('FIT_diag_antes_sueter', 'MESH', True), ('FIT_diag_antes_calca', 'MESH', True), ('GF_homem_roupa_sueter_v70_preservado', 'MESH', True), ('GF_homem_roupa_calca_v70_preservado', 'MESH', True), ('BP_wire_GF_homem_roupa_sueter', 'MESH', True), ('BP_costura_GF_homem_roupa_sueter', 'MESH', True), ('BP_wire_GF_homem_roupa_calca', 'MESH', True), ('BP_costura_GF_homem_roupa_calca', 'MESH', True), ('FIT_diag_depois_sueter', 'MESH', True), ('FIT_diag_depois_calca', 'MESH', True), ('tenis_L', 'MESH', False), ('sola_L', 'MESH', False), ('tenis_R', 'MESH', False), ('sola_R', 'MESH', False), ('livro_teal', 'MESH', True), ('KIT_caixa_contato', 'MESH', True), ('KIT_floor', 'MESH', True), ('KIT_marca_0', 'MESH', True), ('KIT_marca_1', 'MESH', True), ('KIT_marca_2', 'MESH', True), ('KIT_marca_3', 'MESH', True), ('KIT_marca_4', 'MESH', True), ('KIT_marca_5', 'MESH', True), ('KIT_marca_6', 'MESH', True), ('BP_v70_bone_root', 'MESH', True), ('BP_v70_bone_pelvis', 'MESH', True), ('BP_v70_bone_thigh_R', 'MESH', True), ('BP_v70_bone_calf_R', 'MESH', True), ('BP_v70_bone_foot_R', 'MESH', True), ('BP_v70_bone_toes_R', 'MESH', True), ('BP_v70_bone_calf_twist_R', 'MESH', True), ('BP_v70_bone_thigh_twist_R', 'MESH', True), ('BP_v70_bone_thigh_L', 'MESH', True), ('BP_v70_bone_calf_L', 'MESH', True), ('BP_v70_bone_foot_L', 'MESH', True), ('BP_v70_bone_toes_L', 'MESH', True), ('BP_v70_bone_calf_twist_L', 'MESH', True), ('BP_v70_bone_thigh_twist_L', 'MESH', True), ('BP_v70_bone_spine01', 'MESH', True), ('BP_v70_bone_spine02', 'MESH', True), ('BP_v70_bone_spine03', 'MESH', True), ('BP_v70_bone_clavicle_L', 'MESH', True), ('BP_v70_bone_upperarm_L', 'MESH', True), ('BP_v70_bone_lowerarm_L', 'MESH', True), ('BP_v70_bone_hand_L', 'MESH', True), ('BP_v70_bone_thumb01_L', 'MESH', True), ('BP_v70_bone_thumb02_L', 'MESH', True), ('BP_v70_bone_thumb03_L', 'MESH', True), ('BP_v70_bone_index00_L', 'MESH', True), ('BP_v70_bone_index01_L', 'MESH', True), ('BP_v70_bone_index02_L', 'MESH', True), ('BP_v70_bone_index03_L', 'MESH', True), ('BP_v70_bone_middle00_L', 'MESH', True), ('BP_v70_bone_middle01_L', 'MESH', True), ('BP_v70_bone_middle02_L', 'MESH', True), ('BP_v70_bone_middle03_L', 'MESH', True), ('BP_v70_bone_ring00_L', 'MESH', True), ('BP_v70_bone_ring01_L', 'MESH', True), ('BP_v70_bone_ring02_L', 'MESH', True), ('BP_v70_bone_ring03_L', 'MESH', True), ('BP_v70_bone_pinky00_L', 'MESH', True), ('BP_v70_bone_pinky01_L', 'MESH', True), ('BP_v70_bone_pinky02_L', 'MESH', True), ('BP_v70_bone_pinky03_L', 'MESH', True), ('BP_v70_bone_lowerarm_twist_L', 'MESH', True), ('BP_v70_bone_upperarm_twist_L', 'MESH', True), ('BP_v70_bone_clavicle_R', 'MESH', True), ('BP_v70_bone_upperarm_R', 'MESH', True), ('BP_v70_bone_lowerarm_R', 'MESH', True), ('BP_v70_bone_hand_R', 'MESH', True), ('BP_v70_bone_thumb01_R', 'MESH', True), ('BP_v70_bone_thumb02_R', 'MESH', True), ('BP_v70_bone_thumb03_R', 'MESH', True), ('BP_v70_bone_index00_R', 'MESH', True), ('BP_v70_bone_index01_R', 'MESH', True), ('BP_v70_bone_index02_R', 'MESH', True), ('BP_v70_bone_index03_R', 'MESH', True), ('BP_v70_bone_middle00_R', 'MESH', True), ('BP_v70_bone_middle01_R', 'MESH', True), ('BP_v70_bone_middle02_R', 'MESH', True), ('BP_v70_bone_middle03_R', 'MESH', True), ('BP_v70_bone_ring00_R', 'MESH', True), ('BP_v70_bone_ring01_R', 'MESH', True), ('BP_v70_bone_ring02_R', 'MESH', True), ('BP_v70_bone_ring03_R', 'MESH', True), ('BP_v70_bone_pinky00_R', 'MESH', True), ('BP_v70_bone_pinky01_R', 'MESH', True), ('BP_v70_bone_pinky02_R', 'MESH', True), ('BP_v70_bone_pinky03_R', 'MESH', True), ('BP_v70_bone_lowerarm_twist_R', 'MESH', True), ('BP_v70_bone_upperarm_twist_R', 'MESH', True), ('BP_v70_bone_neck', 'MESH', True), ('BP_v70_bone_head', 'MESH', True), ('BP_v70_bone_breast_L', 'MESH', True), ('BP_v70_bone_breast_R', 'MESH', True), ('m_la01', 'MESH', False), ('m_la01_skeleton', 'ARMATURE', False), ('Head_Hair', 'MESH', False), ('Scalp', 'MESH', False), ('BODY_WIREFRAME_GUIDE', 'MESH', True), ('ZONE_HEAD_NECK_APPROX_LOW', 'CURVE', True), ('ZONE_HEAD_NECK_APPROX_HIGH', 'CURVE', True), ('ZONE_LABEL_HEAD_NECK_APPROX', 'EMPTY', True), ('ZONE_TORSO_APPROX_LOW', 'CURVE', True), ('ZONE_TORSO_APPROX_HIGH', 'CURVE', True), ('ZONE_LABEL_TORSO_APPROX', 'EMPTY', True), ('ZONE_PELVIS_APPROX_LOW', 'CURVE', True), ('ZONE_PELVIS_APPROX_HIGH', 'CURVE', True), ('ZONE_LABEL_PELVIS_APPROX', 'EMPTY', True), ('ZONE_LEGS_APPROX_LOW', 'CURVE', True), ('ZONE_LEGS_APPROX_HIGH', 'CURVE', True), ('ZONE_LABEL_LEGS_APPROX', 'EMPTY', True), ('ZONE_FEET_APPROX_LOW', 'CURVE', True), ('ZONE_FEET_APPROX_HIGH', 'CURVE', True), ('ZONE_LABEL_FEET_APPROX', 'EMPTY', True)]
+MODS m_la01 verts 17996 faces 17074 [('mbastlab_armature', 'ARMATURE'), ('mbastlab_corrective_modifier', 'CORRECTIVE_SMOOTH'), ('mbastlab_subdvision', 'SUBSURF'), ('mbastlab_displacement', 'DISPLACE'), ('colisao_cabelo', 'COLLISION')]
+ ARMATURE obj m_la01_skeleton
+MODS GF_homem_roupa_sueter verts 1096 faces 1030 [('espessura_tecido', 'SOLIDIFY'), ('armature_roupa', 'ARMATURE'), ('normais_ponderadas', 'WEIGHTED_NORMAL')]
+ SOLIDIFY 0.0035000001080334187 0.0 True
+ ARMATURE obj m_la01_skeleton
+MODS GF_homem_roupa_calca verts 1390 faces 1320 [('espessura_tecido', 'SOLIDIFY'), ('armature_roupa', 'ARMATURE'), ('normais_ponderadas', 'WEIGHTED_NORMAL')]
+ SOLIDIFY 0.0035000001080334187 0.0 True
+ ARMATURE obj m_la01_skeleton
+ACTION m_la01_skeletonAction frame 156 range 1 180
+BONE_REST pelvis (0.0, -0.021, 0.888) (-0.0, 0.016, 1.092) parent root
+BONE_REST spine03 (-0.0, 0.055, 1.31) (0.0, 0.056, 1.455) parent spine02
+BONE_REST clavicle_L (0.038, 0.017, 1.511) (0.182, 0.01, 1.478) parent spine03
+BONE_REST clavicle_R (-0.038, 0.017, 1.511) (-0.182, 0.01, 1.478) parent spine03
+BONE_REST upperarm_L (0.181, 0.01, 1.479) (0.405, 0.017, 1.337) parent clavicle_L
+BONE_REST upperarm_R (-0.181, 0.01, 1.479) (-0.405, 0.017, 1.337) parent clavicle_R
+BONE_REST lowerarm_L (0.405, 0.017, 1.337) (0.65, -0.03, 1.212) parent upperarm_L
+BONE_REST lowerarm_R (-0.405, 0.017, 1.337) (-0.65, -0.03, 1.212) parent upperarm_R
+BONE_REST hand_L (0.65, -0.03, 1.212) (0.681, -0.036, 1.19) parent lowerarm_L
+BONE_REST hand_R (-0.65, -0.03, 1.212) (-0.681, -0.036, 1.19) parent lowerarm_R
+BONE_REST thigh_L (0.116, -0.007, 0.99) (0.153, 0.001, 0.532) parent pelvis
+BONE_REST calf_L (0.153, 0.001, 0.532) (0.191, 0.028, 0.104) parent thigh_L
+PUNHO repouso_sem_pose L (0.65, -0.03, 1.212) R (-0.65, -0.03, 1.212) cotoveloL (0.405, 0.017, 1.337)
+PUNHO neutra_v71 L (0.516, -0.037, 1.056) R (-0.516, -0.035, 1.056) cotoveloL (0.336, 0.014, 1.263)
+PUNHO v71_braco_elevado L (0.111, -0.053, 0.946) R (-0.111, -0.048, 0.945) cotoveloL (0.134, 0.006, 1.218)
+PUNHO inverso_68 L (0.606, -0.026, 1.812) R (-0.605, -0.031, 1.812) cotoveloL (0.396, 0.019, 1.633)
+PUNHO inverso_110 L (0.274, -0.036, 2.01) R (-0.274, -0.04, 2.009) cotoveloL (0.238, 0.015, 1.737)
+NORMAIS_OPOSTAS GF_homem_roupa_sueter [{"aresta": [905, 906], "faces": [839, 859], "centro": [-0.222, -0.086, 1.463], "dot": -0.941}, {"aresta": [906, 907], "faces": [840, 860], "centro": [-0.21, -0.085, 1.475], "dot": -0.638}, {"aresta": [913, 914], "faces": [847, 867], "centro": [-0.225, 0.057, 1.503], "dot": -0.899}, {"aresta": [905, 925], "faces": [858, 859], "centro": [-0.241, -0.084, 1.448], "dot": -0.996}, {"aresta": [924, 925], "faces": [858, 878], "centro": [-0.261, -0.081, 1.439], "dot": -0.805}, {"aresta": [914, 934], "faces": [867, 868], "centro": [-0.237, 0.059, 1.493], "dot": -0.939}, {"aresta": [934, 935], "faces": [868, 888], "centro": [-0.249, 0.059, 1.485], "dot": -0.956}]
+NORMAIS_OPOSTAS GF_homem_roupa_calca [{"aresta": [300, 301], "faces": [277, 1309], "centro": [-0.0, -0.045, 0.864], "dot": -0.919}, {"aresta": [1283, 1284], "faces": [1189, 1237], "centro": [-0.132, -0.013, 0.234], "dot": -0.907}, {"aresta": [1283, 1331], "faces": [1236, 1237], "centro": [-0.139, -0.014, 0.199], "dot": -0.908}, {"aresta": [1284, 1332], "faces": [1237, 1238], "centro": [-0.14, -0.017, 0.197], "dot": -0.972}, {"aresta": [1331, 1332], "faces": [1237, 1285], "centro": [-0.142, -0.02, 0.174], "dot": -0.876}]
+ASSIMETRIA_SUETER top20 (dist_m, vert, co, espelho_esq)
+ ASYM 26.0 mm 898 (-0.292, 0.003, 1.47) (0.285, -0.004, 1.494)
+ ASYM 24.0 mm 324 (-0.183, -0.023, 1.282) (0.185, -0.018, 1.305)
+ ASYM 23.5 mm 379 (-0.149, -0.122, 1.397) (0.159, -0.114, 1.377)
+ ASYM 23.2 mm 323 (-0.184, -0.005, 1.28) (0.187, -0.001, 1.303)
+ ASYM 21.1 mm 908 (-0.206, -0.083, 1.486) (0.194, -0.09, 1.47)
+ ASYM 20.9 mm 944 (-0.294, -0.076, 1.433) (0.311, -0.071, 1.421)
+ ASYM 20.6 mm 322 (-0.183, 0.013, 1.282) (0.187, 0.018, 1.302)
+ ASYM 20.2 mm 940 (-0.305, -0.036, 1.466) (0.323, -0.029, 1.459)
+ ASYM 19.8 mm 939 (-0.301, -0.015, 1.477) (0.291, -0.031, 1.484)
+ ASYM 19.6 mm 896 (-0.256, 0.06, 1.454) (0.243, 0.075, 1.453)
+ ASYM 19.5 mm 930 (-0.211, -0.04, 1.415) (0.206, -0.053, 1.401)
+ ASYM 19.0 mm 945 (-0.278, -0.08, 1.429) (0.278, -0.072, 1.446)
+ ASYM 18.9 mm 494 (-0.187, -0.069, 1.524) (0.199, -0.075, 1.51)
+ ASYM 18.8 mm 962 (-0.338, -0.042, 1.444) (0.35, -0.028, 1.44)
+ ASYM 18.7 mm 938 (-0.295, 0.007, 1.483) (0.285, -0.004, 1.494)
+ ASYM 18.6 mm 925 (-0.254, -0.083, 1.443) (0.239, -0.077, 1.434)
+ ASYM 18.4 mm 964 (-0.327, -0.066, 1.428) (0.311, -0.071, 1.421)
+ ASYM 18.2 mm 991 (-0.306, 0.043, 1.351) (0.294, 0.055, 1.357)
+ ASYM 18.2 mm 1007 (-0.393, -0.052, 1.314) (0.384, -0.041, 1.302)
+ ASYM 18.2 mm 924 (-0.267, -0.08, 1.435) (0.278, -0.072, 1.446)
+ASSIMETRIA_RAIZ_MANGA_DIREITA n 175 mediana_mm 10.34 max_mm 26.0
+SPIKES_SUETER top15
+ SPIKE 52.0 mm vert 930 (-0.211, -0.04, 1.415)
+ SPIKE 33.6 mm vert 910 (-0.212, -0.034, 1.53)
+ SPIKE 33.1 mm vert 931 (-0.229, 0.052, 1.489)
+ SPIKE 32.8 mm vert 898 (-0.292, 0.003, 1.47)
+ SPIKE 32.6 mm vert 899 (-0.288, -0.046, 1.46)
+ SPIKE 26.9 mm vert 897 (-0.276, 0.038, 1.466)
+ SPIKE 26.6 mm vert 951 (-0.239, 0.068, 1.441)
+ SPIKE 21.6 mm vert 353 (0.189, 0.074, 1.397)
+ SPIKE 21.3 mm vert 950 (-0.224, -0.016, 1.39)
+ SPIKE 20.5 mm vert 324 (-0.183, -0.023, 1.282)
+ SPIKE 20.1 mm vert 795 (0.305, -0.05, 1.357)
+ SPIKE 20.0 mm vert 374 (-0.238, -0.061, 1.393)
+ SPIKE 19.7 mm vert 977 (-0.346, 0.025, 1.442)
+ SPIKE 19.6 mm vert 978 (-0.347, 0.014, 1.447)
+ SPIKE 19.4 mm vert 375 (-0.231, -0.07, 1.398)
+SHRINKWRAP wrap_method ['NEAREST_SURFACEPOINT', 'PROJECT', 'NEAREST_VERTEX', 'TARGET_PROJECT']
+SHRINKWRAP wrap_mode ['ON_SURFACE', 'INSIDE', 'OUTSIDE', 'OUTSIDE_SURFACE', 'ABOVE_SURFACE']
+SHRINKWRAP props ['name', 'show_viewport', 'show_render', 'show_in_editmode', 'show_on_cage', 'show_expanded', 'is_active', 'use_pin_to_last', 'use_apply_on_spline', 'wrap_method', 'wrap_mode', 'cull_face', 'target', 'auxiliary_target', 'vertex_group', 'offset', 'project_limit', 'use_project_x', 'use_project_y', 'use_project_z', 'subsurf_levels', 'use_negative_direction', 'use_positive_direction', 'use_invert_cull', 'invert_vertex_group']
+CLOTH settings props ['goal_min', 'goal_max', 'goal_default', 'goal_spring', 'goal_friction', 'internal_friction', 'collider_friction', 'density_target', 'density_strength', 'mass', 'vertex_group_mass', 'gravity', 'air_damping', 'pin_stiffness', 'quality', 'time_scale', 'vertex_group_shrink', 'shrink_min', 'shrink_max', 'voxel_cell_size', 'tension_damping', 'compression_damping', 'shear_damping', 'tension_stiffness', 'tension_stiffness_max', 'compression_stiffness', 'compression_stiffness_max', 'shear_stiffness', 'shear_stiffness_max', 'sewing_force_max', 'vertex_group_structural_stiffness', 'vertex_group_shear_stiffness', 'bending_stiffness', 'bending_stiffness_max', 'bending_damping', 'use_sewing_springs', 'vertex_group_bending', 'rest_shape_key', 'use_dynamic_mesh', 'bending_model', 'use_internal_springs', 'internal_spring_normal_check', 'internal_spring_max_length', 'internal_spring_max_diversion', 'internal_tension_stiffness', 'internal_tension_stiffness_max', 'internal_compression_stiffness', 'internal_compression_stiffness_max', 'vertex_group_intern', 'use_pressure', 'use_pressure_volume', 'uniform_pressure_force', 'target_volume', 'pressure_factor', 'fluid_density', 'vertex_group_pressure']
+CLOTH collision props ['use_collision', 'distance_min', 'friction', 'damping', 'collision_quality', 'impulse_clamp', 'use_self_collision', 'self_distance_min', 'self_friction', 'collection', 'vertex_group_self_collisions', 'vertex_group_object_collisions', 'self_impulse_clamp']
+COLLISION props ['use', 'damping_factor', 'damping_random', 'friction_factor', 'friction_random', 'permeability', 'use_particle_kill', 'stickiness', 'thickness_inner', 'thickness_outer', 'damping', 'absorption', 'cloth_friction', 'use_culling', 'use_normal']
+CANDIDATO base_reordenado neutra sueter {"verts": 2192, "min_mm": -7.96, "mediana_mm": 17.28, "dentro": 15, "overlaps": 1163}
+CANDIDATO base_reordenado neutra calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+CANDIDATO base_reordenado braco_elevado_v71 sueter {"verts": 2192, "min_mm": -23.94, "mediana_mm": 16.69, "dentro": 177, "overlaps": 5640}
+CANDIDATO base_reordenado braco_elevado_v71 calca {"verts": 2780, "min_mm": -20.62, "mediana_mm": 20.44, "dentro": 45, "overlaps": 2250}
+CANDIDATO base_reordenado braco_elevado_real sueter {"verts": 2192, "min_mm": -20.6, "mediana_mm": 16.97, "dentro": 27, "overlaps": 1420}
+CANDIDATO base_reordenado braco_elevado_real calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+CANDIDATO base_reordenado cotovelo sueter {"verts": 2192, "min_mm": -27.97, "mediana_mm": 18.47, "dentro": 104, "overlaps": 3335}
+CANDIDATO base_reordenado cotovelo calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+CANDIDATO base_reordenado agachamento sueter {"verts": 2192, "min_mm": -10.37, "mediana_mm": 16.37, "dentro": 25, "overlaps": 1301}
+CANDIDATO base_reordenado agachamento calca {"verts": 2780, "min_mm": -22.12, "mediana_mm": 20.49, "dentro": 186, "overlaps": 3241}
+CANDIDATO shrink4 neutra sueter {"verts": 2192, "min_mm": -13.44, "mediana_mm": 4.51, "dentro": 5, "overlaps": 4537}
+CANDIDATO shrink4 neutra calca {"verts": 2780, "min_mm": -11.48, "mediana_mm": 5.56, "dentro": 4, "overlaps": 2259}
+CANDIDATO shrink4 braco_elevado_v71 sueter {"verts": 2192, "min_mm": -33.14, "mediana_mm": 3.99, "dentro": 10, "overlaps": 9875}
+CANDIDATO shrink4 braco_elevado_v71 calca {"verts": 2780, "min_mm": -11.48, "mediana_mm": 4.25, "dentro": 4, "overlaps": 4792}
+CANDIDATO shrink4 braco_elevado_real sueter {"verts": 2192, "min_mm": -15.22, "mediana_mm": 4.52, "dentro": 1, "overlaps": 4675}
+CANDIDATO shrink4 braco_elevado_real calca {"verts": 2780, "min_mm": -11.48, "mediana_mm": 5.56, "dentro": 4, "overlaps": 2259}
+CANDIDATO shrink4 cotovelo sueter {"verts": 2192, "min_mm": -7.12, "mediana_mm": 4.44, "dentro": 5, "overlaps": 7019}
+CANDIDATO shrink4 cotovelo calca {"verts": 2780, "min_mm": -11.48, "mediana_mm": 5.56, "dentro": 4, "overlaps": 2259}
+CANDIDATO shrink4 agachamento sueter {"verts": 2192, "min_mm": -6.42, "mediana_mm": 4.39, "dentro": 4, "overlaps": 5298}
+CANDIDATO shrink4 agachamento calca {"verts": 2780, "min_mm": -6.5, "mediana_mm": 3.87, "dentro": 6, "overlaps": 5544}
+CANDIDATO subdiv_shrink4 neutra sueter {"verts": 8508, "min_mm": -22.64, "mediana_mm": 4.66, "dentro": 13, "overlaps": 1908}
+CANDIDATO subdiv_shrink4 neutra calca {"verts": 10842, "min_mm": -79.37, "mediana_mm": 4.61, "dentro": 11, "overlaps": 619}
+CANDIDATO subdiv_shrink4 braco_elevado_v71 sueter {"verts": 8508, "min_mm": -111.2, "mediana_mm": 4.08, "dentro": 38, "overlaps": 8321}
+CANDIDATO subdiv_shrink4 braco_elevado_v71 calca {"verts": 10842, "min_mm": -48.27, "mediana_mm": 4.04, "dentro": 12, "overlaps": 3219}
+CANDIDATO subdiv_shrink4 braco_elevado_real sueter {"verts": 8508, "min_mm": -62.58, "mediana_mm": 4.63, "dentro": 5, "overlaps": 1564}
+CANDIDATO subdiv_shrink4 braco_elevado_real calca {"verts": 10842, "min_mm": -79.37, "mediana_mm": 4.61, "dentro": 11, "overlaps": 500}
+CANDIDATO subdiv_shrink4 cotovelo sueter {"verts": 8508, "min_mm": -42.38, "mediana_mm": 4.56, "dentro": 15, "overlaps": 4897}
+CANDIDATO subdiv_shrink4 cotovelo calca {"verts": 10842, "min_mm": -79.37, "mediana_mm": 4.61, "dentro": 11, "overlaps": 500}
+CANDIDATO subdiv_shrink4 agachamento sueter {"verts": 8508, "min_mm": -17.19, "mediana_mm": 4.82, "dentro": 11, "overlaps": 2760}
+CANDIDATO subdiv_shrink4 agachamento calca {"verts": 10842, "min_mm": -23.82, "mediana_mm": 3.96, "dentro": 18, "overlaps": 1052}
+CANDIDATO subdiv_shrink6 neutra sueter {"verts": 8508, "min_mm": -23.79, "mediana_mm": 6.64, "dentro": 7, "overlaps": 1490}
+CANDIDATO subdiv_shrink6 neutra calca {"verts": 10842, "min_mm": -61.85, "mediana_mm": 7.15, "dentro": 9, "overlaps": 229}
+CANDIDATO subdiv_shrink6 braco_elevado_v71 sueter {"verts": 8508, "min_mm": -39.35, "mediana_mm": 5.55, "dentro": 66, "overlaps": 6766}
+CANDIDATO subdiv_shrink6 braco_elevado_v71 calca {"verts": 10842, "min_mm": -31.18, "mediana_mm": 6.0, "dentro": 9, "overlaps": 2916}
+CANDIDATO subdiv_shrink6 braco_elevado_real sueter {"verts": 8508, "min_mm": -57.01, "mediana_mm": 6.59, "dentro": 4, "overlaps": 1272}
+CANDIDATO subdiv_shrink6 braco_elevado_real calca {"verts": 10842, "min_mm": -61.85, "mediana_mm": 7.15, "dentro": 9, "overlaps": 229}
+CANDIDATO subdiv_shrink6 cotovelo sueter {"verts": 8508, "min_mm": -47.9, "mediana_mm": 6.53, "dentro": 15, "overlaps": 4113}
+CANDIDATO subdiv_shrink6 cotovelo calca {"verts": 10842, "min_mm": -61.85, "mediana_mm": 7.15, "dentro": 9, "overlaps": 229}
+CANDIDATO subdiv_shrink6 agachamento sueter {"verts": 8508, "min_mm": -23.88, "mediana_mm": 6.78, "dentro": 11, "overlaps": 1908}
+CANDIDATO subdiv_shrink6 agachamento calca {"verts": 10842, "min_mm": -34.06, "mediana_mm": 5.65, "dentro": 17, "overlaps": 773}
+BASELINE_V71 neutra sueter {"verts": 2192, "min_mm": -7.8, "mediana_mm": 17.28, "dentro": 15, "overlaps": 1157}
+BASELINE_V71 neutra calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+BASELINE_V71 braco_elevado_v71 sueter {"verts": 2192, "min_mm": -23.49, "mediana_mm": 16.67, "dentro": 178, "overlaps": 5666}
+BASELINE_V71 braco_elevado_v71 calca {"verts": 2780, "min_mm": -20.62, "mediana_mm": 20.44, "dentro": 45, "overlaps": 2250}
+BASELINE_V71 braco_elevado_real sueter {"verts": 2192, "min_mm": -20.6, "mediana_mm": 17.01, "dentro": 28, "overlaps": 1424}
+BASELINE_V71 braco_elevado_real calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+BASELINE_V71 cotovelo sueter {"verts": 2192, "min_mm": -27.81, "mediana_mm": 18.46, "dentro": 103, "overlaps": 3181}
+BASELINE_V71 cotovelo calca {"verts": 2780, "min_mm": 7.69, "mediana_mm": 20.64, "dentro": 0, "overlaps": 0}
+BASELINE_V71 agachamento sueter {"verts": 2192, "min_mm": -10.15, "mediana_mm": 16.38, "dentro": 21, "overlaps": 1195}
+BASELINE_V71 agachamento calca {"verts": 2780, "min_mm": -21.76, "mediana_mm": 20.46, "dentro": 184, "overlaps": 3197}
+ZONA_DENTRO neutra sueter n 15 centroide (-0.166, 0.003, 1.302) bbox_x -0.206 -0.149 bbox_z 1.245 1.372
+ZONA_DENTRO braco_elevado_v71 sueter n 178 centroide (0.009, -0.02, 1.256) bbox_x -0.177 0.172 bbox_z 0.975 1.439
+ZONA_DENTRO braco_elevado_v71 calca n 45 centroide (0.006, -0.099, 0.997) bbox_x -0.17 0.17 bbox_z 0.819 1.111
+ZONA_DENTRO braco_elevado_real sueter n 28 centroide (-0.063, 0.006, 1.546) bbox_x -0.256 0.139 bbox_z 1.511 1.562
+ZONA_DENTRO cotovelo sueter n 103 centroide (-0.072, -0.069, 1.32) bbox_x -0.369 0.369 bbox_z 1.245 1.424
+ZONA_DENTRO agachamento sueter n 21 centroide (-0.164, -0.051, 1.077) bbox_x -0.203 -0.141 bbox_z 0.988 1.189
+ZONA_DENTRO agachamento calca n 184 centroide (-0.001, -0.253, 0.509) bbox_x -0.217 0.217 bbox_z 0.271 0.809
+PROBE_OK
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
