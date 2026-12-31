@@ -115,3 +115,18 @@ Smart Cut is a new orchestration/engineering layer inside the existing Garment F
 
 ## E. Release decision
 Fitting approval remains separate from method validation. No unintended same-part negatives, bounded stretch, resolved or rigorously explained shell intersections, connected garment topology, valid clearance, zero unintended self-intersections, multiview visual approval and verified scoped persistence are required. No production promotion or Unity export until every applicable gate passes. Preserve all successful CYCLE-0006 corrections and do not weaken thresholds to obtain a pass.
+
+## F. Remote Muse workstation — complete Brain and Unity mirror
+
+The Muse workstation already has its own copies of the project Brain and Unity project. Preserve and maintain a complete, traceable mirror there; do not treat it as an informal or disposable partial copy.
+
+1. **Inventory first:** identify the exact absolute paths, project roots, current Git remotes/branches/commits, dirty/untracked files, Unity project version, addon install path and active Blender/Mixar addon registration on the Muse workstation. Report these before syncing.
+2. **Canonical authority:** the GitHub repository and the designated canonical project source remain the authority for shared instructions and approved changes. The Muse workstation is a working mirror. Never overwrite newer local work with an older copy.
+3. **Complete mirror:** keep the full `BR_Brain` folder and the full Unity project, including `Assets`, `Packages`, `ProjectSettings`, relevant project metadata, scripts, addon sources, test fixtures and documentation. Preserve required `.meta` files and GUID relationships. Do not copy transient caches/build outputs unless the project workflow explicitly requires them.
+4. **Safe synchronization:** before any pull/copy, create a dated backup or snapshot and record source/target manifests (relative path, size, SHA-256 where practical). Compare both directions. Never use blind mirror flags that delete destination-only files. Resolve conflicts explicitly and retain a conflict report.
+5. **Bidirectional discipline:** changes made on the Muse workstation must be committed/published to the designated repository or returned as a reviewable patch with hashes and evidence. Changes from the canonical source must then be pulled into the Muse mirror. No silent divergence.
+6. **Unity integrity:** after sync, verify project version and package manifest/lock consistency, preserve asset GUIDs, confirm the project opens, and inspect Unity Console for new errors. Do not regenerate or replace project settings as a shortcut.
+7. **Addon integrity:** verify the canonical Garment Forge addon files and installed addon copy against hashes. Do not create a second addon or overwrite an active install without a backup, registration check and explicit operation gate.
+8. **Acceptance receipt:** report exact roots, branch/commit on each side, sync direction, changed/new/conflicting files, backup location, manifest hashes, Unity open/console result and addon registration result. If any root cannot be verified, mark HOLD and ask for the exact path; never guess it.
+9. **Scope:** this mirror-maintenance requirement does not authorize production promotion, global Mixar save, modification of protected body/wireframe objects, or Unity export. CYCLE-0007 implementation remains isolated until its separate gates pass.
+
