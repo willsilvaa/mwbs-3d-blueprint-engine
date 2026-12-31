@@ -1,0 +1,4 @@
+{
+ "err": null,
+ "txt": "{\"message\": \"OK. output: LIVE_SOLIDIFY GF_homem_roupa_sueter.006 0.0035000001080334187 0.0 False True\\nLIVE_SOLIDIFY GF_homem_roupa_calca.006 0.0035000001080334187 0.0 False True\\nLIVE_SCENE_NAME CYCLE0007_TESTCOPY_v72 149\\nLIVE_GUIDE ['BODY_WIREFRAME_GUIDE.004']\\n\", \"effects\": {\"created_objects\": [], \"modified_objects\": [], \"deleted_objects\": [], \"material_only\": false}, \"success\": true}"
+}

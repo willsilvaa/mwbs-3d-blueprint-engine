@@ -1,0 +1,218 @@
+{
+ "cycle0007-antes-01-repouso-frontal.jpg": {
+  "b64_file": "cycle0007-antes-01-repouso-frontal.jpg.b64",
+  "bytes": 17637,
+  "bytes_original_render": 16939,
+  "pose": "repouso",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "afcc0043c7c4177fdffeba8c6018876670218e1021fbeb835bae96ce36b09798",
+  "sha256_original_render": "838fac5a59674bb3554be964a0efe29bf71da172928a5002f9ab2b503fb8c940"
+ },
+ "cycle0007-antes-02-braco-elevado-frontal.jpg": {
+  "b64_file": "cycle0007-antes-02-braco-elevado-frontal.jpg.b64",
+  "bytes": 15461,
+  "bytes_original_render": 15066,
+  "pose": "braco_elevado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "c9ff5d71b073deb60914789a30fffdcba0f2e493db275431d1f995e92378ab27",
+  "sha256_original_render": "6b51c6bc27381415a516d4010dc49850c19c5d7f2716cbdc99b8dccff85ec95c"
+ },
+ "cycle0007-antes-03-cotovelo-frontal.jpg": {
+  "b64_file": "cycle0007-antes-03-cotovelo-frontal.jpg.b64",
+  "bytes": 17661,
+  "bytes_original_render": 16969,
+  "pose": "cotovelo_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "96cae06f68ee4083ef9708c0f4da83d258bcab35ea553c2d9ae3d28295529075",
+  "sha256_original_render": "8944327b1a507c041c44aa494c0646bbe9d03caa06190889e42d0b49aaf8f3f0"
+ },
+ "cycle0007-antes-04-braco-abaixado-frontal.jpg": {
+  "b64_file": "cycle0007-antes-04-braco-abaixado-frontal.jpg.b64",
+  "bytes": 16944,
+  "bytes_original_render": 16367,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "f391c12160eb7afbf06e046a9f0fc895db97628a6e19db549a0fd3c74b3afaa7",
+  "sha256_original_render": "27f1a92b50c9feba8ee7dce99ecfaaef989641abddf016b5ee8b1c1e977c55cb"
+ },
+ "cycle0007-antes-05-joelho-lateral.jpg": {
+  "b64_file": "cycle0007-antes-05-joelho-lateral.jpg.b64",
+  "bytes": 12759,
+  "bytes_original_render": 12779,
+  "pose": "joelho_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "caeb9d9cdedceace2d242e111d47ba93b8f28c9e79cae0bbca80af2012b6762b",
+  "sha256_original_render": "3947f6b3169badd4971fa8e2d04ae458d87824b7843743c3987ffafc685b5c3d"
+ },
+ "cycle0007-antes-06-agachamento-lateral.jpg": {
+  "b64_file": "cycle0007-antes-06-agachamento-lateral.jpg.b64",
+  "bytes": 11903,
+  "bytes_original_render": 12071,
+  "pose": "agachamento",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "0ae90987fd396d86725e9b5f52bab0135f199c479fda08d39a931d4d58ab8d11",
+  "sha256_original_render": "28c011c404b71e1eacf7855617c4b4cdecdd38dc6043dd2773f25107bbe08693"
+ },
+ "cycle0007-antes-close-abaixado-cava-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-abaixado-cava-wireframe.jpg.b64",
+  "bytes": 78950,
+  "bytes_original_render": 70717,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "43aaec2cad647d7c4dda909ad31f11b7ca3c1a0a6d3fdb14956430fac258f967",
+  "sha256_original_render": "960a475aa4ba3c99020a0c75bc40bbc29a7179db52fefda52b75b0bdecc80a43"
+ },
+ "cycle0007-antes-close-axila-abaixado-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-axila-abaixado-wireframe.jpg.b64",
+  "bytes": 94160,
+  "bytes_original_render": 84482,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "5145d2157fac406df55c215bca04bc7a8213748fa9698344a898a836e07e8028",
+  "sha256_original_render": "ac0801ae272412d24c099fd21c5f24e0e0dc0b8789a73939804896495d7344a6"
+ },
+ "cycle0007-antes-close-cotovelo-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-cotovelo-wireframe.jpg.b64",
+  "bytes": 48211,
+  "bytes_original_render": 43901,
+  "pose": "cotovelo_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "dda9c98caa1b30f6b5e81fac4e51225b3ebc8eea23286acc12f4637e2ae98b6a",
+  "sha256_original_render": "c151bb676236833e7c2420cd14b94495d5ec03d01a84218020fe22361d58d37d"
+ },
+ "cycle0007-antes-close-gancho-agachamento-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-gancho-agachamento-wireframe.jpg.b64",
+  "bytes": 40143,
+  "bytes_original_render": 36207,
+  "pose": "agachamento",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "ffd4c85d3f70a80de42228302e746a94e22d2b43661e094bd9e2ae9d11e67d11",
+  "sha256_original_render": "a5950bb6e6975a1007bde11272706b89c25c15bdb3ce44d127bd43fceed955c3"
+ },
+ "cycle0007-antes-close-joelho-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-joelho-wireframe.jpg.b64",
+  "bytes": 29270,
+  "bytes_original_render": 27415,
+  "pose": "joelho_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "502b8bf2b13e98affa3fdf8e99d0233a7bc89104b6d086cca03918ea525a2a7e",
+  "sha256_original_render": "b3f16b092d6049484621558b21c8a9f8b4df80edded3028620e5816b1cc0c658"
+ },
+ "cycle0007-antes-close-ombro-cava-elevado-wireframe.jpg": {
+  "b64_file": "cycle0007-antes-close-ombro-cava-elevado-wireframe.jpg.b64",
+  "bytes": 73751,
+  "bytes_original_render": 65729,
+  "pose": "braco_elevado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "8e3c790eddbe5f8886a1f34544da37af30c4c31649c864d09d49e16bc4ecbdc3",
+  "sha256_original_render": "bb93234a58e827d3a7c957e8b3bd2e6a208f0ff8f14cbe0f194a83494e8e0ec2"
+ },
+ "cycle0007-depois-01-repouso-frontal.jpg": {
+  "b64_file": "cycle0007-depois-01-repouso-frontal.jpg.b64",
+  "bytes": 16748,
+  "bytes_original_render": 16147,
+  "pose": "repouso",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "0c90c17706f77109e2a679ffd9f269eae7572d09bb44ae95b2dc67ada59ba316",
+  "sha256_original_render": "930d7f223e5625277903335cec81cc9e469c9795829c48d954ad6d38ecdfc319"
+ },
+ "cycle0007-depois-02-braco-elevado-frontal.jpg": {
+  "b64_file": "cycle0007-depois-02-braco-elevado-frontal.jpg.b64",
+  "bytes": 15229,
+  "bytes_original_render": 14857,
+  "pose": "braco_elevado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "43ec535db2eaf6f1d6074456ca384402aca15f03f6d5b8e834d04bcfe1b4898a",
+  "sha256_original_render": "36e82b0febd5b525e5f8a1178624caa7b9e70bada454f456f367ca4f50b82eae"
+ },
+ "cycle0007-depois-03-cotovelo-frontal.jpg": {
+  "b64_file": "cycle0007-depois-03-cotovelo-frontal.jpg.b64",
+  "bytes": 16352,
+  "bytes_original_render": 15829,
+  "pose": "cotovelo_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "cd062d502debc0926837cd6584211c60ab39a4ef40920f009b3de887096f5c18",
+  "sha256_original_render": "6aa3a43079f2261a8fa3fa7b93451245921b37526afa2683dd0cd4dee0bd00dd"
+ },
+ "cycle0007-depois-04-braco-abaixado-frontal.jpg": {
+  "b64_file": "cycle0007-depois-04-braco-abaixado-frontal.jpg.b64",
+  "bytes": 15773,
+  "bytes_original_render": 15347,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "17b4636cafda634ab2754bb47b702dd2377d2e4747fd1659f204f6124d47f4f5",
+  "sha256_original_render": "c407c3f7c420a4840c5f7b712790465bc3f3becb0c826a0fffcc34ebb4cf7f6f"
+ },
+ "cycle0007-depois-05-joelho-lateral.jpg": {
+  "b64_file": "cycle0007-depois-05-joelho-lateral.jpg.b64",
+  "bytes": 12663,
+  "bytes_original_render": 12683,
+  "pose": "joelho_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "f1f9da79438e63f06e65d4fdef5bb7ab9f15b6853f4c53e81de709d6b8a9d959",
+  "sha256_original_render": "ab7f2ec40e85bab9e0d4e7bdc6e23b1e833b2a54ee9b75fb70c1a1ea2169a018"
+ },
+ "cycle0007-depois-06-agachamento-lateral.jpg": {
+  "b64_file": "cycle0007-depois-06-agachamento-lateral.jpg.b64",
+  "bytes": 11824,
+  "bytes_original_render": 12013,
+  "pose": "agachamento",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "f091aa4ff91f7b71d35cd2e22b25f125738f7d26eb717cd3acb8d9ad06d60d35",
+  "sha256_original_render": "19d426737bca6fb0da6298434219a70da419fed8da6f1efe81a3d5f6c5c1f3bb"
+ },
+ "cycle0007-depois-close-abaixado-cava-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-abaixado-cava-wireframe.jpg.b64",
+  "bytes": 79002,
+  "bytes_original_render": 70805,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "53e86555c5b821dcad503b1d27ecbb69bf96f2a532801289a1b525959b433ff7",
+  "sha256_original_render": "06fa451d4f431386c3b1fea194b52a7393922dc82fa82dcee41378a623c342bf"
+ },
+ "cycle0007-depois-close-axila-abaixado-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-axila-abaixado-wireframe.jpg.b64",
+  "bytes": 94300,
+  "bytes_original_render": 84598,
+  "pose": "braco_abaixado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "f92574a0d9bbc2155970211407934bc87a130bb8f5a75f4cf9d4f9fce2a9dd0e",
+  "sha256_original_render": "1ce9d840a0e629d599f0d8ada5fcf9182a66419a824790fe4df0c3930615bd0c"
+ },
+ "cycle0007-depois-close-cotovelo-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-cotovelo-wireframe.jpg.b64",
+  "bytes": 48106,
+  "bytes_original_render": 43738,
+  "pose": "cotovelo_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "a890710eeb99de120d6cce04866e9fcc49e6a2e9e36b26cbc0db9839ba0848ce",
+  "sha256_original_render": "18a595924eadaf66759825669b0a3c0f68f5bea0dbf0edcde109f5959bb44077"
+ },
+ "cycle0007-depois-close-gancho-agachamento-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-gancho-agachamento-wireframe.jpg.b64",
+  "bytes": 39560,
+  "bytes_original_render": 35693,
+  "pose": "agachamento",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "fe03fb414f325064068875c8dbe68735d1dfe0704d457e656b99cb4fbaa62db1",
+  "sha256_original_render": "c9c0b686ca09c2e83f2e541536f8676b4d8ca2f1a217c7e118e824071113d4f0"
+ },
+ "cycle0007-depois-close-joelho-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-joelho-wireframe.jpg.b64",
+  "bytes": 29210,
+  "bytes_original_render": 27359,
+  "pose": "joelho_flexionado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "6e1eafb07bd617e8430a5a672c711377bf0f0134cc5547ffd35bafce2ad63fcd",
+  "sha256_original_render": "393708352c4c5a636bedbcf57d2bdcbf243eef034738d2c9b1a98b578f403335"
+ },
+ "cycle0007-depois-close-ombro-cava-elevado-wireframe.jpg": {
+  "b64_file": "cycle0007-depois-close-ombro-cava-elevado-wireframe.jpg.b64",
+  "bytes": 73610,
+  "bytes_original_render": 65628,
+  "pose": "braco_elevado",
+  "sanitizado": "comentario JPEG do Mixar com caminho pessoal removido por re-encode q92; pixels preservados",
+  "sha256": "d5dff93e86f5245f69eb4fd68dba49c3400ebccb860bed49fd3ef34b9dacfe4d",
+  "sha256_original_render": "af91fc4186577aaa6f93888b2aecca36d5f406ff3406e56e2b3ae5f5d6dbd787"
+ }
+}

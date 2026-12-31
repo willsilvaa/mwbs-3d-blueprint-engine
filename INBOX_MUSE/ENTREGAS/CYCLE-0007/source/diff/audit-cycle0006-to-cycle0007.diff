@@ -1,0 +1,507 @@
+--- blueprint-cycle0006/staging/INBOX_MUSE/ENTREGAS/CYCLE-0006/source/audit/cycle0006_audit.py	2026-12-31 12:38:02.081372074 +0000
++++ blueprint-cycle0007/staging/INBOX_MUSE/ENTREGAS/CYCLE-0007/source/audit/cycle0007_audit.py	2026-12-31 16:05:03.221490446 +0000
+@@ -1,28 +1,25 @@
+-"""CYCLE-0006 localized correction+audit (Mixar headless, custo zero).
+-Order commit d685c95, audit CYCLE-0005 8262da8. Works ONLY on disposable
+-copy homem-human-v72-blueprint-fit_CYCLE0006_TESTCOPY.blend made from the
+-original v72 (SHA asserted before/after); production untouched, no
+-promotion. Stage 1 reproduces the CYCLE-0005 corrections exactly on the
+-copy and measures/renders that state as ANTES (the audited defect state:
+-sweater lowered-arm 23 negatives min -1.306mm stretch 2.789x; pants squat
+-gusset 5 same-part min -2.849mm; pants knee 6 stretch outliers max
+-3.091x; solidified shell 2952 BVH pairs). Stage 2 = CYCLE-0006 localized
+-corrections only where measured: masked incremental shape-key correction
+-(delta only on measured defect vertices + neighbor ring, projection to the
+-real body surface via analytic Jacobian, capped delta, baseline disp
+-outside the mask untouched), with a score guard that reverts any attempt
+-worse than baseline (global re-solve and strong weight smoothing were
+-measured worse and rejected, declared in the JSON). No global
+-inflation, scanner/gates not weakened, intentional openings preserved
+-(not welded). Solidify reported at full float precision (repr) to resolve
+-the generic-details rounding 0.0035m -> 0.004m. Shell BVH pairs classified
+-per region/pose/part by signed vertex depth: genuine deep / genuine
+-shallow fold-contact / adjacent-contact with no shell vertex inside.
+-Before/after same camera/pose/light/material: full-body 6 poses +
+-wireframe closes (ombro-cava/cotovelo/gancho/joelho/abaixado-cava/axila).
+-READY_FOR_AUDIT is delivery only; fitting HOLD unless every gate passes.
+-Run: mixar -b --python cycle0006_audit.py -- <run_id>
+-Layout: cycle0006/cycle0006_audit.py + scanner/ + garment-forge-validation/
++"""CYCLE-0007 correction+audit (Mixar headless, custo zero).
++Order: OUTBOX_CHATGPT/ORDENS/CYCLE-0007/CORRECTION-ORDER.md (commits
++47c6e3a + c5c595b skin-film + 63c7c3c Smart Cut + 334106e mirror policy);
++audit CYCLE-0006 6db1aed (commit auditado 209ed73). Works ONLY on
++disposable copy homem-human-v72-blueprint-fit_CYCLE0007_TESTCOPY.blend
++from original v72 (SHA asserted before/after); production/protected
++skin-film untouched (guide inventoried READ-ONLY, never mutated).
++Stage1 reproduces CYCLE-0005, stage2 reproduces CYCLE-0006 masked passes;
++that audited state (3 same-part negatives sweater lowered min -0.825mm,
++stretch 700-701 2.346x + pants 318-319 2.016x, shell BVH 2922 with 188
++deep) is measured/rendered as ANTES. Stage3 (order section C): guarded
++localized attempts only where measured - masked correction with higher
++same-part target + tighter stretch target, localized weight smoothing
++variant, and Solidify crease/clamp/even-offset/quality-normals variant
++tests on the evaluated shell (thickness 3.5mm exact + offset 0 kept;
++variant kept only if shell deep/total improve). Score guard reverts any
++attempt worse than ANTES. No global inflation/smoothing, scanner/gates
++not weakened, openings preserved. Clean wireframe closes (thinner wire,
++higher res, same camera antes/depois). READY_FOR_AUDIT is delivery only;
++fitting HOLD unless every gate passes.
++Run: mixar -b --python cycle0007_audit.py -- <run_id>
++Layout: cycle0007/cycle0007_audit.py + scanner/ + garment-forge-validation/
+ """
+ import base64, hashlib, json, math, shutil, sys
+ import numpy as np
+@@ -42,8 +39,8 @@
+ RUN_ID = sys.argv[sys.argv.index('--')+1] if '--' in sys.argv else 'run1'
+ PROJ = Path.home()/'MWBS-VIDEO-STUDIO'/'01_PROJETOS'/'TREINAMENTO_3D_RODADA_01'
+ ORIGINAL = PROJ/'homem-human-v72-blueprint-fit.blend'
+-COPY = PROJ/'homem-human-v72-blueprint-fit_CYCLE0006_TESTCOPY.blend'
+-OUT = PROJ/'cycle0006_out'; OUT.mkdir(exist_ok=True)
++COPY = PROJ/'homem-human-v72-blueprint-fit_CYCLE0007_TESTCOPY.blend'
++OUT = PROJ/'cycle0007_out'; OUT.mkdir(exist_ok=True)
+ POSES = {
+  'repouso': {'upperarm_L':(0,0,-22),'upperarm_R':(0,0,22),'lowerarm_L':(8,0,0),'lowerarm_R':(8,0,0)},
+  'braco_elevado': {'upperarm_L':(0,0,80),'upperarm_R':(0,0,-80),'lowerarm_L':(8,0,0),'lowerarm_R':(8,0,0)},
+@@ -247,6 +244,58 @@
+       'delta_folga_se_4mm_mm':round(clearance_from_signed(0,4.0,0.0)-clearance_from_signed(0,3.5,0.0),4)}
+     hashes_before={o.name:mesh_hash(o) for o in [body]+[g for g,_ in garments]}
+     report['mesh_hash_antes_correcao']=hashes_before
++    # ---- B1 read-only discovery: protected skin-film guide (never mutated) ----
++    def guide_discovery():
++        g=bpy.data.objects.get('BODY_WIREFRAME_GUIDE')
++        if g is None: return {'presente':False,'nota':'BODY_WIREFRAME_GUIDE ausente neste arquivo'}
++        info={'presente':True,'objeto':g.name,'tipo':g.type,'datablock':g.data.name if hasattr(g.data,'name') else None,
++          'hide_select':bool(g.hide_select),'hide_viewport':bool(g.hide_viewport),'hide_render':bool(g.hide_render),
++          'display_type':g.display_type,'show_wire':bool(g.show_wire),'show_all_edges':bool(getattr(g,'show_all_edges',False)),
++          'location':[round(x,5) for x in g.location],'scale':[round(x,5) for x in g.scale],
++          'rotation_euler':[round(x,5) for x in g.rotation_euler],
++          'modifiers':[{'name':m.name,'type':m.type} for m in g.modifiers],
++          'custom_properties':{k:str(g[k])[:200] for k in g.keys()},
++          'parent':g.parent.name if g.parent else None,
++          'collections':[c.name for c in g.users_collection]}
++        if g.type=='MESH':
++            me=g.data
++            info.update({'vertices':len(me.vertices),'edges':len(me.edges),'faces':len(me.polygons),
++              'shape_keys':[k.name for k in me.shape_keys.key_blocks] if me.shape_keys else [],
++              'vertex_groups':[vg.name for vg in g.vertex_groups],
++              'materials':[m.name if m else None for m in me.materials]})
++            vs=[g.matrix_world@v.co for v in me.vertices]
++            info['bbox_min_m']=[round(min(v[i] for v in vs),4) for i in range(3)]
++            info['bbox_max_m']=[round(max(v[i] for v in vs),4) for i in range(3)]
++            info['bbox_size_m']=[round(info['bbox_max_m'][i]-info['bbox_min_m'][i],4) for i in range(3)]
++            h=hashlib.sha256()
++            for v in me.vertices: h.update(('%.6f,%.6f,%.6f;'%tuple(v.co)).encode())
++            info['mesh_verts_sha256']=h.hexdigest()
++            # sampled signed distance guide verts -> body surface (rest, armature only)
++            saved={m.name:m.show_viewport for m in body.modifiers}
++            for m in body.modifiers:
++                if m.type!='ARMATURE': m.show_viewport=False
++            bpy.context.view_layer.update()
++            dg=bpy.context.evaluated_depsgraph_get(); ev=body.evaluated_get(dg); bm=ev.to_mesh()
++            bvh=BVHTree.FromPolygons([tuple(v.co) for v in bm.vertices],[tuple(p.vertices) for p in bm.polygons])
++            ev.to_mesh_clear()
++            for m in body.modifiers: m.show_viewport=saved[m.name]
++            bpy.context.view_layer.update()
++            step=max(1,len(vs)//3000); dists=[]
++            for v in vs[::step]:
++                loc,nrm,_fi,dist=bvh.find_nearest(v)
++                if loc is not None: dists.append(float((v-loc).dot(nrm))*1000.0)
++            dists.sort()
++            if dists:
++                info['distancia_assinada_amostrada_ao_corpo_mm']={'amostras':len(dists),'passo':step,
++                  'min':round(dists[0],3),'p5':round(dists[len(dists)//20],3),
++                  'mediana':round(dists[len(dists)//2],3),'p95':round(dists[19*len(dists)//20],3),
++                  'max':round(dists[-1],3),
++                  'nota':'distancia do filme a superficie do corpo em repouso; filme sobre a pele deve ficar ~0mm; valores grandes = filme nao coincide com este corpo/pose'}
++        return info
++    report['skin_film_guide_descoberta_readonly']=guide_discovery()
++    report['corpo_baseline']={'objeto':body.name,'vertices':len(body.data.vertices),'faces':len(body.data.polygons),
++      'edges':len(body.data.edges),'mesh_hash':hashes_before[body.name],
++      'nota':'baseline preservado; corpo nao reparado neste ciclo (ordem B6.5.3)'}
+     bverts=[v.co for v in body.data.vertices]
+     bbox_min=[min(v[i] for v in bverts) for i in range(3)]
+     bbox_max=[max(v[i] for v in bverts) for i in range(3)]
+@@ -472,7 +521,7 @@
+                   'classificacao_base':base_class,
+                   'sem_correspondencia_total':sum(no_corr.values()),'stretch':stretch,
+                   'negativos_individuais':sorted(individual_negatives,key=lambda x:x['folga_interna_mm'])}
+-                print('CYCLE0006_POSE',pose_name,obj.name,'min',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('min_mm'),
++                print('CYCLE0007_POSE',pose_name,obj.name,'min',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('min_mm'),
+                       'mediana',pr['pecas'][obj.name]['geral_folga_interna_conhecida'].get('mediana_mm'),
+                       'neg',pr['pecas'][obj.name]['negativos_vertices'],'bvh',len(base_pairs),len(shell_pairs),
+                       'stretch_max',stretch['max_ratio'],flush=True)
+@@ -488,14 +537,14 @@
+         world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+         bg=world.node_tree.nodes.get('Background')
+         if bg: bg.inputs[0].default_value=(0.62,0.64,0.67,1); bg.inputs[1].default_value=0.6
+-        if 'AUDIT6_sun' not in bpy.data.objects:
+-            sd=bpy.data.lights.new('AUDIT6_sun','SUN'); sd.energy=3.0
+-            sun=bpy.data.objects.new('AUDIT6_sun',sd); sc.collection.objects.link(sun)
++        if 'AUDIT7_sun' not in bpy.data.objects:
++            sd=bpy.data.lights.new('AUDIT7_sun','SUN'); sd.energy=3.0
++            sun=bpy.data.objects.new('AUDIT7_sun',sd); sc.collection.objects.link(sun)
+             sun.rotation_euler=(math.radians(50),0,math.radians(-30))
+-        if 'AUDIT6_cam' not in bpy.data.objects:
+-            cd=bpy.data.cameras.new('AUDIT6_cam'); cam=bpy.data.objects.new('AUDIT6_cam',cd)
++        if 'AUDIT7_cam' not in bpy.data.objects:
++            cd=bpy.data.cameras.new('AUDIT7_cam'); cam=bpy.data.objects.new('AUDIT7_cam',cd)
+             sc.collection.objects.link(cam); sc.camera=cam; cd.type='ORTHO'
+-        return bpy.data.objects['AUDIT6_cam']
++        return bpy.data.objects['AUDIT7_cam']
+     cam=setup_render()
+     def render(name,pose,center,direction,ortho,res=(480,640)):
+         set_pose(pose)
+@@ -506,14 +555,14 @@
+         path=OUT/f'{name}.jpg'; sc.render.filepath=str(path)
+         bpy.ops.render.render(write_still=True)
+         (OUT/f'{name}.jpg.b64.txt').write_text(base64.b64encode(path.read_bytes()).decode())
+-        print('CYCLE0006_RENDER',name,path.stat().st_size,flush=True)
++        print('CYCLE0007_RENDER',name,path.stat().st_size,flush=True)
+         return {'file':path.name,'bytes':path.stat().st_size,'sha256':sha256_file(path),'pose':pose}
+-    CLOSE_VIEWS=[('close-ombro-cava-elevado','braco_elevado',(0.24,0,1.45),(0.4,-1,0.15),0.6,(640,480)),
+-                 ('close-cotovelo','cotovelo_flexionado',(0.42,0,1.3),(0.4,-1,0),0.5,(640,480)),
+-                 ('close-gancho-agachamento','agachamento',(0,0,0.8),(0,-1,0.1),0.6,(640,480)),
+-                 ('close-joelho','joelho_flexionado',(0.13,0,0.55),(0.2,-1,0),0.5,(640,480)),
+-                 ('close-abaixado-cava','braco_abaixado',(0.24,0,1.25),(0.4,-1,0.1),0.65,(640,480)),
+-                 ('close-axila-abaixado','braco_abaixado',(0.20,0,1.34),(0.3,-1,0.05),0.45,(640,480))]
++    CLOSE_VIEWS=[('close-ombro-cava-elevado','braco_elevado',(0.24,0,1.45),(0.4,-1,0.15),0.6,(960,720)),
++                 ('close-cotovelo','cotovelo_flexionado',(0.42,0,1.3),(0.4,-1,0),0.5,(960,720)),
++                 ('close-gancho-agachamento','agachamento',(0,0,0.8),(0,-1,0.1),0.6,(960,720)),
++                 ('close-joelho','joelho_flexionado',(0.13,0,0.55),(0.2,-1,0),0.5,(960,720)),
++                 ('close-abaixado-cava','braco_abaixado',(0.24,0,1.25),(0.4,-1,0.1),0.65,(960,720)),
++                 ('close-axila-abaixado','braco_abaixado',(0.20,0,1.34),(0.3,-1,0.05),0.45,(960,720))]
+     POSE_VIEWS=[('01-repouso-frontal','repouso',(0,0,0.92),(0,-1,0),2.05,(480,640)),
+       ('02-braco-elevado-frontal','braco_elevado',(0,0,1.0),(0,-1,0),2.3,(480,640)),
+       ('03-cotovelo-frontal','cotovelo_flexionado',(0,0,0.92),(0,-1,0),2.05,(480,640)),
+@@ -523,18 +572,18 @@
+     def render_wireframe(name,pose,center,direction,ortho,res):
+         # temporary wireframe copies (armature+wireframe, dark emissive) over shaded originals; removed after
+         temps=[]
+-        mat=bpy.data.materials.get('AUDIT6_wire') or bpy.data.materials.new('AUDIT6_wire')
++        mat=bpy.data.materials.get('AUDIT7_wire') or bpy.data.materials.new('AUDIT7_wire')
+         mat.use_nodes=True
+         bsdf=mat.node_tree.nodes.get('Principled BSDF')
+         if bsdf:
+-            bsdf.inputs['Base Color'].default_value=(0.75,0.85,0.9,1)
++            bsdf.inputs['Base Color'].default_value=(0.05,0.08,0.12,1)
+             if 'Emission Color' in bsdf.inputs: bsdf.inputs['Emission Color'].default_value=(0.35,0.45,0.5,1)
+         for obj,_kind in garments:
+-            dup=obj.copy(); dup.data=obj.data.copy(); dup.name='AUDIT6_wire_'+obj.name
++            dup=obj.copy(); dup.data=obj.data.copy(); dup.name='AUDIT7_wire_'+obj.name
+             sc.collection.objects.link(dup); temps.append(dup)
+             for m in list(dup.modifiers):
+                 if m.type!='ARMATURE': dup.modifiers.remove(m)
+-            wm=dup.modifiers.new('AUDIT6_wireframe','WIREFRAME'); wm.thickness=0.0014; wm.use_replace=True
++            wm=dup.modifiers.new('AUDIT7_wireframe','WIREFRAME'); wm.thickness=0.0007; wm.use_replace=True
+             dup.data.materials.clear(); dup.data.materials.append(mat)
+             dup.hide_render=False
+         out=render(name,pose,center,direction,ortho,res)
+@@ -899,7 +948,7 @@
+         corr['log'].append({'correcao':'solver_corretivo_por_pose','objeto':g.obj.name,'iteracoes':iters,
+           'poses_keys':[[p,ks] for p,ks in pose_key_map],'historico_violacoes':hist,
+           'max_disp_final_mm':{k:round(1000*float(np.linalg.norm(d,axis=1).max()),1) for k,d in g.disp.items()}})
+-        print('CYCLE0006_SOLVED',g.obj.name,flush=True)
++        print('CYCLE0007_SOLVED',g.obj.name,flush=True)
+     solve(G_s,[('braco_elevado',['corr_braco_elevado']),('cotovelo_flexionado',['corr_cotovelo']),
+                ('braco_abaixado',['corr_braco_abaixado']),('agachamento',['corr_agachamento']),
+                ('joelho_flexionado',['corr_agachamento'])])
+@@ -914,19 +963,11 @@
+       'push_basis_generico_cycle0004':'stretch gancho 2.76->8.86x - nao aplicado',
+       'espelhar_ombro_sem_solver_cycle0004':'min elevado -4.5->-14.1mm - substituido por simetrizacao+solver'}
+     report['correcoes_baseline_cycle0005_reproduzidas']=corr
+-    report['mesh_hash_baseline_antes_cycle0006']={o.name:mesh_hash(o) for o in [body]+[g for g,_ in garments]}
++    report['mesh_hash_baseline_antes_cycle0007']={o.name:mesh_hash(o) for o in [body]+[g for g,_ in garments]}
+     # ---------- ANTES = baseline CYCLE-0005 defect state ----------
+-    report['antes']={'pecas':{},'nota':'estado baseline CYCLE-0005 reproduzido na copia CYCLE0006 a partir do original v72; defeitos auditados em 8262da8'}
+-    for obj,kind in garments:
+-        piece,eff=piece_static(obj,kind); report['antes']['pecas'][obj.name]=piece
+-    report['antes']['corpo_sanidade_normais']=body_sanity()
+-    report['antes']['sinal_amostras_controladas']=controlled_sign()
+-    poses_before,_pvm,_ppv=measure_poses(effs); report['antes']['poses']=poses_before
++    report['baseline_cycle0005_reproduzido']={'nota':'estado CYCLE-0005 reproduzido (score apenas); ANTES oficial do CYCLE-0007 e o estado CYCLE-0006 reproduzido abaixo'}
++    poses_before,_pvm,_ppv=measure_poses(effs,light=True)
+     renders={}
+-    for view,pose,center,direction,ortho,res in POSE_VIEWS:
+-        renders[f'antes-{view}']=render(f'cycle0006-antes-{view}',pose,center,direction,ortho,res)
+-    for view,pose,center,direction,ortho,res in CLOSE_VIEWS:
+-        renders[f'antes-{view}-wireframe']=render_wireframe(f'cycle0006-antes-{view}-wireframe',pose,center,direction,ortho,res)
+     # ---------- STAGE 2: CYCLE-0006 localized corrections ----------
+     corr6={'log':[],'parametros':{
+       'metodo':'correcao mascarada incremental: delta de shape key SO em vertices medidos defeituosos (negativos/folga<0.5mm ou pontas de aresta stretch>1.8) + anel de vizinhos, projecao a superficie real do corpo via Jacobiano analitico, passo fracionario, cap de delta total; disp baseline fora da mascara intacto (suavizar o campo inteiro destruia o ajuste do CYCLE-0005)',
+@@ -966,7 +1007,7 @@
+     baseline_score,baseline_detail=score_poses(poses_before)
+     corr6['score_baseline_antes']=baseline_score; corr6['score_baseline_detalhe']=baseline_detail
+     snap0=snapshot_state()
+-    def masked_correct(g,pose_key_map,iters=40,frac=0.5,cap_total=0.006,label=''):
++    def masked_correct(g,pose_key_map,iters=40,frac=0.5,cap_total=0.006,label='',target_same=0.0030,target_cross=0.00225,stretch_target=1.8,defect_thresh=0.00225):
+         cache={}
+         for pose,keys in pose_key_map:
+             if pose in cache: continue
+@@ -984,10 +1025,10 @@
+                 loc,nrm,fidx,dist=bvh.find_nearest(Vector(p))
+                 if loc is None or dist>0.10: continue
+                 signed=float((Vector(p)-loc).dot(nrm))
+-                if signed<0.00225: defect_verts.add(i)  # folga interna <0.5mm
++                if signed<defect_thresh: defect_verts.add(i)
+             a,b=g.edges[:,0],g.edges[:,1]
+             vec=P[b]-P[a]; ratio=np.linalg.norm(vec,axis=1)/np.maximum(g.rest_len,1e-6)
+-            for e in np.where(ratio>1.8)[0]:
++            for e in np.where(ratio>stretch_target)[0]:
+                 defect_verts.add(int(a[e])); defect_verts.add(int(b[e]))
+         for i in defect_verts:
+             mask[i]=True
+@@ -1005,14 +1046,14 @@
+                     if loc is None or dist>0.10: continue
+                     signed=float((Vector(p)-loc).dot(nrm))
+                     part=body_face_part[fidx] if fidx is not None and fidx<len(body_face_part) else '?'
+-                    target=0.0030 if part==g.covered[i] else 0.00225
++                    target=target_same if part==g.covered[i] else target_cross
+                     if signed<target:
+                         D[i]+=np.array(nrm)*min(target-signed,0.004)*frac; viol+=1
+                 a,b=g.edges[:,0],g.edges[:,1]
+                 vec=P[b]-P[a]; ln=np.linalg.norm(vec,axis=1); ratio=ln/np.maximum(g.rest_len,1e-6)
+-                over=np.where(ratio>1.8)[0]
++                over=np.where(ratio>stretch_target)[0]
+                 for e in over:
+-                    k=0.5*(1-1.8/ratio[e])*0.35*frac
++                    k=0.5*(1-stretch_target/ratio[e])*0.35*frac
+                     de=vec[e]*k
+                     if mask[a[e]]: D[a[e]]+=de
+                     if mask[b[e]]: D[b[e]]-=de
+@@ -1037,26 +1078,26 @@
+           'vertices_defeito':len(defect_verts),'vertices_mascara_com_anel':int(mask.sum()),
+           'iteracoes':iters,'frac':frac,'cap_delta_mm':cap_total*1000,'historico':hist,
+           'max_delta_mm':{k:round(1000*float(np.linalg.norm(g.disp[k]-disp0[k],axis=1).max()),2) for k in disp0}})
+-        print('CYCLE0006_MASKED',g.obj.name,label,'mask',int(mask.sum()),flush=True)
+-    def run_masked(frac,cap_total,label):
++        print('CYCLE0007_MASKED',g.obj.name,label,'mask',int(mask.sum()),flush=True)
++    def run_masked(frac,cap_total,label,**kw):
+         G_s6=GarmentSolver(sueter,'sueter'); G_c6=GarmentSolver(calca,'calca')
+         set_pose('braco_elevado'); _vals6=key_values(sueter)
+         _P6,_J6=G_s6.eval_pos(_vals6); _ev6,_=evaluated_np(sueter)
+         corr6['solver_jacobiano_erro_max_mm']=round(1000*float(np.linalg.norm(_P6-_ev6,axis=1).max()),3)
+         masked_correct(G_s6,[('braco_elevado',['corr_braco_elevado']),('cotovelo_flexionado',['corr_cotovelo']),
+                    ('braco_abaixado',['corr_braco_abaixado']),('agachamento',['corr_agachamento']),
+-                   ('joelho_flexionado',['corr_agachamento'])],frac=frac,cap_total=cap_total,label=label)
++                   ('joelho_flexionado',['corr_agachamento'])],frac=frac,cap_total=cap_total,label=label,**kw)
+         G_s6.write_keys()
+         masked_correct(G_c6,[('joelho_flexionado',['corr_joelho','corr_agachamento']),
+                    ('agachamento',['corr_joelho','corr_agachamento']),
+-                   ('braco_abaixado',['corr_braco_abaixado'])],frac=frac,cap_total=cap_total,label=label)
++                   ('braco_abaixado',['corr_braco_abaixado'])],frac=frac,cap_total=cap_total,label=label,**kw)
+         G_c6.write_keys()
+     # Attempt A: masked correction only
+     run_masked(0.5,0.006,'A')
+     poses_a,_,_=measure_poses(effs,light=True)
+     score_a,detail_a=score_poses(poses_a)
+     corr6['tentativa_A']={'score':score_a,'detalhe':detail_a,'aceita':score_a<baseline_score}
+-    print('CYCLE0006_ATTEMPT_A score',score_a,'baseline',baseline_score,flush=True)
++    print('CYCLE0007_ATTEMPT_A score',score_a,'baseline',baseline_score,flush=True)
+     # extra masked passes while score keeps improving (mask recomputed each pass)
+     best_score=score_a
+     for pass_n in (2,3,4,5,6,7,8):
+@@ -1066,7 +1107,7 @@
+         poses_p,_,_=measure_poses(effs,light=True)
+         score_p,detail_p=score_poses(poses_p)
+         corr6[f'tentativa_A{pass_n}']={'score':score_p,'detalhe':detail_p,'aceita':score_p<best_score}
+-        print(f'CYCLE0006_ATTEMPT_A{pass_n} score',score_p,'best',best_score,flush=True)
++        print(f'CYCLE0007_ATTEMPT_A{pass_n} score',score_p,'best',best_score,flush=True)
+         if score_p<best_score: best_score=score_p
+         else:
+             restore_state(snap_pass)
+@@ -1078,10 +1119,10 @@
+         # Attempt B: mild localized weight smoothing + gentler masked correction
+         sv=np.array([tuple(v.co) for v in sueter.data.vertices])
+         smask6=np.array([region_of('sueter',Vector(v),bones) in ('ombro','braco_superior') for v in sv])
+-        smooth_weights(sueter,smask6,4,0.20,'cava_axila_braco_superior_leve_cycle0006')
++        smooth_weights(sueter,smask6,4,0.20,'cava_axila_braco_superior_leve_cycle0007')
+         cv=np.array([tuple(v.co) for v in calca.data.vertices])
+         cmask6=np.array([region_of('calca',Vector(v),bones) in ('gancho','coxa') for v in cv])
+-        smooth_weights(calca,cmask6,4,0.20,'gancho_coxa_leve_cycle0006')
++        smooth_weights(calca,cmask6,4,0.20,'gancho_coxa_leve_cycle0007')
+         names,W,verts,pairs6=mirror_equalize_pants()
+         seam6=0
+         for i,v in enumerate(verts):
+@@ -1097,12 +1138,158 @@
+         poses_b,_,_=measure_poses(effs,light=True)
+         score_b,detail_b=score_poses(poses_b)
+         corr6['tentativa_B']={'score':score_b,'detalhe':detail_b,'aceita':score_b<baseline_score}
+-        print('CYCLE0006_ATTEMPT_B score',score_b,'baseline',baseline_score,flush=True)
++        print('CYCLE0007_ATTEMPT_B score',score_b,'baseline',baseline_score,flush=True)
+         if score_b>=baseline_score:
+             restore_state(snap0)
+             corr6['log'].append({'correcao':'tentativa_B_revertida_pior_que_baseline','score_B':score_b,'score_baseline':baseline_score})
+     corr=_corr_ref
+-    report['correcoes_cycle0006']=corr6
++    report['correcoes_reproducao_cycle0006']=corr6
++    # ---------- ANTES = audited CYCLE-0006 state reproduced ----------
++    report['mesh_hash_antes_cycle0007']={o.name:mesh_hash(o) for o in [body]+[g for g,_ in garments]}
++    report['antes']={'pecas':{},'nota':'estado CYCLE-0006 auditado (209ed73/6db1aed) reproduzido na copia CYCLE0007: 3 negativos mesma-parte sueter abaixado min -0.825mm, stretch 700-701 2.346x e calca 318-319 2.016x, casca BVH 2922 (188 profundas)'}
++    for obj,kind in garments:
++        piece,eff=piece_static(obj,kind); report['antes']['pecas'][obj.name]=piece
++    report['antes']['corpo_sanidade_normais']=body_sanity()
++    report['antes']['sinal_amostras_controladas']=controlled_sign()
++    poses_before,_pvm,_ppv=measure_poses(effs); report['antes']['poses']=poses_before
++    for view,pose,center,direction,ortho,res in POSE_VIEWS:
++        renders[f'antes-{view}']=render(f'cycle0007-antes-{view}',pose,center,direction,ortho,res)
++    for view,pose,center,direction,ortho,res in CLOSE_VIEWS:
++        renders[f'antes-{view}-wireframe']=render_wireframe(f'cycle0007-antes-{view}-wireframe',pose,center,direction,ortho,res)
++    # ---------- STAGE 3: CYCLE-0007 section C guarded attempts ----------
++    corr7={'log':[],'parametros':{
++      'metodo':'tentativas localizadas com guarda de score vs ANTES (CYCLE-0006 reproduzido); pior revertida e declarada; sem inflar global, sem suavizacao global, scanner/gates intactos, Solidify 3.5mm exato offset 0 mantido',
++      'A7':'mascarado frac0.5 cap6mm iters60 alvo base mesma-parte 3.5mm/cross 2.25mm stretch alvo 1.7, passes enquanto score melhora',
++      'B7_se_A7_sem_melhora':'weight smooth localizado leve (sueter ombro/braco_superior 2x0.15; calca quadril/coxa 2x0.15) + mascarado frac0.35 cap4mm alvo mesma-parte 3.25mm stretch 1.75',
++      'solidify_variantes':'crease/clamp/even_offset/quality_normals testadas na casca avaliada (BVH total+profundas 6 poses); variante mantida so se melhorar sem mudar thickness/offset; senao baseline restaurado e declarado'}}
++    antes_score,antes_detail=score_poses(poses_before)
++    corr7['score_antes_cycle0006']=antes_score; corr7['score_antes_detalhe']=antes_detail
++    snap_antes=snapshot_state()
++    def shell_totals(poses):
++        tot=deep=shallow=base=0
++        for pose in POSES:
++            for obj,_k in garments:
++                pc=poses[pose]['pecas'][obj.name]
++                tot+=pc['intersecoes_faces_bvh_solidificado_total']; base+=pc['intersecoes_faces_bvh_base_total']
++                cls=pc['classificacao_casca_solidificada']['por_classe']
++                deep+=cls.get('genuina_profunda_gt1mm',0); shallow+=cls.get('genuina_rasa_contato_dobra_0.1a1mm',0)
++        return {'bvh_solidificado_total':tot,'bvh_base_total':base,'casca_profunda_gt1mm':deep,'casca_rasa_0.1a1mm':shallow}
++    corr7['casca_antes']=shell_totals(poses_before)
++    # Attempt A7
++    run_masked(0.5,0.006,'A7',iters=60,target_same=0.0035,stretch_target=1.7,defect_thresh=0.00275)
++    poses_a7,_,_=measure_poses(effs,light=True)
++    score_a7,detail_a7=score_poses(poses_a7)
++    corr7['tentativa_A7']={'score':score_a7,'detalhe':detail_a7,'aceita':score_a7<antes_score}
++    print('CYCLE0007_ATTEMPT_A7 score',score_a7,'antes',antes_score,flush=True)
++    best7=score_a7
++    for pass_n in (2,3,4,5,6):
++        if best7>=antes_score: break
++        snap_p=snapshot_state()
++        run_masked(0.5,0.006,f'A7_{pass_n}',iters=60,target_same=0.0035,stretch_target=1.7,defect_thresh=0.00275)
++        poses_p,_,_=measure_poses(effs,light=True)
++        score_p,detail_p=score_poses(poses_p)
++        corr7[f'tentativa_A7_{pass_n}']={'score':score_p,'detalhe':detail_p,'aceita':score_p<best7}
++        print(f'CYCLE0007_ATTEMPT_A7_{pass_n} score',score_p,'best',best7,flush=True)
++        if score_p<best7: best7=score_p
++        else:
++            restore_state(snap_p)
++            corr7['log'].append({'correcao':f'tentativa_A7_{pass_n}_revertida_sem_melhora','score':score_p,'melhor_score':best7})
++            break
++    # Candidate C7 from ANTES: gentler, to avoid worsening worst min (A7 trade-off)
++    def worst_min(poses):
++        return min(poses[pose]['pecas'][obj.name]['geral_folga_interna_conhecida'].get('min_mm') or 0
++                   for pose in POSES for obj,_k in garments)
++    def composite(score,poses):
++        return score + 5.0*max(0.0, worst_min(poses_before)-worst_min(poses))
++    if score_a7<antes_score:
++        snap_a7=snapshot_state()
++        comp_a7=composite(best7,poses_a7)
++        restore_state(snap_antes)
++        run_masked(0.35,0.004,'C7',iters=60,target_same=0.00325,stretch_target=1.75,defect_thresh=0.0025)
++        poses_c7,_,_=measure_poses(effs,light=True)
++        score_c7,detail_c7=score_poses(poses_c7)
++        comp_c7=composite(score_c7,poses_c7)
++        corr7['tentativa_C7']={'score':score_c7,'detalhe':detail_c7,'composto':round(comp_c7,3),
++          'pior_min_mm':worst_min(poses_c7),'composto_A7':round(comp_a7,3),'pior_min_A7_mm':worst_min(poses_a7),
++          'nota':'candidato gentil desde ANTES; vencedor por composto = score + 5*penalidade pior-min vs ANTES'}
++        print('CYCLE0007_ATTEMPT_C7 score',score_c7,'composto',round(comp_c7,3),'A7 composto',round(comp_a7,3),flush=True)
++        if comp_c7<comp_a7:
++            corr7['candidato_vencedor']='C7'
++        else:
++            restore_state(snap_a7)
++            corr7['candidato_vencedor']='A7'
++    if score_a7>=antes_score:
++        restore_state(snap_antes)
++        corr7['log'].append({'correcao':'tentativa_A7_revertida_sem_melhora_vs_antes','score_A7':score_a7,'score_antes':antes_score})
++        # Attempt B7: localized weight smoothing + gentler masked
++        sv=np.array([tuple(v.co) for v in sueter.data.vertices])
++        smask7=np.array([region_of('sueter',Vector(v),bones) in ('ombro','braco_superior') for v in sv])
++        smooth_weights(sueter,smask7,2,0.15,'ombro_braco_superior_leve_cycle0007')
++        cv=np.array([tuple(v.co) for v in calca.data.vertices])
++        cmask7=np.array([region_of('calca',Vector(v),bones) in ('quadril','coxa') for v in cv])
++        smooth_weights(calca,cmask7,2,0.15,'quadril_coxa_leve_cycle0007')
++        run_masked(0.35,0.004,'B7',iters=60,target_same=0.00325,stretch_target=1.75,defect_thresh=0.0025)
++        poses_b7,_,_=measure_poses(effs,light=True)
++        score_b7,detail_b7=score_poses(poses_b7)
++        corr7['tentativa_B7']={'score':score_b7,'detalhe':detail_b7,'aceita':score_b7<antes_score}
++        print('CYCLE0007_ATTEMPT_B7 score',score_b7,'antes',antes_score,flush=True)
++        if score_b7>=antes_score:
++            restore_state(snap_antes)
++            corr7['log'].append({'correcao':'tentativa_B7_revertida_sem_melhora_vs_antes','score_B7':score_b7,'score_antes':antes_score})
++    # Solidify variant tests on evaluated shell (thickness/offset untouched)
++    sol_mods={}
++    for obj,_k in garments:
++        m=next(mm for mm in obj.modifiers if mm.type=='SOLIDIFY')
++        sol_mods[obj.name]=m
++    prop_names=['thickness','offset','use_even_offset','use_quality_normals','offset_clamp','crease_inner','crease_outer','crease_rim','use_rim','solidify_mode']
++    def sol_snapshot():
++        return {n:{p:getattr(m,p) for p in prop_names if hasattr(m,p)} for n,m in sol_mods.items()}
++    def sol_restore(snap):
++        for n,props in snap.items():
++            for p,v in props.items(): setattr(sol_mods[n],p,v)
++        bpy.context.view_layer.update()
++    sol_base=sol_snapshot()
++    corr7['solidify_baseline_props']={n:{p:(repr(v) if isinstance(v,float) else v) for p,v in props.items()} for n,props in sol_base.items()}
++    variants=[
++      ('crease_inner_outer_0.5',{'crease_inner':0.5,'crease_outer':0.5}),
++      ('offset_clamp_0.5',{'offset_clamp':0.5}),
++      ('even_offset_off_quality_normals_on',{'use_even_offset':False,'use_quality_normals':True}),
++    ]
++    corr7['solidify_variantes_testadas']=[]
++    best_variant=None
++    # baseline shell at current (post stage3 geometry) state
++    poses_cur,_,_=measure_poses(effs)
++    base_shell=shell_totals(poses_cur)
++    corr7['casca_baseline_pos_geometria']=base_shell
++    for vname,vprops in variants:
++        applied={}
++        for n,m in sol_mods.items():
++            for p,v in vprops.items():
++                if hasattr(m,p): setattr(m,p,v); applied[p]=v
++        bpy.context.view_layer.update()
++        poses_v,_,_=measure_poses(effs)
++        sh=shell_totals(poses_v)
++        thick_ok=all(abs(sol_mods[n].thickness-sol_base[n]['thickness'])<1e-9 and abs(sol_mods[n].offset-sol_base[n]['offset'])<1e-9 for n in sol_mods)
++        entry={'variante':vname,'props_aplicadas':applied,'casca':sh,'thickness_offset_intactos':bool(thick_ok),
++               'melhora_vs_baseline':bool(thick_ok and sh['casca_profunda_gt1mm']<base_shell['casca_profunda_gt1mm'] and sh['bvh_solidificado_total']<=base_shell['bvh_solidificado_total'])}
++        corr7['solidify_variantes_testadas'].append(entry)
++        print('CYCLE0007_SOLIDIFY_VARIANT',vname,sh,flush=True)
++        sol_restore(sol_base)
++        if entry['melhora_vs_baseline'] and (best_variant is None or sh['casca_profunda_gt1mm']<best_variant[1]['casca_profunda_gt1mm']):
++            best_variant=(vname,sh,vprops)
++    if best_variant:
++        for n,m in sol_mods.items():
++            for p,v in best_variant[2].items():
++                if hasattr(m,p): setattr(m,p,v)
++        bpy.context.view_layer.update()
++        corr7['solidify_variante_mantida']={'variante':best_variant[0],'casca':best_variant[1],
++          'nota':'mantida por medicao: profundas e total BVH melhoram, thickness 3.5mm exato e offset 0 intactos'}
++    else:
++        sol_restore(sol_base)
++        corr7['solidify_variante_mantida']=None
++        corr7['log'].append({'correcao':'nenhuma_variante_solidify_melhorou_baseline_restaurado',
++          'nota':'crease/clamp/even-offset/quality-normals testadas e rejeitadas por medicao; spikes de miter persistem, declarados'})
++    report['correcoes_cycle0007']=corr7
+     # ---------- AFTER ----------
+     report['depois']={'pecas':{}}
+     for obj,kind in garments:
+@@ -1170,9 +1357,9 @@
+     report['fitting_aprovado']=bool(all_pass)
+     # renders after: 6 poses + closes
+     for view,pose,center,direction,ortho,res in POSE_VIEWS:
+-        renders[f'depois-{view}']=render(f'cycle0006-depois-{view}',pose,center,direction,ortho,res)
++        renders[f'depois-{view}']=render(f'cycle0007-depois-{view}',pose,center,direction,ortho,res)
+     for view,pose,center,direction,ortho,res in CLOSE_VIEWS:
+-        renders[f'depois-{view}-wireframe']=render_wireframe(f'cycle0006-depois-{view}-wireframe',pose,center,direction,ortho,res)
++        renders[f'depois-{view}-wireframe']=render_wireframe(f'cycle0007-depois-{view}-wireframe',pose,center,direction,ortho,res)
+     report['renders']=renders
+     # restore visibility-ish, pose repouso for live opening, save copy only
+     set_pose('repouso')
+@@ -1184,7 +1371,7 @@
+     report['original_sha256_final']=sha256_file(ORIGINAL)
+     report['original_preserved_final']=(report['original_sha256_final']==report['original_sha256_before'])
+     assert report['original_preserved_final'],'ORIGINAL MUDOU'
+-    out_json=OUT/f'cycle0006-metrics-{RUN_ID}.json'
++    out_json=OUT/f'cycle0007-metrics-{RUN_ID}.json'
+     out_json.write_text(json.dumps(report,indent=1,ensure_ascii=False,sort_keys=True))
+-    print('CYCLE0006_DONE',RUN_ID,out_json.name,'fitting',report['fitting_status'],flush=True)
++    print('CYCLE0007_DONE',RUN_ID,out_json.name,'fitting',report['fitting_status'],flush=True)
+ main()
