@@ -1,0 +1,189 @@
+00:02.781  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0006_TESTCOPY.blend"
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+CYCLE0006_SOLVED GF_homem_roupa_sueter
+CYCLE0006_SOLVED GF_homem_roupa_calca
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 84 178 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.234 mediana 12.824 neg 0 bvh 79 216 stretch_max 2.036
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 265 613 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -1.306 mediana 13.12 neg 23 bvh 366 835 stretch_max 2.789
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.995 mediana 17.907 neg 6 bvh 207 461 stretch_max 1.979
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 80 171 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min -0.608 mediana 18.966 neg 1 bvh 18 56 stretch_max 3.091
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min -0.123 mediana 12.218 neg 1 bvh 80 180 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min -2.849 mediana 18.641 neg 9 bvh 73 242 stretch_max 1.95
+01:32.125  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-01-repouso-frontal.jpg'
+CYCLE0006_RENDER cycle0006-antes-01-repouso-frontal 16939
+01:39.422  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-02-braco-elevado-frontal.jpg'
+CYCLE0006_RENDER cycle0006-antes-02-braco-elevado-frontal 15081
+01:46.719  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-03-cotovelo-frontal.jpg'
+CYCLE0006_RENDER cycle0006-antes-03-cotovelo-frontal 16969
+01:55.047  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-04-braco-abaixado-frontal.jpg'
+CYCLE0006_RENDER cycle0006-antes-04-braco-abaixado-frontal 16247
+02:02.375  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-05-joelho-lateral.jpg'
+CYCLE0006_RENDER cycle0006-antes-05-joelho-lateral 12796
+02:09.812  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-06-agachamento-lateral.jpg'
+CYCLE0006_RENDER cycle0006-antes-06-agachamento-lateral 12118
+02:17.812  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-ombro-cava-elevado-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-ombro-cava-elevado-wireframe 26652
+02:25.328  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-cotovelo-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-cotovelo-wireframe 19352
+02:33.359  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-gancho-agachamento-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-gancho-agachamento-wireframe 18073
+02:41.156  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-joelho-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-joelho-wireframe 13651
+02:48.797  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-abaixado-cava-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-abaixado-cava-wireframe 25255
+02:56.844  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-antes-close-axila-abaixado-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-antes-close-axila-abaixado-wireframe 37458
+CYCLE0006_MASKED GF_homem_roupa_sueter A mask 180
+CYCLE0006_MASKED GF_homem_roupa_calca A mask 161
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 0 0 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.452 mediana 12.824 neg 0 bvh 0 0 stretch_max 1.942
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 0 0 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -1.136 mediana 13.122 neg 9 bvh 0 0 stretch_max 2.535
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.404 mediana 17.907 neg 3 bvh 0 0 stretch_max 2.023
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 0 0 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.257 mediana 18.966 neg 0 bvh 0 0 stretch_max 2.584
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.384 mediana 12.218 neg 0 bvh 0 0 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.068 mediana 18.648 neg 0 bvh 0 0 stretch_max 1.944
+CYCLE0006_ATTEMPT_A score 50 baseline 99
+CYCLE0006_MASKED GF_homem_roupa_sueter A2 mask 170
+CYCLE0006_MASKED GF_homem_roupa_calca A2 mask 145
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 0 0 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.501 mediana 12.824 neg 0 bvh 0 0 stretch_max 1.889
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 0 0 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -1.061 mediana 13.122 neg 7 bvh 0 0 stretch_max 2.43
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.186 mediana 17.907 neg 2 bvh 0 0 stretch_max 2.028
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 0 0 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.354 mediana 18.966 neg 0 bvh 0 0 stretch_max 2.28
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.478 mediana 12.218 neg 0 bvh 0 0 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.419 mediana 18.649 neg 0 bvh 0 0 stretch_max 1.91
+CYCLE0006_ATTEMPT_A2 score 42 best 50
+CYCLE0006_MASKED GF_homem_roupa_sueter A3 mask 152
+CYCLE0006_MASKED GF_homem_roupa_calca A3 mask 138
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 0 0 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.508 mediana 12.824 neg 0 bvh 0 0 stretch_max 1.857
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 0 0 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -0.686 mediana 13.122 neg 6 bvh 0 0 stretch_max 2.378
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.124 mediana 17.907 neg 2 bvh 0 0 stretch_max 2.023
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 0 0 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.398 mediana 18.966 neg 0 bvh 0 0 stretch_max 2.097
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.497 mediana 12.218 neg 0 bvh 0 0 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.486 mediana 18.636 neg 0 bvh 0 0 stretch_max 1.879
+CYCLE0006_ATTEMPT_A3 score 32 best 42
+CYCLE0006_MASKED GF_homem_roupa_sueter A4 mask 140
+CYCLE0006_MASKED GF_homem_roupa_calca A4 mask 135
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 0 0 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.51 mediana 12.824 neg 0 bvh 0 0 stretch_max 1.837
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 0 0 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -0.825 mediana 13.122 neg 4 bvh 0 0 stretch_max 2.346
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.089 mediana 17.907 neg 2 bvh 0 0 stretch_max 2.016
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 0 0 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.446 mediana 18.966 neg 0 bvh 0 0 stretch_max 1.986
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.501 mediana 12.218 neg 0 bvh 0 0 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.468 mediana 18.636 neg 0 bvh 0 0 stretch_max 1.854
+CYCLE0006_ATTEMPT_A4 score 23 best 32
+CYCLE0006_MASKED GF_homem_roupa_sueter A5 mask 134
+CYCLE0006_MASKED GF_homem_roupa_calca A5 mask 129
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 0 0 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.51 mediana 12.824 neg 0 bvh 0 0 stretch_max 1.825
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 0 0 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -0.601 mediana 13.122 neg 5 bvh 0 0 stretch_max 2.325
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.066 mediana 17.907 neg 2 bvh 0 0 stretch_max 2.008
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 0 0 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.468 mediana 18.966 neg 0 bvh 0 0 stretch_max 1.919
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.501 mediana 12.218 neg 0 bvh 0 0 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.472 mediana 18.636 neg 0 bvh 0 0 stretch_max 1.836
+CYCLE0006_ATTEMPT_A5 score 24 best 23
+CYCLE0006_POSE repouso GF_homem_roupa_sueter min 2.356 mediana 12.148 neg 0 bvh 84 178 stretch_max 1.14
+CYCLE0006_POSE repouso GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_elevado GF_homem_roupa_sueter min 0.51 mediana 12.824 neg 0 bvh 79 212 stretch_max 1.837
+CYCLE0006_POSE braco_elevado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_sueter min 0.624 mediana 13.6 neg 0 bvh 265 613 stretch_max 1.627
+CYCLE0006_POSE cotovelo_flexionado GF_homem_roupa_calca min 7.55 mediana 18.247 neg 0 bvh 0 0 stretch_max 1.0
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_sueter min -0.825 mediana 13.122 neg 4 bvh 358 846 stretch_max 2.346
+CYCLE0006_POSE braco_abaixado GF_homem_roupa_calca min -0.089 mediana 17.907 neg 2 bvh 204 457 stretch_max 2.016
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_sueter min 3.205 mediana 12.202 neg 0 bvh 80 171 stretch_max 1.142
+CYCLE0006_POSE joelho_flexionado GF_homem_roupa_calca min 0.446 mediana 18.966 neg 0 bvh 10 44 stretch_max 1.986
+CYCLE0006_POSE agachamento GF_homem_roupa_sueter min 0.501 mediana 12.218 neg 0 bvh 80 180 stretch_max 1.145
+CYCLE0006_POSE agachamento GF_homem_roupa_calca min 0.468 mediana 18.636 neg 0 bvh 49 221 stretch_max 1.854
+04:45.812  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-01-repouso-frontal.jpg'
+CYCLE0006_RENDER cycle0006-depois-01-repouso-frontal 16939
+04:53.453  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-02-braco-elevado-frontal.jpg'
+CYCLE0006_RENDER cycle0006-depois-02-braco-elevado-frontal 15066
+05:00.953  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-03-cotovelo-frontal.jpg'
+CYCLE0006_RENDER cycle0006-depois-03-cotovelo-frontal 16969
+05:08.687  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-04-braco-abaixado-frontal.jpg'
+CYCLE0006_RENDER cycle0006-depois-04-braco-abaixado-frontal 16367
+05:16.203  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-05-joelho-lateral.jpg'
+CYCLE0006_RENDER cycle0006-depois-05-joelho-lateral 12779
+05:23.531  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-06-agachamento-lateral.jpg'
+CYCLE0006_RENDER cycle0006-depois-06-agachamento-lateral 12071
+05:31.391  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-ombro-cava-elevado-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-ombro-cava-elevado-wireframe 26714
+05:38.984  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-cotovelo-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-cotovelo-wireframe 19339
+05:46.937  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-gancho-agachamento-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-gancho-agachamento-wireframe 17664
+05:55.562  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-joelho-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-joelho-wireframe 13642
+06:03.328  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-abaixado-cava-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-abaixado-cava-wireframe 25252
+06:11.047  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006_out\cycle0006-depois-close-axila-abaixado-wireframe.jpg'
+CYCLE0006_RENDER cycle0006-depois-close-axila-abaixado-wireframe 37462
+Janela de informações: Salvo "homem-human-v72-blueprint-fit_CYCLE0006_TESTCOPY.blend"
+CYCLE0006_DONE run2 cycle0006-metrics-run2.json fitting HOLD
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
+
+STDERR
+Character updated in 3.8488831520080566 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006\cycle0006_audit.py:488: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world=sc.world or bpy.data.worlds.new('World'); sc.world=world; world.use_nodes=True
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0006\cycle0006_audit.py:527: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes=True
+
+EXIT 0

@@ -1,0 +1,15 @@
+{
+ "status": {
+  "err": null,
+  "txt": "{\"connected\": true, \"instance_id\": \"e0ed3621-8e1a-4141-bc36-a725df9492f3\", \"session_id\": \"95ea1d7a-0fc4-4b0a-8102-294d82f31f45\", \"capabilities\": [\"agent_history_v1\", \"agent_history_v2\", \"agent_history_query_v1\", \"script_execution\", \"forest_runtime_v1\", \"terrain_raycast_v1\", \"inspection_preview_v1\", \"inspection_jpeg85_v1\", \"final_preview_jpeg85_v1\", \"native_splats_v1\", \"notifications\", \"local_llm\", \"liveness\", \"mcp_operations_v1\", \"claude_scene_tools_v1\", \"generation_operations_v1\", \"mixar_ui_v1\", \"engine_link_v1\", \"engine_mcp_v1\", \"addon_project_v1\", \"addon_project_tests_v1\", \"addon_project_verify_v1\", \"context_folder_v1\", \"context_folder_video_v1\", \"context_folder_pdf_v1\", \"context_folder_scene_v1\", \"moodboard_video_v1\", \"scene_render_callbacks_v1\", \"exec_envelope_v3\", \"script_time_limit_v1\", \"task_binding_v1\", \"operation_receipts_v1\", \"native_artifacts_v1\", \"document_epoch_v1\", \"runtime_questions_v1\"], \"tool_count\": 79, \"available_credits\": null}"
+ },
+ "solidify_exact_bpy": {
+  "err": null,
+  "txt": "{\"message\": \"OK. output: LIVE_SOLIDIFY_EXACT {\\\"object\\\": \\\"GF_homem_roupa_sueter.005\\\", \\\"modifier\\\": \\\"espessura_tecido\\\", \\\"thickness_m_repr\\\": \\\"0.0035000001080334187\\\", \\\"thickness_mm_exato\\\": 3.5000001080334187, \\\"offset_repr\\\": \\\"0.0\\\", \\\"rounded_3decimals\\\": 0.004}\\nLIVE_SOLIDIFY_EXACT {\\\"object\\\": \\\"GF_homem_roupa_calca.005\\\", \\\"modifier\\\": \\\"espessura_tecido\\\", \\\"thickness_m_repr\\\": \\\"0.0035000001080334187\\\", \\\"thickness_mm_exato\\\": 3.5000001080334187, \\\"offset_repr\\\": \\\"0.0\\\", \\\"rounded_3decimals\\\": 0.004}\\nLIVE_SCENE_FINAL CYCLE0006_TESTCOPY_v72 149\\n\", \"effects\": {\"created_objects\": [], \"modified_objects\": [], \"deleted_objects\": [], \"material_only\": false}, \"success\": true}"
+ },
+ "render_viewport": {
+  "err": null,
+  "txt": "OK. width: 1024, height: 768, objects: [{'name': 'm_la01_skeleton.004', 'x': 507, 'y': 259, 'n': 1}], capture_method: native_async, engine: CYCLES, note: Viewport captured. The user-role image block after this result contains the actual rendered pixels; inspect it directly rather than inferring the view from this metadata., render: {'engine': 'CYCLES', 'device': 'CPU', 'samples': 8, 'width': 1024, 'height': 768, 'elapsed_seconds': 19.831}\n[image ref:fe243b30613f30bd \"render_viewport camera 1024x768\"]"
+ },
+ "nota": "cena CYCLE0006_TESTCOPY_v72 session 742b2b5c-e24b-49fe-a0dd-f313daddcedb shown+bound, 149 objetos, append libraries.load 147 exatos da copia; mesh_hash vivos = JSON run2 depois (corpo ce9e1991, sueter 9eb74294, calca d3e5b22e); get_object_details generico mostra thickness 0.004 (arredondado 3 casas), bpy exato 0.0035000001080334187 offset 0.0; nao salvo na aba"
+}

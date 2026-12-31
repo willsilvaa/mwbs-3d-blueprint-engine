@@ -1,0 +1,146 @@
+{
+ "cycle0006-antes-01-repouso-frontal.jpg": {
+  "b64_file": "cycle0006-antes-01-repouso-frontal.jpg.b64",
+  "bytes": 16939,
+  "pose": "repouso",
+  "sha256": "5013650cd5c732863b3dae7729d1df33b62b44c6c4ebd9b052050fabe03a991f"
+ },
+ "cycle0006-antes-02-braco-elevado-frontal.jpg": {
+  "b64_file": "cycle0006-antes-02-braco-elevado-frontal.jpg.b64",
+  "bytes": 15081,
+  "pose": "braco_elevado",
+  "sha256": "caf7062461113d524d80ae43b63b61e2b9dc77614671534e41a0a65219919f7d"
+ },
+ "cycle0006-antes-03-cotovelo-frontal.jpg": {
+  "b64_file": "cycle0006-antes-03-cotovelo-frontal.jpg.b64",
+  "bytes": 16969,
+  "pose": "cotovelo_flexionado",
+  "sha256": "02111bbafac774f17bdfe4fe32d02c412b440500c20785edbff8441221bda437"
+ },
+ "cycle0006-antes-04-braco-abaixado-frontal.jpg": {
+  "b64_file": "cycle0006-antes-04-braco-abaixado-frontal.jpg.b64",
+  "bytes": 16247,
+  "pose": "braco_abaixado",
+  "sha256": "fb82bcf15d0844c3fa693432f59bee8465ba77c55b5facac4d4dc60b9a86b882"
+ },
+ "cycle0006-antes-05-joelho-lateral.jpg": {
+  "b64_file": "cycle0006-antes-05-joelho-lateral.jpg.b64",
+  "bytes": 12796,
+  "pose": "joelho_flexionado",
+  "sha256": "5c1dcc029dda238999c8a7567a2c4f0b13ee0542fb136f12ae3e4a762374f43a"
+ },
+ "cycle0006-antes-06-agachamento-lateral.jpg": {
+  "b64_file": "cycle0006-antes-06-agachamento-lateral.jpg.b64",
+  "bytes": 12118,
+  "pose": "agachamento",
+  "sha256": "a35535b2f0a3d182e359fb5f5571725cf776197be7c13a21f7194bf538c4928c"
+ },
+ "cycle0006-antes-close-abaixado-cava-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-abaixado-cava-wireframe.jpg.b64",
+  "bytes": 25255,
+  "pose": "braco_abaixado",
+  "sha256": "152f3613a3507727e89d1df715781091ef977793949b57f9647966993ef0a236"
+ },
+ "cycle0006-antes-close-axila-abaixado-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-axila-abaixado-wireframe.jpg.b64",
+  "bytes": 37458,
+  "pose": "braco_abaixado",
+  "sha256": "1aac4b094fcd311b994fdae87816044d65da6132fcbddf9662ec26095cf89254"
+ },
+ "cycle0006-antes-close-cotovelo-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-cotovelo-wireframe.jpg.b64",
+  "bytes": 19352,
+  "pose": "cotovelo_flexionado",
+  "sha256": "a7802045cee480730e28f3b56aa60ff263b816aca3941d88b7d8cf0aa17323f3"
+ },
+ "cycle0006-antes-close-gancho-agachamento-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-gancho-agachamento-wireframe.jpg.b64",
+  "bytes": 18073,
+  "pose": "agachamento",
+  "sha256": "d8d43c13fb9c583dfb77501e90813de408c52878a3194ddcbd81e29877b18e3e"
+ },
+ "cycle0006-antes-close-joelho-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-joelho-wireframe.jpg.b64",
+  "bytes": 13651,
+  "pose": "joelho_flexionado",
+  "sha256": "b740cb7ef2ccbb2de6350f9cbd7b4f3b374301161a521bfa69e82e622807e2fd"
+ },
+ "cycle0006-antes-close-ombro-cava-elevado-wireframe.jpg": {
+  "b64_file": "cycle0006-antes-close-ombro-cava-elevado-wireframe.jpg.b64",
+  "bytes": 26652,
+  "pose": "braco_elevado",
+  "sha256": "e8f6fbb1810d5109e95bbcda6be35fb83965d2a850e9ea982497f6f790fedf76"
+ },
+ "cycle0006-depois-01-repouso-frontal.jpg": {
+  "b64_file": "cycle0006-depois-01-repouso-frontal.jpg.b64",
+  "bytes": 16939,
+  "pose": "repouso",
+  "sha256": "18ccf1fcbb4bf797bc69afa237d44938dd5a530b96fc0372ef889d269ebe4c98"
+ },
+ "cycle0006-depois-02-braco-elevado-frontal.jpg": {
+  "b64_file": "cycle0006-depois-02-braco-elevado-frontal.jpg.b64",
+  "bytes": 15066,
+  "pose": "braco_elevado",
+  "sha256": "0f9cbe0bb91ef43991b00f3e416f050795b7ff5911eab2149233df78dceb6061"
+ },
+ "cycle0006-depois-03-cotovelo-frontal.jpg": {
+  "b64_file": "cycle0006-depois-03-cotovelo-frontal.jpg.b64",
+  "bytes": 16969,
+  "pose": "cotovelo_flexionado",
+  "sha256": "cdde6be9ddb4a57d0ba7142e859931728647eed6e7e1573ba4b39e29770cd7a4"
+ },
+ "cycle0006-depois-04-braco-abaixado-frontal.jpg": {
+  "b64_file": "cycle0006-depois-04-braco-abaixado-frontal.jpg.b64",
+  "bytes": 16367,
+  "pose": "braco_abaixado",
+  "sha256": "f5260ba589a3266b60356beb983bc7be90211a0b2e3461fff0f7400dc0f4912d"
+ },
+ "cycle0006-depois-05-joelho-lateral.jpg": {
+  "b64_file": "cycle0006-depois-05-joelho-lateral.jpg.b64",
+  "bytes": 12779,
+  "pose": "joelho_flexionado",
+  "sha256": "d445342e4c0d2529b6b783d38f6647cf573e37acc4bf22f3732f95bd12cdc1f6"
+ },
+ "cycle0006-depois-06-agachamento-lateral.jpg": {
+  "b64_file": "cycle0006-depois-06-agachamento-lateral.jpg.b64",
+  "bytes": 12071,
+  "pose": "agachamento",
+  "sha256": "da1ac3758edf82ae405b56d055712f30bbd10fc34b2d92bf1a019c972122cdf7"
+ },
+ "cycle0006-depois-close-abaixado-cava-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-abaixado-cava-wireframe.jpg.b64",
+  "bytes": 25252,
+  "pose": "braco_abaixado",
+  "sha256": "c537639e80b159c244d6f4ac88e41622b0f46a0472627a39213d8e091e6f3785"
+ },
+ "cycle0006-depois-close-axila-abaixado-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-axila-abaixado-wireframe.jpg.b64",
+  "bytes": 37462,
+  "pose": "braco_abaixado",
+  "sha256": "c095123fa6c88fd100ff40066db39653a6bfffe752bef9e997aa0139c86bd880"
+ },
+ "cycle0006-depois-close-cotovelo-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-cotovelo-wireframe.jpg.b64",
+  "bytes": 19339,
+  "pose": "cotovelo_flexionado",
+  "sha256": "ca7bd82bbc06f8d30be0096de59857a24ba667e4a8ff4cb2516790268cdc340d"
+ },
+ "cycle0006-depois-close-gancho-agachamento-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-gancho-agachamento-wireframe.jpg.b64",
+  "bytes": 17664,
+  "pose": "agachamento",
+  "sha256": "dc8bc55e084b75ce2687cf56cdefefc1e7784777b63d91fb48c15dc58ade9f41"
+ },
+ "cycle0006-depois-close-joelho-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-joelho-wireframe.jpg.b64",
+  "bytes": 13642,
+  "pose": "joelho_flexionado",
+  "sha256": "dc75a7131b2efe73c52e834a15e29045dee31ddc0efb55a8e1bc7126d0ea5d7e"
+ },
+ "cycle0006-depois-close-ombro-cava-elevado-wireframe.jpg": {
+  "b64_file": "cycle0006-depois-close-ombro-cava-elevado-wireframe.jpg.b64",
+  "bytes": 26714,
+  "pose": "braco_elevado",
+  "sha256": "1fa8b98c30a62f1dbacd95a539f1e36fe26afcdae918ce976bde20702ee05907"
+ }
+}
