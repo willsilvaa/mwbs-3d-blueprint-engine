@@ -1,0 +1,52 @@
+{
+ "cycle0003-01-repouso-frontal.jpg": {
+  "b64_file": "cycle0003-01-repouso-frontal.jpg.b64",
+  "bytes": 16397,
+  "sha256": "d4623f1f7b4938c8f5c8d613ebd7c4984ee15a9549326b6825c140a6a3fa7e92"
+ },
+ "cycle0003-02-braco-elevado-frontal.jpg": {
+  "b64_file": "cycle0003-02-braco-elevado-frontal.jpg.b64",
+  "bytes": 14971,
+  "sha256": "abc7b88f9895613aa5ed427d9896ae8845ed6efbb77e99bb91c7bb93c081b65a"
+ },
+ "cycle0003-03-cotovelo-frontal.jpg": {
+  "b64_file": "cycle0003-03-cotovelo-frontal.jpg.b64",
+  "bytes": 16011,
+  "sha256": "6b074e5a25628978d64699e22fd7397af673807eb8c4f2511624524c03b40d94"
+ },
+ "cycle0003-04-braco-abaixado-frontal.jpg": {
+  "b64_file": "cycle0003-04-braco-abaixado-frontal.jpg.b64",
+  "bytes": 15234,
+  "sha256": "244d672284d4c66d6030d53ce2c6400256407e23256ebdea8ecd6ecc06d8c186"
+ },
+ "cycle0003-05-joelho-lateral.jpg": {
+  "b64_file": "cycle0003-05-joelho-lateral.jpg.b64",
+  "bytes": 12715,
+  "sha256": "ec0b878f552f716787e5c507c1d8fdbf373f966c695ad88df47f750d97da96a4"
+ },
+ "cycle0003-06-agachamento-lateral.jpg": {
+  "b64_file": "cycle0003-06-agachamento-lateral.jpg.b64",
+  "bytes": 13032,
+  "sha256": "d9141151bdd233a3869bd1a3a1986d0a8d81e7086bba8ff910c1153f8ba7c9bb"
+ },
+ "cycle0003-07-close-ombro-cava-elevado.jpg": {
+  "b64_file": "cycle0003-07-close-ombro-cava-elevado.jpg.b64",
+  "bytes": 25868,
+  "sha256": "7391ecaf6b4064a4df704ee538f14df2455cbd3bf1c3b31394a3a44e82e847d6"
+ },
+ "cycle0003-08-close-cotovelo.jpg": {
+  "b64_file": "cycle0003-08-close-cotovelo.jpg.b64",
+  "bytes": 18946,
+  "sha256": "63a922e3ee53945dd77800fbfe616f5d8fde8e2964d9e4a2aefd2525533624e4"
+ },
+ "cycle0003-09-close-gancho-agachamento.jpg": {
+  "b64_file": "cycle0003-09-close-gancho-agachamento.jpg.b64",
+  "bytes": 18762,
+  "sha256": "06eda9e8ab561ae5d722b182620c7a944eb65640426039b07d666234aa42d001"
+ },
+ "cycle0003-10-close-joelho.jpg": {
+  "b64_file": "cycle0003-10-close-joelho.jpg.b64",
+  "bytes": 13818,
+  "sha256": "c918f7e4439ca4eadb329006ff303b1e92c1ea0893ef40646c84d6f783c2c9e7"
+ }
+}

@@ -1,0 +1,2 @@
+CYCLE0003_TESTS_OK 7/7
+REPRODUCIBLE_OK metrics/cycle0003-metrics-run1.json metrics/cycle0003-metrics-run2.json

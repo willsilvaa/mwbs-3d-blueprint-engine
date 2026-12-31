@@ -1,0 +1,70 @@
+00:02.609  blend            | Read mixar: "<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\homem-human-v72-blueprint-fit_CYCLE0003_TESTCOPY.blend"
+[agent_bubble] registered MIXAR_OT_agent_bubble_drag_history
+[agent_bubble] registered MIXAR_OT_agent_bubble_open_window
+[agent_bubble] registered MIXAR_OT_bubble_close
+[agent_bubble] registered MIXAR_OT_bubble_restore_user
+[agent_bubble] registered MIXAR_OT_bubble_toggle_minimise
+[agent_bubble] registered MIXAR_OT_bubble_toggle_expand_tracked
+[agent_bubble] registered MIXAR_OT_bubble_block_context_menu
+[agent_bubble] registered MIXAR_OT_bubble_header_drag
+[agent_bubble] registered MIXIE_CHAT_UL_history
+[agent_bubble] registered MIXIE_CHAT_MT_agent_bubble
+[agent_bubble] registered MIXIE_CHAT_MT_scene_tabs
+[agent_bubble] registered MIXIE_CHAT_MT_send_to_scene_tab
+[agent_bubble] registered AGENT_BUBBLE_HT_header
+[agent_bubble] registered AGENT_BUBBLE_PT_footer
+[agent_bubble] registered AGENT_BUBBLE_PT_history
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash', bl_idname 'WM_MT_splash' has been registered before, unregistering previous
+register_class(...):
+Janela de informações: Registering menu class: 'WM_MT_splash_quick_setup', bl_idname 'WM_MT_splash_quick_setup' has been registered before, unregistering previous
+[MWBS UNITY BRAIN] Startup registered from BR_Brain
+addon_updater_demo addon: Verbose is enabled
+addon_updater_demo addon: Read in JSON settings from file
+MWBS_ANATOMY_ADDON_READY ['MWBSBlueprintAnatomyPreferences', 'MWBS_BP_OT_anatomy_audit', 'MWBS_BP_OT_anatomy_fit_staging', 'MWBS_BP_PT_anatomy']
+Reloading external rigs...
+Reloading external metarigs...
+CYCLE0003_PECA GF_homem_roupa_sueter thickness_mm 3.5 offset 0.0 quads 1220 tris 61 ngons 47 loops_intencionais 136 unknown 0
+CYCLE0003_PECA GF_homem_roupa_calca thickness_mm 3.5 offset 0.0 quads 1318 tris 2 ngons 0 loops_intencionais 144 unknown 0
+CYCLE0003_POSE repouso GF_homem_roupa_sueter mediana 11.96 unknown 0 overlap_base 81 overlap_shell 167
+CYCLE0003_POSE repouso GF_homem_roupa_calca mediana 18.244 unknown 0 overlap_base 0 overlap_shell 0
+CYCLE0003_POSE braco_elevado GF_homem_roupa_sueter mediana 12.785 unknown 0 overlap_base 65 overlap_shell 130
+CYCLE0003_POSE braco_elevado GF_homem_roupa_calca mediana 18.244 unknown 0 overlap_base 0 overlap_shell 0
+CYCLE0003_POSE cotovelo_flexionado GF_homem_roupa_sueter mediana 13.174 unknown 0 overlap_base 239 overlap_shell 501
+CYCLE0003_POSE cotovelo_flexionado GF_homem_roupa_calca mediana 18.244 unknown 0 overlap_base 0 overlap_shell 0
+CYCLE0003_POSE braco_abaixado GF_homem_roupa_sueter mediana 11.399 unknown 0 overlap_base 479 overlap_shell 962
+CYCLE0003_POSE braco_abaixado GF_homem_roupa_calca mediana 18.18 unknown 0 overlap_base 290 overlap_shell 543
+CYCLE0003_POSE joelho_flexionado GF_homem_roupa_sueter mediana 13.076 unknown 0 overlap_base 70 overlap_shell 148
+CYCLE0003_POSE joelho_flexionado GF_homem_roupa_calca mediana 17.975 unknown 0 overlap_base 20 overlap_shell 100
+CYCLE0003_POSE agachamento GF_homem_roupa_sueter mediana 13.069 unknown 0 overlap_base 92 overlap_shell 204
+CYCLE0003_POSE agachamento GF_homem_roupa_calca mediana 17.748 unknown 0 overlap_base 59 overlap_shell 269
+00:28.625  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-01-repouso-frontal.jpg'
+CYCLE0003_RENDER cycle0003-01-repouso-frontal 16397
+00:36.328  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-02-braco-elevado-frontal.jpg'
+CYCLE0003_RENDER cycle0003-02-braco-elevado-frontal 14971
+00:44.344  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-03-cotovelo-frontal.jpg'
+CYCLE0003_RENDER cycle0003-03-cotovelo-frontal 16011
+00:52.766  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-04-braco-abaixado-frontal.jpg'
+CYCLE0003_RENDER cycle0003-04-braco-abaixado-frontal 15234
+01:00.781  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-05-joelho-lateral.jpg'
+CYCLE0003_RENDER cycle0003-05-joelho-lateral 12715
+01:08.844  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-06-agachamento-lateral.jpg'
+CYCLE0003_RENDER cycle0003-06-agachamento-lateral 13032
+01:17.219  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-07-close-ombro-cava-elevado.jpg'
+CYCLE0003_RENDER cycle0003-07-close-ombro-cava-elevado 25868
+01:25.297  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-08-close-cotovelo.jpg'
+CYCLE0003_RENDER cycle0003-08-close-cotovelo 18946
+01:34.000  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-09-close-gancho-agachamento.jpg'
+CYCLE0003_RENDER cycle0003-09-close-gancho-agachamento 18762
+01:42.391  render           | Saved: '<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003_out\cycle0003-10-close-joelho.jpg'
+CYCLE0003_RENDER cycle0003-10-close-joelho 13818
+Janela de informações: Salvo "homem-human-v72-blueprint-fit_CYCLE0003_TESTCOPY.blend"
+CYCLE0003_DONE run1 cycle0003-metrics-run1.json
+Blender 4.5.15 (hash  built 2026-12-22 08:08:14)
+
+Blender quit
+
+STDERR
+Character updated in 4.0118408203125 secs
+<PC_HOME>\MWBS-VIDEO-STUDIO\01_PROJETOS\TREINAMENTO_3D_RODADA_01\cycle0003\cycle0003_audit.py:612: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
