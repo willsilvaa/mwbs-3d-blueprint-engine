@@ -132,6 +132,30 @@ Known CYCLE-0007 issues to reproduce before changing anything:
 
 CYCLE-0007 `docs/MIRROR-INVENTORY.md` reports that the Muse VM searched `~/workspace` and did not find local `BR_Brain` or the Unity project; it found only `agency-agents`. It also says the addon is installed/registered on the user's PC, not on that VM. The user reports that the Muse has copies on his PC. This may be a different machine or execution environment; do not assume either report is wrong.
 
+### D0. Project payload is first-class data — not just tools
+
+The reported ~9 GB must NOT be classified as "tools only". The Brain and Unity roots may contain complete creative/technical projects and their dependencies. The goal is to preserve the complete working environment, not merely copy Python scripts or addon folders.
+
+Inventory and classify the full source tree before proposing exclusions:
+- **Projects and workspaces:** every project root, Unity project, Blender/Mixar project, game prototype, application, experiment, branch/worktree and project-specific configuration.
+- **3D production assets:** .blend files, scenes, meshes, rigs, animations, simulations, caches required to reopen a project, textures, materials, HDRIs, references, scans, exports and linked libraries.
+- **Unity content:** Assets, Packages, ProjectSettings, .meta/GUID files, scenes, prefabs, models, textures, materials, animation controllers, scripts, addressable content and project-local packages.
+- **Brain and tooling:** algorithms, addons, scripts, documentation, instructions, orchestration data, tests, fixtures, manifests and operational receipts.
+- **External dependencies:** linked libraries, asset paths, symlinks, environment files (secrets redacted from reports), package registries and tool/plugin version requirements.
+
+For each project, record its name, absolute root, type, last-modified evidence, size, file count, required dependencies, whether it opens, and whether any assets are stored outside the root. Build a dependency map so that a project is not copied without the libraries/assets it needs.
+
+Do not exclude files merely because they are large or are not source code. Do not classify .blend, .unity, .fbx, .obj, .png, .exr, .wav, .mp4, simulation caches or reference assets as disposable by extension alone. A cache or generated asset may be excluded only after proving it is reproducible and not needed to reopen, inspect or continue a project.
+
+The 9 GB figure is a preliminary estimate, not a target size or a copy authorization. First produce:
+1. Full directory inventory and size breakdown by project/category.
+2. List of complete projects discovered, including projects nested inside Brain or Unity roots.
+3. Missing external dependencies and linked assets.
+4. Proposed copy set, proposed exclusions with reasons, and estimated transfer size.
+5. Backup and two-way SHA-256 manifest plan.
+
+The user wants the Muse workstation to retain a usable complete copy of the projects as well as tools. If storage or transfer limits require prioritization, do not silently omit projects: report the constraint and ask for a decision. No transfer until the exact source/target machines and roots, backup, inventory and user approval are established.
+
 ### D1. Identify machines and roots
 - State exactly which machine/VM/desktop is running the Muse agent for this task, with hostname, OS and execution environment (redact secrets and private tokens).
 - Ask the user only if the machine identity or transfer route cannot be established safely.
